@@ -1,0 +1,5 @@
+check,worst
+"argmax(mu) == argmax(z) for random gamma (max |shift| on grid, dx=8e-4)",0.0
+d mu/d gamma = mu(1-mu)ln z  (max abs error vs finite difference),1.6605646857570378e-09
+max over all trials of max_x mu(x)  (must be < 1),0.9941815102871758
+parameter count N_GMP = 4K+1 for K=1..4,1.0

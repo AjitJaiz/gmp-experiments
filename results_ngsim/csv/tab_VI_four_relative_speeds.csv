@@ -1,0 +1,7 @@
+Configuration,$P_Y$,$P_N$,$P_O$,BAcc,F1
+Gap-only FIS (GMP-K MFs),86.9 +- 7.7,39.1 +- 10.9,63.0 +- 2.6,63.0 +- 2.6,70.1 +- 2.0
+"Gap + $\Delta V_{PO}$ only, GMPFM",77.6 +- 14.6,48.8 +- 16.6,63.2 +- 2.3,63.2 +- 2.3,67.3 +- 4.6
+"Gap + four relative speeds, paper two-set MFs (fixed)",0.0 +- 0.0,100.0 +- 0.0,50.0 +- 0.0,50.0 +- 0.0,0.0 +- 0.0
+"Gap + four relative speeds, single Gaussian",77.5 +- 15.3,48.9 +- 18.2,63.2 +- 2.8,63.2 +- 2.8,67.2 +- 4.7
+"Gap + four relative speeds, Gaussian mixture",74.2 +- 14.2,54.1 +- 17.3,64.1 +- 3.6,64.1 +- 3.6,66.9 +- 4.9
+"Gap + four relative speeds, GMPFM",79.5 +- 11.1,49.9 +- 15.4,64.7 +- 2.8,64.7 +- 2.8,69.1 +- 2.6

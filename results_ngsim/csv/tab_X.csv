@@ -1,0 +1,7 @@
+Model,Params.,Rules (potential / feasible / active),"Time (ms, batch avg)","p95 latency (ms, single)",Train (s)
+Tri-FIS,24,81 / 54 / 30,0.0005,0.068,3.6
+Gau-FIS,24,81 / 54 / 29,0.0005,0.066,4.0
+Bsp-FIS,60,81 / 54 / 54,0.0009,0.292,4.3
+GMP-1-FIS,60,81 / 54 / 28,0.0006,0.116,5.4
+GMP-K-FIS,108,81 / 54 / 33,0.0007,0.168,7.3
+GMP-K-FIS-S,117,81 / 54 / 22,0.0007,0.185,7.6

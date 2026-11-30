@@ -1,0 +1,5 @@
+Dataset,Vehicles,Positive,Negative
+NGSIM Dataset 2A (reference),106,4334,3739
+Processed development set (this run),497,14910,14910
+External test (this run),n/a,n/a,n/a
+Split of seed 0: train / val / test vehicles,298/99/100,test pos 3000,test neg 3000

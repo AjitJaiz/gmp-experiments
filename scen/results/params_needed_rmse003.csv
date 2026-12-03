@@ -1,0 +1,17 @@
+scenario,family,median,reached
+S0 control: 3 Gaussian peaks,B-spline,17.0,1.0
+S0 control: 3 Gaussian peaks,GMPFM,13.0,1.0
+S0 control: 3 Gaussian peaks,Gaussian mixture,9.0,1.0
+S0 control: 3 Gaussian peaks,Triangular combination,12.0,1.0
+S1 racing: flat-top brake / hold / sharp accel,B-spline,,0.0
+S1 racing: flat-top brake / hold / sharp accel,GMPFM,13.0,1.0
+S1 racing: flat-top brake / hold / sharp accel,Gaussian mixture,18.0,0.7333333333333333
+S1 racing: flat-top brake / hold / sharp accel,Triangular combination,,0.0
+S2 sudden obstacle: brake spike / hold / evasive,B-spline,,0.0
+S2 sudden obstacle: brake spike / hold / evasive,GMPFM,13.0,1.0
+S2 sudden obstacle: brake spike / hold / evasive,Gaussian mixture,12.0,1.0
+S2 sudden obstacle: brake spike / hold / evasive,Triangular combination,18.0,0.4666666666666667
+S3 drone swarm: skewed speed groups,B-spline,25.0,0.8666666666666667
+S3 drone swarm: skewed speed groups,GMPFM,17.0,1.0
+S3 drone swarm: skewed speed groups,Gaussian mixture,15.0,0.9333333333333333
+S3 drone swarm: skewed speed groups,Triangular combination,,0.0

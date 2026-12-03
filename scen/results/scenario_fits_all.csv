@@ -1,0 +1,1381 @@
+scenario,seed,family,K,params,rmse,maxerr
+S0 control: 3 Gaussian peaks,0,B-spline,5,5,0.21846932275154635,0.3942416092311263
+S0 control: 3 Gaussian peaks,0,B-spline,9,9,0.13207147813478082,0.27133271811217696
+S0 control: 3 Gaussian peaks,0,B-spline,13,13,0.04554705767903873,0.11711386723896433
+S0 control: 3 Gaussian peaks,0,B-spline,17,17,0.01336212795506864,0.03307378453295906
+S0 control: 3 Gaussian peaks,0,B-spline,21,21,0.01154838917399747,0.029336327475109582
+S0 control: 3 Gaussian peaks,0,B-spline,25,25,0.012028231155936027,0.030063055301603997
+S0 control: 3 Gaussian peaks,0,GMPFM,1,5,0.22292487143260312,0.43525449315985587
+S0 control: 3 Gaussian peaks,0,GMPFM,2,9,0.14732778332096158,0.3698525681330816
+S0 control: 3 Gaussian peaks,0,GMPFM,3,13,0.010142305667965349,0.02332026242983043
+S0 control: 3 Gaussian peaks,0,GMPFM,4,17,0.011306370512731838,0.025978988310417117
+S0 control: 3 Gaussian peaks,0,GMPFM,5,21,0.011899675487462178,0.03945802745240046
+S0 control: 3 Gaussian peaks,0,Gaussian mixture,1,3,0.26116374992029207,0.44959915894130076
+S0 control: 3 Gaussian peaks,0,Gaussian mixture,2,6,0.16994503425907134,0.36757878097150587
+S0 control: 3 Gaussian peaks,0,Gaussian mixture,3,9,0.00903139693974054,0.02210725994229623
+S0 control: 3 Gaussian peaks,0,Gaussian mixture,4,12,0.010284278403502317,0.05460529968594449
+S0 control: 3 Gaussian peaks,0,Gaussian mixture,5,15,0.011229236521935916,0.05460401907574974
+S0 control: 3 Gaussian peaks,0,Gaussian mixture,6,18,0.011703397074230952,0.054655134113633375
+S0 control: 3 Gaussian peaks,0,Triangular combination,1,3,0.27524927554595247,0.5602958802417692
+S0 control: 3 Gaussian peaks,0,Triangular combination,2,6,0.16418336302807027,0.3171342523397934
+S0 control: 3 Gaussian peaks,0,Triangular combination,3,9,0.03336653365837382,0.09763672985748494
+S0 control: 3 Gaussian peaks,0,Triangular combination,4,12,0.025720642730242025,0.08782164017649396
+S0 control: 3 Gaussian peaks,0,Triangular combination,5,15,0.025644175683262424,0.08782164015872662
+S0 control: 3 Gaussian peaks,0,Triangular combination,6,18,0.0265180385256676,0.08247678233918626
+S0 control: 3 Gaussian peaks,1,B-spline,5,5,0.21579545577079612,0.4046753359505385
+S0 control: 3 Gaussian peaks,1,B-spline,9,9,0.13231007824345903,0.2892086860627142
+S0 control: 3 Gaussian peaks,1,B-spline,13,13,0.044430007269480085,0.12478733567173905
+S0 control: 3 Gaussian peaks,1,B-spline,17,17,0.011263861504681205,0.031779800145653146
+S0 control: 3 Gaussian peaks,1,B-spline,21,21,0.009077761438065497,0.032576936929115695
+S0 control: 3 Gaussian peaks,1,B-spline,25,25,0.016995160975322478,0.06923637504825385
+S0 control: 3 Gaussian peaks,1,GMPFM,1,5,0.22289350800135127,0.44102389039980117
+S0 control: 3 Gaussian peaks,1,GMPFM,2,9,0.14602752924342532,0.36617552658629365
+S0 control: 3 Gaussian peaks,1,GMPFM,3,13,0.009503686361750734,0.025830797593031307
+S0 control: 3 Gaussian peaks,1,GMPFM,4,17,0.012758864696118163,0.05168476285009191
+S0 control: 3 Gaussian peaks,1,GMPFM,5,21,0.012256168682591249,0.03771792287484316
+S0 control: 3 Gaussian peaks,1,Gaussian mixture,1,3,0.25758032321953084,0.49922607346390147
+S0 control: 3 Gaussian peaks,1,Gaussian mixture,2,6,0.16821453246481557,0.344385198148144
+S0 control: 3 Gaussian peaks,1,Gaussian mixture,3,9,0.003645375829767541,0.0075665836973514145
+S0 control: 3 Gaussian peaks,1,Gaussian mixture,4,12,0.008205729548507025,0.0338979551927715
+S0 control: 3 Gaussian peaks,1,Gaussian mixture,5,15,0.04521581304058963,0.4063025986059038
+S0 control: 3 Gaussian peaks,1,Gaussian mixture,6,18,0.046271556717142864,0.4063025986059038
+S0 control: 3 Gaussian peaks,1,Triangular combination,1,3,0.2736396196797267,0.5680098248489577
+S0 control: 3 Gaussian peaks,1,Triangular combination,2,6,0.16322394619103792,0.3368004362570218
+S0 control: 3 Gaussian peaks,1,Triangular combination,3,9,0.032035854126604514,0.08513414826365494
+S0 control: 3 Gaussian peaks,1,Triangular combination,4,12,0.026313514256868453,0.07619779986913955
+S0 control: 3 Gaussian peaks,1,Triangular combination,5,15,0.023132065854925804,0.07677364111859508
+S0 control: 3 Gaussian peaks,1,Triangular combination,6,18,0.021417491472044952,0.0767740149952767
+S0 control: 3 Gaussian peaks,2,B-spline,5,5,0.21739178284678765,0.43864494939784604
+S0 control: 3 Gaussian peaks,2,B-spline,9,9,0.1340432553789946,0.29685935790651796
+S0 control: 3 Gaussian peaks,2,B-spline,13,13,0.045163015869995646,0.13011272149076447
+S0 control: 3 Gaussian peaks,2,B-spline,17,17,0.012456684048840799,0.032638139408546846
+S0 control: 3 Gaussian peaks,2,B-spline,21,21,0.009978469417462704,0.022531697476209256
+S0 control: 3 Gaussian peaks,2,B-spline,25,25,0.011946300538699078,0.04908208840398855
+S0 control: 3 Gaussian peaks,2,GMPFM,1,5,0.22360915335199058,0.4538240844406628
+S0 control: 3 Gaussian peaks,2,GMPFM,2,9,0.1457105129800324,0.4596542524330358
+S0 control: 3 Gaussian peaks,2,GMPFM,3,13,0.010108301426482315,0.02140570669101788
+S0 control: 3 Gaussian peaks,2,GMPFM,4,17,0.011057552813491732,0.03033501914128528
+S0 control: 3 Gaussian peaks,2,GMPFM,5,21,0.010680683805812951,0.023160631584870195
+S0 control: 3 Gaussian peaks,2,Gaussian mixture,1,3,0.26004025756260124,0.551615288850855
+S0 control: 3 Gaussian peaks,2,Gaussian mixture,2,6,0.18899647726784352,0.5982039272993496
+S0 control: 3 Gaussian peaks,2,Gaussian mixture,3,9,0.008789026558167943,0.0192109764926236
+S0 control: 3 Gaussian peaks,2,Gaussian mixture,4,12,0.009354519979179902,0.018847488898718068
+S0 control: 3 Gaussian peaks,2,Gaussian mixture,5,15,0.015321736607332574,0.16460484157187216
+S0 control: 3 Gaussian peaks,2,Gaussian mixture,6,18,0.07004955663161834,0.6884702736583301
+S0 control: 3 Gaussian peaks,2,Triangular combination,1,3,0.2688615925706682,0.5744477003981341
+S0 control: 3 Gaussian peaks,2,Triangular combination,2,6,0.16371502207615327,0.3452779789658107
+S0 control: 3 Gaussian peaks,2,Triangular combination,3,9,0.03298332951080751,0.09584433822182381
+S0 control: 3 Gaussian peaks,2,Triangular combination,4,12,0.024868778842445028,0.07912573263822054
+S0 control: 3 Gaussian peaks,2,Triangular combination,5,15,0.02277601088450062,0.07243856943729732
+S0 control: 3 Gaussian peaks,2,Triangular combination,6,18,0.024689104983984175,0.07912572424552788
+S0 control: 3 Gaussian peaks,3,B-spline,5,5,0.21660666109472698,0.3739927414458648
+S0 control: 3 Gaussian peaks,3,B-spline,9,9,0.13198302466750106,0.2800735329274976
+S0 control: 3 Gaussian peaks,3,B-spline,13,13,0.045046621691020104,0.11891292473802706
+S0 control: 3 Gaussian peaks,3,B-spline,17,17,0.013034356396615494,0.026031006310371446
+S0 control: 3 Gaussian peaks,3,B-spline,21,21,0.013913590497525309,0.10225053192745513
+S0 control: 3 Gaussian peaks,3,B-spline,25,25,0.014341953910555911,0.09330324109985931
+S0 control: 3 Gaussian peaks,3,GMPFM,1,5,0.22309881379440677,0.4235520638423946
+S0 control: 3 Gaussian peaks,3,GMPFM,2,9,0.14586239875097234,0.356570267221699
+S0 control: 3 Gaussian peaks,3,GMPFM,3,13,0.010479656363364913,0.03788960890909365
+S0 control: 3 Gaussian peaks,3,GMPFM,4,17,0.012184464228520335,0.04129845696733647
+S0 control: 3 Gaussian peaks,3,GMPFM,5,21,0.011745906678315801,0.044224017308016866
+S0 control: 3 Gaussian peaks,3,Gaussian mixture,1,3,0.2593038641704507,0.4576958582941797
+S0 control: 3 Gaussian peaks,3,Gaussian mixture,2,6,0.1687756755550813,0.3582846245039655
+S0 control: 3 Gaussian peaks,3,Gaussian mixture,3,9,0.005889228051856268,0.02177136276764513
+S0 control: 3 Gaussian peaks,3,Gaussian mixture,4,12,0.00989293891799144,0.02523365633386576
+S0 control: 3 Gaussian peaks,3,Gaussian mixture,5,15,0.010375772342616633,0.028684181027978983
+S0 control: 3 Gaussian peaks,3,Gaussian mixture,6,18,0.01197791254144916,0.03403934095617067
+S0 control: 3 Gaussian peaks,3,Triangular combination,1,3,0.2742578556640255,0.5615234231467647
+S0 control: 3 Gaussian peaks,3,Triangular combination,2,6,0.16378641176166794,0.31391869380859866
+S0 control: 3 Gaussian peaks,3,Triangular combination,3,9,0.03172232907300402,0.09272177051935317
+S0 control: 3 Gaussian peaks,3,Triangular combination,4,12,0.023272673100283758,0.09755526681006332
+S0 control: 3 Gaussian peaks,3,Triangular combination,5,15,0.02339286276185422,0.09563820118172195
+S0 control: 3 Gaussian peaks,3,Triangular combination,6,18,0.02251247571180905,0.09844171357918274
+S0 control: 3 Gaussian peaks,4,B-spline,5,5,0.2180722269819882,0.4290243687781774
+S0 control: 3 Gaussian peaks,4,B-spline,9,9,0.13230398804940918,0.2953242542543387
+S0 control: 3 Gaussian peaks,4,B-spline,13,13,0.045677503231186224,0.13294081750906472
+S0 control: 3 Gaussian peaks,4,B-spline,17,17,0.01495843807402677,0.032852407717926635
+S0 control: 3 Gaussian peaks,4,B-spline,21,21,0.014254081569949374,0.03673907933443077
+S0 control: 3 Gaussian peaks,4,B-spline,25,25,0.014912752678479102,0.03868373685497739
+S0 control: 3 Gaussian peaks,4,GMPFM,1,5,0.2228884852938018,0.4337517466378488
+S0 control: 3 Gaussian peaks,4,GMPFM,2,9,0.14417322467086055,0.3558349392293481
+S0 control: 3 Gaussian peaks,4,GMPFM,3,13,0.011568919361241678,0.025582599566754516
+S0 control: 3 Gaussian peaks,4,GMPFM,4,17,0.01328801533063512,0.038616114571617094
+S0 control: 3 Gaussian peaks,4,GMPFM,5,21,0.014518169237139427,0.03472962780208039
+S0 control: 3 Gaussian peaks,4,Gaussian mixture,1,3,0.25833583193783344,0.522947675538231
+S0 control: 3 Gaussian peaks,4,Gaussian mixture,2,6,0.1710508791444948,0.39625017662034545
+S0 control: 3 Gaussian peaks,4,Gaussian mixture,3,9,0.009826603558067358,0.02160125032224819
+S0 control: 3 Gaussian peaks,4,Gaussian mixture,4,12,0.013603169676642891,0.034426029917741796
+S0 control: 3 Gaussian peaks,4,Gaussian mixture,5,15,0.06581383409275807,0.8116796574335275
+S0 control: 3 Gaussian peaks,4,Gaussian mixture,6,18,0.015471871800694866,0.05213419436514384
+S0 control: 3 Gaussian peaks,4,Triangular combination,1,3,0.2759571086827432,0.6309309179065794
+S0 control: 3 Gaussian peaks,4,Triangular combination,2,6,0.1660796799547133,0.3489185665760369
+S0 control: 3 Gaussian peaks,4,Triangular combination,3,9,0.032781024505682835,0.10175661443056358
+S0 control: 3 Gaussian peaks,4,Triangular combination,4,12,0.027126389911391918,0.07894842280181781
+S0 control: 3 Gaussian peaks,4,Triangular combination,5,15,0.025388341189790335,0.07742327135770655
+S0 control: 3 Gaussian peaks,4,Triangular combination,6,18,0.02857400021223762,0.12144690722237406
+S0 control: 3 Gaussian peaks,5,B-spline,5,5,0.21876513974292297,0.4263646409063556
+S0 control: 3 Gaussian peaks,5,B-spline,9,9,0.13296515370297404,0.2636924208943313
+S0 control: 3 Gaussian peaks,5,B-spline,13,13,0.046011159912693333,0.11458467916043569
+S0 control: 3 Gaussian peaks,5,B-spline,17,17,0.013117893020134226,0.03698228752023108
+S0 control: 3 Gaussian peaks,5,B-spline,21,21,0.011505728106534713,0.032889942173869896
+S0 control: 3 Gaussian peaks,5,B-spline,25,25,0.012910362838515375,0.03703749352503885
+S0 control: 3 Gaussian peaks,5,GMPFM,1,5,0.22363367460578443,0.4132607754998338
+S0 control: 3 Gaussian peaks,5,GMPFM,2,9,0.1438720619703019,0.37329458713359354
+S0 control: 3 Gaussian peaks,5,GMPFM,3,13,0.010141375468710074,0.028538497637266236
+S0 control: 3 Gaussian peaks,5,GMPFM,4,17,0.011057355909671357,0.03253094399194956
+S0 control: 3 Gaussian peaks,5,GMPFM,5,21,0.014020784215415253,0.05033606891684585
+S0 control: 3 Gaussian peaks,5,Gaussian mixture,1,3,0.25943662789859095,0.4523540815949629
+S0 control: 3 Gaussian peaks,5,Gaussian mixture,2,6,0.16921259775577194,0.34692767598523516
+S0 control: 3 Gaussian peaks,5,Gaussian mixture,3,9,0.007829560626996974,0.01915120290768091
+S0 control: 3 Gaussian peaks,5,Gaussian mixture,4,12,0.010842129191575768,0.0432734506627387
+S0 control: 3 Gaussian peaks,5,Gaussian mixture,5,15,0.011511152674707436,0.042985729770784534
+S0 control: 3 Gaussian peaks,5,Gaussian mixture,6,18,0.014948842660423125,0.04461844448952433
+S0 control: 3 Gaussian peaks,5,Triangular combination,1,3,0.273850401109577,0.5269033817954314
+S0 control: 3 Gaussian peaks,5,Triangular combination,2,6,0.16456749268560908,0.31969004082700636
+S0 control: 3 Gaussian peaks,5,Triangular combination,3,9,0.03212476553006823,0.09814882929352045
+S0 control: 3 Gaussian peaks,5,Triangular combination,4,12,0.0298153021489751,0.09814882929352045
+S0 control: 3 Gaussian peaks,5,Triangular combination,5,15,0.031220282499907097,0.09814882929352045
+S0 control: 3 Gaussian peaks,5,Triangular combination,6,18,0.026021964598867808,0.08060823843889031
+S0 control: 3 Gaussian peaks,6,B-spline,5,5,0.21648377065942515,0.3930039772068694
+S0 control: 3 Gaussian peaks,6,B-spline,9,9,0.1318356567714155,0.2789724032679022
+S0 control: 3 Gaussian peaks,6,B-spline,13,13,0.045194801904100294,0.12112119344851979
+S0 control: 3 Gaussian peaks,6,B-spline,17,17,0.011518626664107657,0.027979684249554992
+S0 control: 3 Gaussian peaks,6,B-spline,21,21,0.009223408597341876,0.022737237638723554
+S0 control: 3 Gaussian peaks,6,B-spline,25,25,0.012396059484507681,0.03785121979303204
+S0 control: 3 Gaussian peaks,6,GMPFM,1,5,0.22344676717514564,0.41548341757233165
+S0 control: 3 Gaussian peaks,6,GMPFM,2,9,0.14600393820161328,0.3631692228363525
+S0 control: 3 Gaussian peaks,6,GMPFM,3,13,0.007407323902361693,0.018951242709929983
+S0 control: 3 Gaussian peaks,6,GMPFM,4,17,0.009406237295121356,0.021591876632934826
+S0 control: 3 Gaussian peaks,6,GMPFM,5,21,0.00964255773503623,0.029899288944911118
+S0 control: 3 Gaussian peaks,6,Gaussian mixture,1,3,0.25935710934113376,0.453235938545274
+S0 control: 3 Gaussian peaks,6,Gaussian mixture,2,6,0.16907850321472298,0.36438616739429663
+S0 control: 3 Gaussian peaks,6,Gaussian mixture,3,9,0.005257945433245775,0.012544550313733804
+S0 control: 3 Gaussian peaks,6,Gaussian mixture,4,12,0.0067180346013029964,0.021465414160445007
+S0 control: 3 Gaussian peaks,6,Gaussian mixture,5,15,0.008780533638810225,0.04590467655468233
+S0 control: 3 Gaussian peaks,6,Gaussian mixture,6,18,0.010732722506472782,0.058086348989837194
+S0 control: 3 Gaussian peaks,6,Triangular combination,1,3,0.2742748587253276,0.553594374091389
+S0 control: 3 Gaussian peaks,6,Triangular combination,2,6,0.16425362498854046,0.31693250127408434
+S0 control: 3 Gaussian peaks,6,Triangular combination,3,9,0.031009571702161457,0.09814882929352045
+S0 control: 3 Gaussian peaks,6,Triangular combination,4,12,0.026246861803258928,0.08757879492970266
+S0 control: 3 Gaussian peaks,6,Triangular combination,5,15,0.02246997098904772,0.08739988939220533
+S0 control: 3 Gaussian peaks,6,Triangular combination,6,18,0.023146677581858024,0.0680624700239123
+S0 control: 3 Gaussian peaks,7,B-spline,5,5,0.21784458071198076,0.3832073104914363
+S0 control: 3 Gaussian peaks,7,B-spline,9,9,0.13179072756508053,0.27283983408644974
+S0 control: 3 Gaussian peaks,7,B-spline,13,13,0.0446066172408201,0.12006335645192978
+S0 control: 3 Gaussian peaks,7,B-spline,17,17,0.012264252079474543,0.03414702833668428
+S0 control: 3 Gaussian peaks,7,B-spline,21,21,0.012073073873593248,0.04383031811934091
+S0 control: 3 Gaussian peaks,7,B-spline,25,25,0.011750728096918526,0.042152440047519946
+S0 control: 3 Gaussian peaks,7,GMPFM,1,5,0.22331531154281048,0.419126238910326
+S0 control: 3 Gaussian peaks,7,GMPFM,2,9,0.14124120709871865,0.40838714031126444
+S0 control: 3 Gaussian peaks,7,GMPFM,3,13,0.00814034376164291,0.04199920666897672
+S0 control: 3 Gaussian peaks,7,GMPFM,4,17,0.00956123287620836,0.029846360281704398
+S0 control: 3 Gaussian peaks,7,GMPFM,5,21,0.012017923875642008,0.034796137750815484
+S0 control: 3 Gaussian peaks,7,Gaussian mixture,1,3,0.25872355793210866,0.4775006582425244
+S0 control: 3 Gaussian peaks,7,Gaussian mixture,2,6,0.1930068930216425,0.3785613822786839
+S0 control: 3 Gaussian peaks,7,Gaussian mixture,3,9,0.004911428909734366,0.008654376715184986
+S0 control: 3 Gaussian peaks,7,Gaussian mixture,4,12,0.0079604398684568,0.027967059724641183
+S0 control: 3 Gaussian peaks,7,Gaussian mixture,5,15,0.00891206893312182,0.03894980560024809
+S0 control: 3 Gaussian peaks,7,Gaussian mixture,6,18,0.010321206125994234,0.03583874738450381
+S0 control: 3 Gaussian peaks,7,Triangular combination,1,3,0.2676995089590994,0.523681179051341
+S0 control: 3 Gaussian peaks,7,Triangular combination,2,6,0.18582458672928914,0.3560810266316328
+S0 control: 3 Gaussian peaks,7,Triangular combination,3,9,0.03188946698712762,0.08102889440555329
+S0 control: 3 Gaussian peaks,7,Triangular combination,4,12,0.021983410968489464,0.08230957930222538
+S0 control: 3 Gaussian peaks,7,Triangular combination,5,15,0.023292543637015592,0.090961905359083
+S0 control: 3 Gaussian peaks,7,Triangular combination,6,18,0.023089153884207996,0.08846634758821814
+S0 control: 3 Gaussian peaks,8,B-spline,5,5,0.21730242763751717,0.3930954662117574
+S0 control: 3 Gaussian peaks,8,B-spline,9,9,0.13646143193190574,0.29497786030511747
+S0 control: 3 Gaussian peaks,8,B-spline,13,13,0.0455303865614307,0.11946947598218127
+S0 control: 3 Gaussian peaks,8,B-spline,17,17,0.013572983578523065,0.048482637439025575
+S0 control: 3 Gaussian peaks,8,B-spline,21,21,0.014540091080483618,0.07314942488295273
+S0 control: 3 Gaussian peaks,8,B-spline,25,25,0.01625265516634752,0.11357273038722655
+S0 control: 3 Gaussian peaks,8,GMPFM,1,5,0.22397826991968953,0.40883333179803216
+S0 control: 3 Gaussian peaks,8,GMPFM,2,9,0.14311538691522718,0.4424394156966738
+S0 control: 3 Gaussian peaks,8,GMPFM,3,13,0.010693279744282684,0.021761034991003125
+S0 control: 3 Gaussian peaks,8,GMPFM,4,17,0.0165610009419757,0.045849374391010445
+S0 control: 3 Gaussian peaks,8,GMPFM,5,21,0.016259562591362017,0.03737920289724861
+S0 control: 3 Gaussian peaks,8,Gaussian mixture,1,3,0.25895185276158494,0.5073910735124716
+S0 control: 3 Gaussian peaks,8,Gaussian mixture,2,6,0.17351051774990667,0.389471365018108
+S0 control: 3 Gaussian peaks,8,Gaussian mixture,3,9,0.008774416778,0.01871170733962102
+S0 control: 3 Gaussian peaks,8,Gaussian mixture,4,12,0.012295119802748968,0.030486012215254377
+S0 control: 3 Gaussian peaks,8,Gaussian mixture,5,15,0.012291997426210139,0.038771486763539476
+S0 control: 3 Gaussian peaks,8,Gaussian mixture,6,18,0.022129186221551,0.23256453591332873
+S0 control: 3 Gaussian peaks,8,Triangular combination,1,3,0.27577258082022893,0.5779236533556645
+S0 control: 3 Gaussian peaks,8,Triangular combination,2,6,0.165148544681659,0.33693705123752105
+S0 control: 3 Gaussian peaks,8,Triangular combination,3,9,0.03329990198815391,0.10343734983827724
+S0 control: 3 Gaussian peaks,8,Triangular combination,4,12,0.030535313215896295,0.1079922447858943
+S0 control: 3 Gaussian peaks,8,Triangular combination,5,15,0.025439500753619046,0.07884449763172152
+S0 control: 3 Gaussian peaks,8,Triangular combination,6,18,0.02745264878797741,0.10799224479633426
+S0 control: 3 Gaussian peaks,9,B-spline,5,5,0.21659234769005412,0.4176212254348618
+S0 control: 3 Gaussian peaks,9,B-spline,9,9,0.1331304386560416,0.27965450526396374
+S0 control: 3 Gaussian peaks,9,B-spline,13,13,0.04703369990974147,0.12947862232261587
+S0 control: 3 Gaussian peaks,9,B-spline,17,17,0.01179876896663601,0.03549306029290489
+S0 control: 3 Gaussian peaks,9,B-spline,21,21,0.014192317080056588,0.05639219390884165
+S0 control: 3 Gaussian peaks,9,B-spline,25,25,0.014863836606147245,0.05559998952855989
+S0 control: 3 Gaussian peaks,9,GMPFM,1,5,0.22379591920768271,0.4559160347575983
+S0 control: 3 Gaussian peaks,9,GMPFM,2,9,0.14172450472676457,0.3839270746410968
+S0 control: 3 Gaussian peaks,9,GMPFM,3,13,0.009541645285968191,0.027553031459154997
+S0 control: 3 Gaussian peaks,9,GMPFM,4,17,0.014110271179719901,0.04422069813847229
+S0 control: 3 Gaussian peaks,9,GMPFM,5,21,0.014962224712929894,0.03579441103760572
+S0 control: 3 Gaussian peaks,9,Gaussian mixture,1,3,0.2600630671985185,0.5432372889794741
+S0 control: 3 Gaussian peaks,9,Gaussian mixture,2,6,0.1687536114114872,0.3432374919788986
+S0 control: 3 Gaussian peaks,9,Gaussian mixture,3,9,0.006895931761522752,0.015235143088918823
+S0 control: 3 Gaussian peaks,9,Gaussian mixture,4,12,0.009049565609007208,0.03168130122830687
+S0 control: 3 Gaussian peaks,9,Gaussian mixture,5,15,0.012117700424429714,0.03677868090571085
+S0 control: 3 Gaussian peaks,9,Gaussian mixture,6,18,0.013409401722638572,0.03673268298234961
+S0 control: 3 Gaussian peaks,9,Triangular combination,1,3,0.26821915111335853,0.5578317770247057
+S0 control: 3 Gaussian peaks,9,Triangular combination,2,6,0.16368769100118263,0.33630257481528086
+S0 control: 3 Gaussian peaks,9,Triangular combination,3,9,0.03213130975826129,0.08119254616837537
+S0 control: 3 Gaussian peaks,9,Triangular combination,4,12,0.02326659822678815,0.0714938547692403
+S0 control: 3 Gaussian peaks,9,Triangular combination,5,15,0.023374399588030764,0.0714105412743048
+S0 control: 3 Gaussian peaks,9,Triangular combination,6,18,0.02286617762703349,0.07149385471655889
+S0 control: 3 Gaussian peaks,10,B-spline,5,5,0.21687751920665885,0.4080654142824289
+S0 control: 3 Gaussian peaks,10,B-spline,9,9,0.13144604597204315,0.28925232423152825
+S0 control: 3 Gaussian peaks,10,B-spline,13,13,0.04475088331704889,0.12506644566173486
+S0 control: 3 Gaussian peaks,10,B-spline,17,17,0.012234402596470151,0.03194891707290902
+S0 control: 3 Gaussian peaks,10,B-spline,21,21,0.013090237835819122,0.05492914107832614
+S0 control: 3 Gaussian peaks,10,B-spline,25,25,0.012814168262086985,0.04890240695965224
+S0 control: 3 Gaussian peaks,10,GMPFM,1,5,0.2230460111178989,0.42522259504168497
+S0 control: 3 Gaussian peaks,10,GMPFM,2,9,0.14144099633529789,0.3798448269416671
+S0 control: 3 Gaussian peaks,10,GMPFM,3,13,0.008061643627447693,0.025902082905630786
+S0 control: 3 Gaussian peaks,10,GMPFM,4,17,0.014750923570181866,0.046892303565899796
+S0 control: 3 Gaussian peaks,10,GMPFM,5,21,0.015616319817748912,0.052245167816138416
+S0 control: 3 Gaussian peaks,10,Gaussian mixture,1,3,0.25773823784971095,0.5018476206008773
+S0 control: 3 Gaussian peaks,10,Gaussian mixture,2,6,0.16956703311079663,0.3798294555063632
+S0 control: 3 Gaussian peaks,10,Gaussian mixture,3,9,0.006697709753668444,0.013947862343827028
+S0 control: 3 Gaussian peaks,10,Gaussian mixture,4,12,0.010892703649701758,0.028511651860968726
+S0 control: 3 Gaussian peaks,10,Gaussian mixture,5,15,0.015201932682257517,0.11841748909166627
+S0 control: 3 Gaussian peaks,10,Gaussian mixture,6,18,0.02900791525233431,0.32951894931439396
+S0 control: 3 Gaussian peaks,10,Triangular combination,1,3,0.26757323118633136,0.5430571053545983
+S0 control: 3 Gaussian peaks,10,Triangular combination,2,6,0.18410886703004462,0.35767447135554487
+S0 control: 3 Gaussian peaks,10,Triangular combination,3,9,0.03383416227915229,0.10362938638423214
+S0 control: 3 Gaussian peaks,10,Triangular combination,4,12,0.026798845489157893,0.07569407104185488
+S0 control: 3 Gaussian peaks,10,Triangular combination,5,15,0.02309337689755413,0.0813081527167705
+S0 control: 3 Gaussian peaks,10,Triangular combination,6,18,0.024419913152813263,0.09387451627067411
+S0 control: 3 Gaussian peaks,11,B-spline,5,5,0.21738617166062393,0.3777082186622893
+S0 control: 3 Gaussian peaks,11,B-spline,9,9,0.13374029108770488,0.28594761022126747
+S0 control: 3 Gaussian peaks,11,B-spline,13,13,0.0454810933341889,0.12478384113057495
+S0 control: 3 Gaussian peaks,11,B-spline,17,17,0.012673404823235583,0.034229983099581474
+S0 control: 3 Gaussian peaks,11,B-spline,21,21,0.013741102066744174,0.037564822331626224
+S0 control: 3 Gaussian peaks,11,B-spline,25,25,0.013183891957814402,0.0396919008175816
+S0 control: 3 Gaussian peaks,11,GMPFM,1,5,0.22433574513596974,0.4531427495759446
+S0 control: 3 Gaussian peaks,11,GMPFM,2,9,0.14125283722905058,0.3996267203316946
+S0 control: 3 Gaussian peaks,11,GMPFM,3,13,0.008334015728055269,0.02086947093312619
+S0 control: 3 Gaussian peaks,11,GMPFM,4,17,0.011775241728083505,0.034662689745656006
+S0 control: 3 Gaussian peaks,11,GMPFM,5,21,0.012299908352535688,0.0332978350406512
+S0 control: 3 Gaussian peaks,11,Gaussian mixture,1,3,0.25786683378999375,0.49134792373950215
+S0 control: 3 Gaussian peaks,11,Gaussian mixture,2,6,0.1705130386500819,0.34990207892778874
+S0 control: 3 Gaussian peaks,11,Gaussian mixture,3,9,0.007154924340696184,0.018388374839708455
+S0 control: 3 Gaussian peaks,11,Gaussian mixture,4,12,0.010874455119756822,0.029829768086948094
+S0 control: 3 Gaussian peaks,11,Gaussian mixture,5,15,0.01126307268417027,0.030006920702837447
+S0 control: 3 Gaussian peaks,11,Gaussian mixture,6,18,0.011767667975217944,0.036272743382420126
+S0 control: 3 Gaussian peaks,11,Triangular combination,1,3,0.27297321852106743,0.5584682613586585
+S0 control: 3 Gaussian peaks,11,Triangular combination,2,6,0.16462160199520792,0.3237307940474252
+S0 control: 3 Gaussian peaks,11,Triangular combination,3,9,0.032525186380687764,0.10316236553310501
+S0 control: 3 Gaussian peaks,11,Triangular combination,4,12,0.023470373597920466,0.08877756349360644
+S0 control: 3 Gaussian peaks,11,Triangular combination,5,15,0.02248232450438718,0.09867492082189355
+S0 control: 3 Gaussian peaks,11,Triangular combination,6,18,0.02235230838753888,0.06219788890004829
+S0 control: 3 Gaussian peaks,12,B-spline,5,5,0.21770711776140858,0.4254082168342459
+S0 control: 3 Gaussian peaks,12,B-spline,9,9,0.13217583121236207,0.283869960995197
+S0 control: 3 Gaussian peaks,12,B-spline,13,13,0.044922693395390026,0.13012287144129908
+S0 control: 3 Gaussian peaks,12,B-spline,17,17,0.015647002601271595,0.041937025906527495
+S0 control: 3 Gaussian peaks,12,B-spline,21,21,0.015667466467362383,0.052933199716739425
+S0 control: 3 Gaussian peaks,12,B-spline,25,25,0.01984839825519273,0.09214741881815719
+S0 control: 3 Gaussian peaks,12,GMPFM,1,5,0.22299148089316959,0.4251487975866232
+S0 control: 3 Gaussian peaks,12,GMPFM,2,9,0.14273684814634074,0.43311489806377657
+S0 control: 3 Gaussian peaks,12,GMPFM,3,13,0.00918933193590402,0.023479471857082324
+S0 control: 3 Gaussian peaks,12,GMPFM,4,17,0.012160540773377124,0.07582969175669403
+S0 control: 3 Gaussian peaks,12,GMPFM,5,21,0.014110964533605531,0.03807452229212044
+S0 control: 3 Gaussian peaks,12,Gaussian mixture,1,3,0.2598841972808004,0.5201179540208238
+S0 control: 3 Gaussian peaks,12,Gaussian mixture,2,6,0.18896294160251456,0.598217399318125
+S0 control: 3 Gaussian peaks,12,Gaussian mixture,3,9,0.006117447735151758,0.015423706419860794
+S0 control: 3 Gaussian peaks,12,Gaussian mixture,4,12,0.010881542761768514,0.027700213361758763
+S0 control: 3 Gaussian peaks,12,Gaussian mixture,5,15,0.013229912590770252,0.031118421478773972
+S0 control: 3 Gaussian peaks,12,Gaussian mixture,6,18,0.014448221450752868,0.039788098511509995
+S0 control: 3 Gaussian peaks,12,Triangular combination,1,3,0.27832494702627686,0.65006900115324
+S0 control: 3 Gaussian peaks,12,Triangular combination,2,6,0.16537837898991073,0.348037949803608
+S0 control: 3 Gaussian peaks,12,Triangular combination,3,9,0.03340270238424273,0.09369838208401145
+S0 control: 3 Gaussian peaks,12,Triangular combination,4,12,0.025547451002794926,0.09090689615162961
+S0 control: 3 Gaussian peaks,12,Triangular combination,5,15,0.02339733093634884,0.09179083404755639
+S0 control: 3 Gaussian peaks,12,Triangular combination,6,18,0.02339733093398042,0.09179083411244582
+S0 control: 3 Gaussian peaks,13,B-spline,5,5,0.21962014151582032,0.43627488379486773
+S0 control: 3 Gaussian peaks,13,B-spline,9,9,0.13633857580755324,0.27104677753028966
+S0 control: 3 Gaussian peaks,13,B-spline,13,13,0.047200517751238937,0.10970830712835278
+S0 control: 3 Gaussian peaks,13,B-spline,17,17,0.012375269571790623,0.029336327770695704
+S0 control: 3 Gaussian peaks,13,B-spline,21,21,0.010730609056169892,0.046542406958990354
+S0 control: 3 Gaussian peaks,13,B-spline,25,25,0.012255854207104943,0.06003006645458843
+S0 control: 3 Gaussian peaks,13,GMPFM,1,5,0.22522936442408575,0.41292891925615166
+S0 control: 3 Gaussian peaks,13,GMPFM,2,9,0.14812092352810965,0.3268314984107033
+S0 control: 3 Gaussian peaks,13,GMPFM,3,13,0.007435000065270945,0.020458687729025926
+S0 control: 3 Gaussian peaks,13,GMPFM,4,17,0.05619096347707515,0.5336762224805338
+S0 control: 3 Gaussian peaks,13,GMPFM,5,21,0.010519718804242328,0.039561630987446805
+S0 control: 3 Gaussian peaks,13,Gaussian mixture,1,3,0.2605824968797026,0.45371270021272353
+S0 control: 3 Gaussian peaks,13,Gaussian mixture,2,6,0.1980310837337292,0.47518840336551493
+S0 control: 3 Gaussian peaks,13,Gaussian mixture,3,9,0.005914734714938054,0.011303873025566236
+S0 control: 3 Gaussian peaks,13,Gaussian mixture,4,12,0.008230295805055451,0.03156918374349893
+S0 control: 3 Gaussian peaks,13,Gaussian mixture,5,15,0.009471481007935083,0.026683125044045908
+S0 control: 3 Gaussian peaks,13,Gaussian mixture,6,18,0.06978206790170773,0.6866766593258866
+S0 control: 3 Gaussian peaks,13,Triangular combination,1,3,0.2695980763588543,0.4897181203417561
+S0 control: 3 Gaussian peaks,13,Triangular combination,2,6,0.18970408363989372,0.40494704489093003
+S0 control: 3 Gaussian peaks,13,Triangular combination,3,9,0.03110507492508074,0.09476976946768464
+S0 control: 3 Gaussian peaks,13,Triangular combination,4,12,0.029675101372366633,0.09868646540445049
+S0 control: 3 Gaussian peaks,13,Triangular combination,5,15,0.024814446040214204,0.09207911796798618
+S0 control: 3 Gaussian peaks,13,Triangular combination,6,18,0.025843294288380645,0.09763672985748494
+S0 control: 3 Gaussian peaks,14,B-spline,5,5,0.21926251423050974,0.4244908143479832
+S0 control: 3 Gaussian peaks,14,B-spline,9,9,0.13361936680698147,0.2535273068621192
+S0 control: 3 Gaussian peaks,14,B-spline,13,13,0.04550790589711607,0.11688150345508852
+S0 control: 3 Gaussian peaks,14,B-spline,17,17,0.014082965756698155,0.06943432368291778
+S0 control: 3 Gaussian peaks,14,B-spline,21,21,0.013981778549214542,0.08074679821087687
+S0 control: 3 Gaussian peaks,14,B-spline,25,25,0.013913134130951405,0.0683006863214393
+S0 control: 3 Gaussian peaks,14,GMPFM,1,5,0.2231610957000615,0.42076475493641624
+S0 control: 3 Gaussian peaks,14,GMPFM,2,9,0.147751422946904,0.36914017794951903
+S0 control: 3 Gaussian peaks,14,GMPFM,3,13,0.012194719675989396,0.037296465428772296
+S0 control: 3 Gaussian peaks,14,GMPFM,4,17,0.012334315961707363,0.03140378251917353
+S0 control: 3 Gaussian peaks,14,GMPFM,5,21,0.012852176574080595,0.05558836730852127
+S0 control: 3 Gaussian peaks,14,Gaussian mixture,1,3,0.26159025252127255,0.45185162206825724
+S0 control: 3 Gaussian peaks,14,Gaussian mixture,2,6,0.1711298124111989,0.3814086720891286
+S0 control: 3 Gaussian peaks,14,Gaussian mixture,3,9,0.00739413593611036,0.01627636640288821
+S0 control: 3 Gaussian peaks,14,Gaussian mixture,4,12,0.00905310851485537,0.018338086817033306
+S0 control: 3 Gaussian peaks,14,Gaussian mixture,5,15,0.009949080167013959,0.03504560343441347
+S0 control: 3 Gaussian peaks,14,Gaussian mixture,6,18,0.011337867075917558,0.03372516827042572
+S0 control: 3 Gaussian peaks,14,Triangular combination,1,3,0.2741557759610688,0.5452087332053416
+S0 control: 3 Gaussian peaks,14,Triangular combination,2,6,0.16515737862624083,0.3368780459359862
+S0 control: 3 Gaussian peaks,14,Triangular combination,3,9,0.032285936376424976,0.09188631469142623
+S0 control: 3 Gaussian peaks,14,Triangular combination,4,12,0.025825239554184153,0.07599043944303863
+S0 control: 3 Gaussian peaks,14,Triangular combination,5,15,0.023639234375878032,0.08354100142874388
+S0 control: 3 Gaussian peaks,14,Triangular combination,6,18,0.025527209582049206,0.09802912102613504
+S1 racing: flat-top brake / hold / sharp accel,0,B-spline,5,5,0.27418338538436116,0.740275839830072
+S1 racing: flat-top brake / hold / sharp accel,0,B-spline,9,9,0.16614761873527423,0.4722213730958096
+S1 racing: flat-top brake / hold / sharp accel,0,B-spline,13,13,0.09898253063212463,0.3339842843981062
+S1 racing: flat-top brake / hold / sharp accel,0,B-spline,17,17,0.07001646780142834,0.2668305107627845
+S1 racing: flat-top brake / hold / sharp accel,0,B-spline,21,21,0.05828459791145166,0.21256956553319578
+S1 racing: flat-top brake / hold / sharp accel,0,B-spline,25,25,0.0455282818928203,0.16515772887767777
+S1 racing: flat-top brake / hold / sharp accel,0,GMPFM,1,5,0.2862561085039488,0.98
+S1 racing: flat-top brake / hold / sharp accel,0,GMPFM,2,9,0.14459608562492698,0.6263969656394788
+S1 racing: flat-top brake / hold / sharp accel,0,GMPFM,3,13,0.02655451595247868,0.14600305999207952
+S1 racing: flat-top brake / hold / sharp accel,0,GMPFM,4,17,0.015660920850706354,0.09876393907565018
+S1 racing: flat-top brake / hold / sharp accel,0,GMPFM,5,21,0.015222836092646371,0.09142771536043226
+S1 racing: flat-top brake / hold / sharp accel,0,Gaussian mixture,1,3,0.29034070367100134,0.98
+S1 racing: flat-top brake / hold / sharp accel,0,Gaussian mixture,2,6,0.17780099597399332,0.6787821724057304
+S1 racing: flat-top brake / hold / sharp accel,0,Gaussian mixture,3,9,0.06419434596138528,0.17380976211284538
+S1 racing: flat-top brake / hold / sharp accel,0,Gaussian mixture,4,12,0.05262446318767541,0.1548133350829817
+S1 racing: flat-top brake / hold / sharp accel,0,Gaussian mixture,5,15,0.03708943672479976,0.10997639005414914
+S1 racing: flat-top brake / hold / sharp accel,0,Gaussian mixture,6,18,0.03027673162673786,0.12957070236047907
+S1 racing: flat-top brake / hold / sharp accel,0,Triangular combination,1,3,0.2891672613904866,0.7933654594655775
+S1 racing: flat-top brake / hold / sharp accel,0,Triangular combination,2,6,0.1943112714998827,0.6239316193915465
+S1 racing: flat-top brake / hold / sharp accel,0,Triangular combination,3,9,0.10059240708642031,0.24909513243230497
+S1 racing: flat-top brake / hold / sharp accel,0,Triangular combination,4,12,0.0769729603118366,0.24879592212390156
+S1 racing: flat-top brake / hold / sharp accel,0,Triangular combination,5,15,0.06846636093553014,0.252604896237781
+S1 racing: flat-top brake / hold / sharp accel,0,Triangular combination,6,18,0.04503070422586869,0.15674625006828535
+S1 racing: flat-top brake / hold / sharp accel,1,B-spline,5,5,0.27050836017750546,0.6681831688230604
+S1 racing: flat-top brake / hold / sharp accel,1,B-spline,9,9,0.16630304319775646,0.4499324975647506
+S1 racing: flat-top brake / hold / sharp accel,1,B-spline,13,13,0.09596758235708341,0.32224780878780807
+S1 racing: flat-top brake / hold / sharp accel,1,B-spline,17,17,0.06737958537060891,0.2729643892606415
+S1 racing: flat-top brake / hold / sharp accel,1,B-spline,21,21,0.05485338573988478,0.2435002054532801
+S1 racing: flat-top brake / hold / sharp accel,1,B-spline,25,25,0.04370230784362621,0.1971173445228518
+S1 racing: flat-top brake / hold / sharp accel,1,GMPFM,1,5,0.286246822314236,0.98
+S1 racing: flat-top brake / hold / sharp accel,1,GMPFM,2,9,0.14458227356653322,0.6097988553905149
+S1 racing: flat-top brake / hold / sharp accel,1,GMPFM,3,13,0.025574053438462984,0.16090985399959967
+S1 racing: flat-top brake / hold / sharp accel,1,GMPFM,4,17,0.011729853811451873,0.07055154599571845
+S1 racing: flat-top brake / hold / sharp accel,1,GMPFM,5,21,0.01114743652216517,0.061242768376598145
+S1 racing: flat-top brake / hold / sharp accel,1,Gaussian mixture,1,3,0.29263049424432297,0.7687551518550177
+S1 racing: flat-top brake / hold / sharp accel,1,Gaussian mixture,2,6,0.17777811236643376,0.642418373133693
+S1 racing: flat-top brake / hold / sharp accel,1,Gaussian mixture,3,9,0.06362931134814422,0.21255909703497056
+S1 racing: flat-top brake / hold / sharp accel,1,Gaussian mixture,4,12,0.052188851680672124,0.2123252774737624
+S1 racing: flat-top brake / hold / sharp accel,1,Gaussian mixture,5,15,0.03604338446544517,0.10151602146313454
+S1 racing: flat-top brake / hold / sharp accel,1,Gaussian mixture,6,18,0.03499878130201247,0.11616925056335559
+S1 racing: flat-top brake / hold / sharp accel,1,Triangular combination,1,3,0.2994086063777929,0.98
+S1 racing: flat-top brake / hold / sharp accel,1,Triangular combination,2,6,0.19359810059949828,0.5881553918464106
+S1 racing: flat-top brake / hold / sharp accel,1,Triangular combination,3,9,0.10144498761323366,0.25936204745587355
+S1 racing: flat-top brake / hold / sharp accel,1,Triangular combination,4,12,0.07850225072428388,0.29459881082643735
+S1 racing: flat-top brake / hold / sharp accel,1,Triangular combination,5,15,0.06621624882881226,0.29459881069022165
+S1 racing: flat-top brake / hold / sharp accel,1,Triangular combination,6,18,0.06608005054125701,0.29971667423826465
+S1 racing: flat-top brake / hold / sharp accel,2,B-spline,5,5,0.27477997854863323,0.6427605133354315
+S1 racing: flat-top brake / hold / sharp accel,2,B-spline,9,9,0.1676594391953821,0.4684153579435266
+S1 racing: flat-top brake / hold / sharp accel,2,B-spline,13,13,0.09753830024694686,0.3455296434527293
+S1 racing: flat-top brake / hold / sharp accel,2,B-spline,17,17,0.06795310234127858,0.2997972797226862
+S1 racing: flat-top brake / hold / sharp accel,2,B-spline,21,21,0.0567058088291711,0.26915445732342236
+S1 racing: flat-top brake / hold / sharp accel,2,B-spline,25,25,0.043793739903447926,0.21501086114412815
+S1 racing: flat-top brake / hold / sharp accel,2,GMPFM,1,5,0.28626841923138713,0.98
+S1 racing: flat-top brake / hold / sharp accel,2,GMPFM,2,9,0.14454454796152397,0.6254572166484997
+S1 racing: flat-top brake / hold / sharp accel,2,GMPFM,3,13,0.032261676172994073,0.18388773916102474
+S1 racing: flat-top brake / hold / sharp accel,2,GMPFM,4,17,0.011867800036682445,0.029020419454059976
+S1 racing: flat-top brake / hold / sharp accel,2,GMPFM,5,21,0.01738323934000453,0.06360101124676121
+S1 racing: flat-top brake / hold / sharp accel,2,Gaussian mixture,1,3,0.2903208573792565,0.98
+S1 racing: flat-top brake / hold / sharp accel,2,Gaussian mixture,2,6,0.17923187298258197,0.6396854263568208
+S1 racing: flat-top brake / hold / sharp accel,2,Gaussian mixture,3,9,0.06408801304032916,0.23303440766758232
+S1 racing: flat-top brake / hold / sharp accel,2,Gaussian mixture,4,12,0.05330574239992437,0.23277099023318315
+S1 racing: flat-top brake / hold / sharp accel,2,Gaussian mixture,5,15,0.042565525096859916,0.18134847227331585
+S1 racing: flat-top brake / hold / sharp accel,2,Gaussian mixture,6,18,0.037346405160580985,0.19965126829605784
+S1 racing: flat-top brake / hold / sharp accel,2,Triangular combination,1,3,0.3000467360176127,0.98
+S1 racing: flat-top brake / hold / sharp accel,2,Triangular combination,2,6,0.19497290746691773,0.5907510154683191
+S1 racing: flat-top brake / hold / sharp accel,2,Triangular combination,3,9,0.10183264299209693,0.3105659682995081
+S1 racing: flat-top brake / hold / sharp accel,2,Triangular combination,4,12,0.08944042507566174,0.348041265958697
+S1 racing: flat-top brake / hold / sharp accel,2,Triangular combination,5,15,0.08355250781856505,0.3480412657693983
+S1 racing: flat-top brake / hold / sharp accel,2,Triangular combination,6,18,0.07356706526354471,0.5109128731560151
+S1 racing: flat-top brake / hold / sharp accel,3,B-spline,5,5,0.27119018795649064,0.6728777538620441
+S1 racing: flat-top brake / hold / sharp accel,3,B-spline,9,9,0.16661845069095646,0.5461100436075239
+S1 racing: flat-top brake / hold / sharp accel,3,B-spline,13,13,0.09750677287703952,0.3872617426223356
+S1 racing: flat-top brake / hold / sharp accel,3,B-spline,17,17,0.07010393852624479,0.33295825191427175
+S1 racing: flat-top brake / hold / sharp accel,3,B-spline,21,21,0.060272015236113016,0.3321223529602847
+S1 racing: flat-top brake / hold / sharp accel,3,B-spline,25,25,0.04856001161524962,0.28911411830214784
+S1 racing: flat-top brake / hold / sharp accel,3,GMPFM,1,5,0.2862564019656827,0.98
+S1 racing: flat-top brake / hold / sharp accel,3,GMPFM,2,9,0.1428977224444673,0.66463265823126
+S1 racing: flat-top brake / hold / sharp accel,3,GMPFM,3,13,0.029228846055082854,0.23581588091403538
+S1 racing: flat-top brake / hold / sharp accel,3,GMPFM,4,17,0.017687402893018414,0.16884325197715988
+S1 racing: flat-top brake / hold / sharp accel,3,GMPFM,5,21,0.01898181298108645,0.17018265021333157
+S1 racing: flat-top brake / hold / sharp accel,3,Gaussian mixture,1,3,0.2902193791952024,0.98
+S1 racing: flat-top brake / hold / sharp accel,3,Gaussian mixture,2,6,0.17851330432903545,0.6934393811853209
+S1 racing: flat-top brake / hold / sharp accel,3,Gaussian mixture,3,9,0.06629810407778361,0.3249526126446174
+S1 racing: flat-top brake / hold / sharp accel,3,Gaussian mixture,4,12,0.056001923537632586,0.3246367778951331
+S1 racing: flat-top brake / hold / sharp accel,3,Gaussian mixture,5,15,0.03875221531625148,0.1652339964136762
+S1 racing: flat-top brake / hold / sharp accel,3,Gaussian mixture,6,18,0.025411400759358504,0.1651266937348541
+S1 racing: flat-top brake / hold / sharp accel,3,Triangular combination,1,3,0.29947925992867563,0.98
+S1 racing: flat-top brake / hold / sharp accel,3,Triangular combination,2,6,0.19927021411809498,0.7324197341350405
+S1 racing: flat-top brake / hold / sharp accel,3,Triangular combination,3,9,0.10021561217356328,0.27226614345801425
+S1 racing: flat-top brake / hold / sharp accel,3,Triangular combination,4,12,0.07880285073152263,0.25301856697480196
+S1 racing: flat-top brake / hold / sharp accel,3,Triangular combination,5,15,0.0744375626476734,0.23205714433658353
+S1 racing: flat-top brake / hold / sharp accel,3,Triangular combination,6,18,0.06578671834046994,0.25301856694353786
+S1 racing: flat-top brake / hold / sharp accel,4,B-spline,5,5,0.27106788941750265,0.587132085813014
+S1 racing: flat-top brake / hold / sharp accel,4,B-spline,9,9,0.16525456931964497,0.45889474042037637
+S1 racing: flat-top brake / hold / sharp accel,4,B-spline,13,13,0.0962437809441103,0.3461102058973071
+S1 racing: flat-top brake / hold / sharp accel,4,B-spline,17,17,0.06952607742985284,0.30853956319741216
+S1 racing: flat-top brake / hold / sharp accel,4,B-spline,21,21,0.05836555036851652,0.2794630587442908
+S1 racing: flat-top brake / hold / sharp accel,4,B-spline,25,25,0.04580598594246029,0.22791672318418377
+S1 racing: flat-top brake / hold / sharp accel,4,GMPFM,1,5,0.29078022638534573,0.5733167289077559
+S1 racing: flat-top brake / hold / sharp accel,4,GMPFM,2,9,0.14575810944301507,0.5830755617336625
+S1 racing: flat-top brake / hold / sharp accel,4,GMPFM,3,13,0.026173579421371128,0.19826768168582787
+S1 racing: flat-top brake / hold / sharp accel,4,GMPFM,4,17,0.01462429962574193,0.08051392676847724
+S1 racing: flat-top brake / hold / sharp accel,4,GMPFM,5,21,0.017327963064163385,0.05254108663631052
+S1 racing: flat-top brake / hold / sharp accel,4,Gaussian mixture,1,3,0.29261940238482587,0.7225396850570804
+S1 racing: flat-top brake / hold / sharp accel,4,Gaussian mixture,2,6,0.1810463925367239,0.6124372322591445
+S1 racing: flat-top brake / hold / sharp accel,4,Gaussian mixture,3,9,0.064656437351067,0.2493544340749677
+S1 racing: flat-top brake / hold / sharp accel,4,Gaussian mixture,4,12,0.052858819308875635,0.24925579939773024
+S1 racing: flat-top brake / hold / sharp accel,4,Gaussian mixture,5,15,0.040833008441915744,0.13026628072509028
+S1 racing: flat-top brake / hold / sharp accel,4,Gaussian mixture,6,18,0.02841453172116274,0.13012931393685667
+S1 racing: flat-top brake / hold / sharp accel,4,Triangular combination,1,3,0.2878729010979018,0.7917297897789115
+S1 racing: flat-top brake / hold / sharp accel,4,Triangular combination,2,6,0.19851335540352047,0.5961291759336749
+S1 racing: flat-top brake / hold / sharp accel,4,Triangular combination,3,9,0.09885419512037,0.2660909360677173
+S1 racing: flat-top brake / hold / sharp accel,4,Triangular combination,4,12,0.07778110429595196,0.3056581451477488
+S1 racing: flat-top brake / hold / sharp accel,4,Triangular combination,5,15,0.0777352230240124,0.30549452408084865
+S1 racing: flat-top brake / hold / sharp accel,4,Triangular combination,6,18,0.06075509675865478,0.19968254379852923
+S1 racing: flat-top brake / hold / sharp accel,5,B-spline,5,5,0.2818971912253753,0.7812486532728968
+S1 racing: flat-top brake / hold / sharp accel,5,B-spline,9,9,0.16822110763307171,0.48677374752911645
+S1 racing: flat-top brake / hold / sharp accel,5,B-spline,13,13,0.09919137834972962,0.3435752727951192
+S1 racing: flat-top brake / hold / sharp accel,5,B-spline,17,17,0.0703151175842335,0.27484887256714874
+S1 racing: flat-top brake / hold / sharp accel,5,B-spline,21,21,0.05924888162273674,0.22720634340615703
+S1 racing: flat-top brake / hold / sharp accel,5,B-spline,25,25,0.048098716381231074,0.2079727164572034
+S1 racing: flat-top brake / hold / sharp accel,5,GMPFM,1,5,0.29364480184738856,0.7749720559244445
+S1 racing: flat-top brake / hold / sharp accel,5,GMPFM,2,9,0.14444077341704628,0.6136591494723797
+S1 racing: flat-top brake / hold / sharp accel,5,GMPFM,3,13,0.02646496715782015,0.18157280565648282
+S1 racing: flat-top brake / hold / sharp accel,5,GMPFM,4,17,0.018218427308024688,0.12262107975638015
+S1 racing: flat-top brake / hold / sharp accel,5,GMPFM,5,21,0.022536705948025034,0.1268829509384516
+S1 racing: flat-top brake / hold / sharp accel,5,Gaussian mixture,1,3,0.3045496021269053,0.7767541676565337
+S1 racing: flat-top brake / hold / sharp accel,5,Gaussian mixture,2,6,0.17846211159959324,0.6698928325163458
+S1 racing: flat-top brake / hold / sharp accel,5,Gaussian mixture,3,9,0.06372928412730734,0.22796270551022801
+S1 racing: flat-top brake / hold / sharp accel,5,Gaussian mixture,4,12,0.05129926224298877,0.22790458669876001
+S1 racing: flat-top brake / hold / sharp accel,5,Gaussian mixture,5,15,0.037750945828048436,0.1630895006905232
+S1 racing: flat-top brake / hold / sharp accel,5,Gaussian mixture,6,18,0.024887155294866903,0.16306506633678808
+S1 racing: flat-top brake / hold / sharp accel,5,Triangular combination,1,3,0.2971165008125805,0.7715779071267873
+S1 racing: flat-top brake / hold / sharp accel,5,Triangular combination,2,6,0.24671946125322655,0.6202896978151038
+S1 racing: flat-top brake / hold / sharp accel,5,Triangular combination,3,9,0.10442161860199206,0.30452583886726986
+S1 racing: flat-top brake / hold / sharp accel,5,Triangular combination,4,12,0.09700988230459902,0.30452583852308895
+S1 racing: flat-top brake / hold / sharp accel,5,Triangular combination,5,15,0.07782201980436192,0.24867234185876116
+S1 racing: flat-top brake / hold / sharp accel,5,Triangular combination,6,18,0.07597942033563929,0.2920889094615113
+S1 racing: flat-top brake / hold / sharp accel,6,B-spline,5,5,0.2721919066258672,0.7205076678321627
+S1 racing: flat-top brake / hold / sharp accel,6,B-spline,9,9,0.16550998148735083,0.47070334470743014
+S1 racing: flat-top brake / hold / sharp accel,6,B-spline,13,13,0.0962359090322001,0.32156910633136826
+S1 racing: flat-top brake / hold / sharp accel,6,B-spline,17,17,0.0677982355014382,0.2776099892797521
+S1 racing: flat-top brake / hold / sharp accel,6,B-spline,21,21,0.055639320116924296,0.24640941602558886
+S1 racing: flat-top brake / hold / sharp accel,6,B-spline,25,25,0.043835851741256024,0.18788885617513085
+S1 racing: flat-top brake / hold / sharp accel,6,GMPFM,1,5,0.28626421563951454,0.98
+S1 racing: flat-top brake / hold / sharp accel,6,GMPFM,2,9,0.1450482919758806,0.5913279699812242
+S1 racing: flat-top brake / hold / sharp accel,6,GMPFM,3,13,0.026349427185995724,0.1536050732380655
+S1 racing: flat-top brake / hold / sharp accel,6,GMPFM,4,17,0.015870062056659206,0.09427715431149464
+S1 racing: flat-top brake / hold / sharp accel,6,GMPFM,5,21,0.016968147350753908,0.0941770502314977
+S1 racing: flat-top brake / hold / sharp accel,6,Gaussian mixture,1,3,0.29282748508443807,0.7505331540891083
+S1 racing: flat-top brake / hold / sharp accel,6,Gaussian mixture,2,6,0.1784127285315071,0.6441813996894107
+S1 racing: flat-top brake / hold / sharp accel,6,Gaussian mixture,3,9,0.06333731049889753,0.21421686982149635
+S1 racing: flat-top brake / hold / sharp accel,6,Gaussian mixture,4,12,0.051856769456801725,0.21408234645505875
+S1 racing: flat-top brake / hold / sharp accel,6,Gaussian mixture,5,15,0.03590335526787527,0.10472640082388737
+S1 racing: flat-top brake / hold / sharp accel,6,Gaussian mixture,6,18,0.024201860488710647,0.09029939704708556
+S1 racing: flat-top brake / hold / sharp accel,6,Triangular combination,1,3,0.2995023043280026,0.98
+S1 racing: flat-top brake / hold / sharp accel,6,Triangular combination,2,6,0.19434823330740347,0.5893869094830755
+S1 racing: flat-top brake / hold / sharp accel,6,Triangular combination,3,9,0.09997094458271213,0.26155669843308615
+S1 racing: flat-top brake / hold / sharp accel,6,Triangular combination,4,12,0.09099396867089017,0.2615566983819566
+S1 racing: flat-top brake / hold / sharp accel,6,Triangular combination,5,15,0.06616732124613901,0.29699901731083755
+S1 racing: flat-top brake / hold / sharp accel,6,Triangular combination,6,18,0.06229792846662128,0.2969990170007083
+S1 racing: flat-top brake / hold / sharp accel,7,B-spline,5,5,0.2745384939076393,0.740921577185019
+S1 racing: flat-top brake / hold / sharp accel,7,B-spline,9,9,0.16753323864044634,0.4226176383034028
+S1 racing: flat-top brake / hold / sharp accel,7,B-spline,13,13,0.09633538773973928,0.32838836988908626
+S1 racing: flat-top brake / hold / sharp accel,7,B-spline,17,17,0.0682632268426497,0.2598077251568872
+S1 racing: flat-top brake / hold / sharp accel,7,B-spline,21,21,0.05633630650881563,0.23026458296300523
+S1 racing: flat-top brake / hold / sharp accel,7,B-spline,25,25,0.04664523816886277,0.18632918165159063
+S1 racing: flat-top brake / hold / sharp accel,7,GMPFM,1,5,0.2872661524631445,0.7125506292185724
+S1 racing: flat-top brake / hold / sharp accel,7,GMPFM,2,9,0.14611393251395693,0.5848460770077983
+S1 racing: flat-top brake / hold / sharp accel,7,GMPFM,3,13,0.029724392563812874,0.1351510322002729
+S1 racing: flat-top brake / hold / sharp accel,7,GMPFM,4,17,0.014031093831939461,0.05040634248442577
+S1 racing: flat-top brake / hold / sharp accel,7,GMPFM,5,21,0.014688790440650256,0.07363036982094262
+S1 racing: flat-top brake / hold / sharp accel,7,Gaussian mixture,1,3,0.2945699231351261,0.7045181138239323
+S1 racing: flat-top brake / hold / sharp accel,7,Gaussian mixture,2,6,0.18059171117903286,0.6033859315167818
+S1 racing: flat-top brake / hold / sharp accel,7,Gaussian mixture,3,9,0.065903796700298,0.16913177404819357
+S1 racing: flat-top brake / hold / sharp accel,7,Gaussian mixture,4,12,0.05124621572306412,0.13802023291422005
+S1 racing: flat-top brake / hold / sharp accel,7,Gaussian mixture,5,15,0.034641851576800796,0.10161503689119834
+S1 racing: flat-top brake / hold / sharp accel,7,Gaussian mixture,6,18,0.02270124593136882,0.08323345058341403
+S1 racing: flat-top brake / hold / sharp accel,7,Triangular combination,1,3,0.29013424800587145,0.7745434660244641
+S1 racing: flat-top brake / hold / sharp accel,7,Triangular combination,2,6,0.2081216226491671,0.602429177133133
+S1 racing: flat-top brake / hold / sharp accel,7,Triangular combination,3,9,0.10338801894357326,0.27648954065638875
+S1 racing: flat-top brake / hold / sharp accel,7,Triangular combination,4,12,0.09395360544892385,0.2764895411764372
+S1 racing: flat-top brake / hold / sharp accel,7,Triangular combination,5,15,0.06661797538412502,0.19843934437707234
+S1 racing: flat-top brake / hold / sharp accel,7,Triangular combination,6,18,0.06352065828343814,0.2539913251264624
+S1 racing: flat-top brake / hold / sharp accel,8,B-spline,5,5,0.2735692041122565,0.586756992840415
+S1 racing: flat-top brake / hold / sharp accel,8,B-spline,9,9,0.1686733874717297,0.4451776820538341
+S1 racing: flat-top brake / hold / sharp accel,8,B-spline,13,13,0.09660182896330907,0.3151990384689668
+S1 racing: flat-top brake / hold / sharp accel,8,B-spline,17,17,0.06863378113465031,0.26643679984428115
+S1 racing: flat-top brake / hold / sharp accel,8,B-spline,21,21,0.060297966767967406,0.20263578802944276
+S1 racing: flat-top brake / hold / sharp accel,8,B-spline,25,25,0.050737880748692905,0.17692206981029823
+S1 racing: flat-top brake / hold / sharp accel,8,GMPFM,1,5,0.2863793784954494,0.98
+S1 racing: flat-top brake / hold / sharp accel,8,GMPFM,2,9,0.18605290090529786,0.6023845223033475
+S1 racing: flat-top brake / hold / sharp accel,8,GMPFM,3,13,0.030815220095209046,0.14365878190614478
+S1 racing: flat-top brake / hold / sharp accel,8,GMPFM,4,17,0.024949366716579192,0.10218319983660007
+S1 racing: flat-top brake / hold / sharp accel,8,GMPFM,5,21,0.016898163382710427,0.06972953837156637
+S1 racing: flat-top brake / hold / sharp accel,8,Gaussian mixture,1,3,0.2901872147079332,0.98
+S1 racing: flat-top brake / hold / sharp accel,8,Gaussian mixture,2,6,0.19441400460226813,0.6024291659768372
+S1 racing: flat-top brake / hold / sharp accel,8,Gaussian mixture,3,9,0.06682077737950984,0.16589309866004742
+S1 racing: flat-top brake / hold / sharp accel,8,Gaussian mixture,4,12,0.05789772420606551,0.16586308681180972
+S1 racing: flat-top brake / hold / sharp accel,8,Gaussian mixture,5,15,0.040866434643873385,0.1595655146864875
+S1 racing: flat-top brake / hold / sharp accel,8,Gaussian mixture,6,18,0.027317337253748842,0.10253605150816181
+S1 racing: flat-top brake / hold / sharp accel,8,Triangular combination,1,3,0.29965062957293603,0.98
+S1 racing: flat-top brake / hold / sharp accel,8,Triangular combination,2,6,0.19604921610111728,0.5550718089449499
+S1 racing: flat-top brake / hold / sharp accel,8,Triangular combination,3,9,0.10127456247058639,0.2880243615468685
+S1 racing: flat-top brake / hold / sharp accel,8,Triangular combination,4,12,0.08020659080249952,0.25017564839251993
+S1 racing: flat-top brake / hold / sharp accel,8,Triangular combination,5,15,0.07022530269968759,0.2489361205272791
+S1 racing: flat-top brake / hold / sharp accel,8,Triangular combination,6,18,0.07215417768839326,0.36155001512070295
+S1 racing: flat-top brake / hold / sharp accel,9,B-spline,5,5,0.2725557578275241,0.6342711868790122
+S1 racing: flat-top brake / hold / sharp accel,9,B-spline,9,9,0.16947299444062486,0.4911089965137982
+S1 racing: flat-top brake / hold / sharp accel,9,B-spline,13,13,0.09926731247561284,0.33958532704719646
+S1 racing: flat-top brake / hold / sharp accel,9,B-spline,17,17,0.06886555212118212,0.2839432946365342
+S1 racing: flat-top brake / hold / sharp accel,9,B-spline,21,21,0.05552760242298778,0.25174687727436273
+S1 racing: flat-top brake / hold / sharp accel,9,B-spline,25,25,0.044107041535857365,0.18246894130767033
+S1 racing: flat-top brake / hold / sharp accel,9,GMPFM,1,5,0.2858523538787805,0.77069097502496
+S1 racing: flat-top brake / hold / sharp accel,9,GMPFM,2,9,0.14474727003131113,0.6329704151585406
+S1 racing: flat-top brake / hold / sharp accel,9,GMPFM,3,13,0.026256263625887843,0.15991753390493302
+S1 racing: flat-top brake / hold / sharp accel,9,GMPFM,4,17,0.016922952608303017,0.07191900087892589
+S1 racing: flat-top brake / hold / sharp accel,9,GMPFM,5,21,0.013093039369305844,0.07233373239532925
+S1 racing: flat-top brake / hold / sharp accel,9,Gaussian mixture,1,3,0.293346591967053,0.7559076626118919
+S1 racing: flat-top brake / hold / sharp accel,9,Gaussian mixture,2,6,0.17753144273348448,0.6755378226686879
+S1 racing: flat-top brake / hold / sharp accel,9,Gaussian mixture,3,9,0.06398355303777567,0.19105378627982494
+S1 racing: flat-top brake / hold / sharp accel,9,Gaussian mixture,4,12,0.05285284039863262,0.19097096455625162
+S1 racing: flat-top brake / hold / sharp accel,9,Gaussian mixture,5,15,0.03795188029076379,0.11193639088731488
+S1 racing: flat-top brake / hold / sharp accel,9,Gaussian mixture,6,18,0.02644883426603505,0.09718836813728948
+S1 racing: flat-top brake / hold / sharp accel,9,Triangular combination,1,3,0.2895154124213343,0.8193204679327668
+S1 racing: flat-top brake / hold / sharp accel,9,Triangular combination,2,6,0.2011733514836388,0.7551418769334783
+S1 racing: flat-top brake / hold / sharp accel,9,Triangular combination,3,9,0.10292530002528762,0.30666943355250254
+S1 racing: flat-top brake / hold / sharp accel,9,Triangular combination,4,12,0.09416482372627012,0.3066694338750907
+S1 racing: flat-top brake / hold / sharp accel,9,Triangular combination,5,15,0.08432540002428533,0.38878647447440906
+S1 racing: flat-top brake / hold / sharp accel,9,Triangular combination,6,18,0.0727448389483339,0.38819838450121646
+S1 racing: flat-top brake / hold / sharp accel,10,B-spline,5,5,0.27240213865703616,0.6675684086561581
+S1 racing: flat-top brake / hold / sharp accel,10,B-spline,9,9,0.16559224581547113,0.46794711719953874
+S1 racing: flat-top brake / hold / sharp accel,10,B-spline,13,13,0.09625623626777728,0.32645240491635863
+S1 racing: flat-top brake / hold / sharp accel,10,B-spline,17,17,0.0675477429890884,0.2714013808869501
+S1 racing: flat-top brake / hold / sharp accel,10,B-spline,21,21,0.05594680142387274,0.22798682633378387
+S1 racing: flat-top brake / hold / sharp accel,10,B-spline,25,25,0.043523491537897314,0.17768684182797
+S1 racing: flat-top brake / hold / sharp accel,10,GMPFM,1,5,0.2865913431593545,0.745299949707239
+S1 racing: flat-top brake / hold / sharp accel,10,GMPFM,2,9,0.14599472342734177,0.5851509584942259
+S1 racing: flat-top brake / hold / sharp accel,10,GMPFM,3,13,0.027016748176796605,0.15673831434622487
+S1 racing: flat-top brake / hold / sharp accel,10,GMPFM,4,17,0.015122379197651923,0.0754052791525639
+S1 racing: flat-top brake / hold / sharp accel,10,GMPFM,5,21,0.01281757658317715,0.04878733367133725
+S1 racing: flat-top brake / hold / sharp accel,10,Gaussian mixture,1,3,0.29485169095933633,0.7316749293169409
+S1 racing: flat-top brake / hold / sharp accel,10,Gaussian mixture,2,6,0.1782613155747059,0.6388899166953677
+S1 racing: flat-top brake / hold / sharp accel,10,Gaussian mixture,3,9,0.06356975183949384,0.19857965088690543
+S1 racing: flat-top brake / hold / sharp accel,10,Gaussian mixture,4,12,0.0517684917609341,0.14073827917130866
+S1 racing: flat-top brake / hold / sharp accel,10,Gaussian mixture,5,15,0.03563443401066873,0.10282960628512507
+S1 racing: flat-top brake / hold / sharp accel,10,Gaussian mixture,6,18,0.02409964611556132,0.06633201763796781
+S1 racing: flat-top brake / hold / sharp accel,10,Triangular combination,1,3,0.2908395322821274,0.7823594569649163
+S1 racing: flat-top brake / hold / sharp accel,10,Triangular combination,2,6,0.19389606660948025,0.6022612197975465
+S1 racing: flat-top brake / hold / sharp accel,10,Triangular combination,3,9,0.10084674443897758,0.2711208530488415
+S1 racing: flat-top brake / hold / sharp accel,10,Triangular combination,4,12,0.09307729406769129,0.2711208530276299
+S1 racing: flat-top brake / hold / sharp accel,10,Triangular combination,5,15,0.09107980994229148,0.2711208529123784
+S1 racing: flat-top brake / hold / sharp accel,10,Triangular combination,6,18,0.06310686428445646,0.23923196526821255
+S1 racing: flat-top brake / hold / sharp accel,11,B-spline,5,5,0.27167823083304177,0.6558376774779442
+S1 racing: flat-top brake / hold / sharp accel,11,B-spline,9,9,0.16504220228794153,0.4702584328106306
+S1 racing: flat-top brake / hold / sharp accel,11,B-spline,13,13,0.09587084342133048,0.31761696189757327
+S1 racing: flat-top brake / hold / sharp accel,11,B-spline,17,17,0.06794744271039237,0.26903820524060784
+S1 racing: flat-top brake / hold / sharp accel,11,B-spline,21,21,0.056893261010409375,0.2345305461859536
+S1 racing: flat-top brake / hold / sharp accel,11,B-spline,25,25,0.04650660801115417,0.16513305144417356
+S1 racing: flat-top brake / hold / sharp accel,11,GMPFM,1,5,0.2848729318710734,0.7746309631066969
+S1 racing: flat-top brake / hold / sharp accel,11,GMPFM,2,9,0.14486426274641007,0.6292375778877244
+S1 racing: flat-top brake / hold / sharp accel,11,GMPFM,3,13,0.027897764315940866,0.14381342132685382
+S1 racing: flat-top brake / hold / sharp accel,11,GMPFM,4,17,0.018422064557547913,0.09483225590255484
+S1 racing: flat-top brake / hold / sharp accel,11,GMPFM,5,21,0.013408555071272131,0.048447394042650305
+S1 racing: flat-top brake / hold / sharp accel,11,Gaussian mixture,1,3,0.2905854057882989,0.98
+S1 racing: flat-top brake / hold / sharp accel,11,Gaussian mixture,2,6,0.1794367573581596,0.6634791993795472
+S1 racing: flat-top brake / hold / sharp accel,11,Gaussian mixture,3,9,0.06570445228263998,0.1882177029160762
+S1 racing: flat-top brake / hold / sharp accel,11,Gaussian mixture,4,12,0.052935341523534934,0.17630991038709465
+S1 racing: flat-top brake / hold / sharp accel,11,Gaussian mixture,5,15,0.04454748373018069,0.17629024357354794
+S1 racing: flat-top brake / hold / sharp accel,11,Gaussian mixture,6,18,0.034331054507681785,0.10727812667863035
+S1 racing: flat-top brake / hold / sharp accel,11,Triangular combination,1,3,0.28841589867150885,0.7943501974883372
+S1 racing: flat-top brake / hold / sharp accel,11,Triangular combination,2,6,0.19455255348128217,0.6028164471016864
+S1 racing: flat-top brake / hold / sharp accel,11,Triangular combination,3,9,0.0999205324688297,0.29539314552651297
+S1 racing: flat-top brake / hold / sharp accel,11,Triangular combination,4,12,0.09235590953560317,0.2953931457838683
+S1 racing: flat-top brake / hold / sharp accel,11,Triangular combination,5,15,0.07232355584191363,0.2885102206197252
+S1 racing: flat-top brake / hold / sharp accel,11,Triangular combination,6,18,0.0658711908277423,0.2885102216536247
+S1 racing: flat-top brake / hold / sharp accel,12,B-spline,5,5,0.2801040418022321,0.8950406638007073
+S1 racing: flat-top brake / hold / sharp accel,12,B-spline,9,9,0.1651377317979935,0.46839788905424273
+S1 racing: flat-top brake / hold / sharp accel,12,B-spline,13,13,0.09774382669981356,0.34179031585592434
+S1 racing: flat-top brake / hold / sharp accel,12,B-spline,17,17,0.06982302733262191,0.3024276227591608
+S1 racing: flat-top brake / hold / sharp accel,12,B-spline,21,21,0.05740426629065672,0.27808514118533867
+S1 racing: flat-top brake / hold / sharp accel,12,B-spline,25,25,0.046157845664914036,0.23641432179869226
+S1 racing: flat-top brake / hold / sharp accel,12,GMPFM,1,5,0.2864355789835852,0.7324643769989314
+S1 racing: flat-top brake / hold / sharp accel,12,GMPFM,2,9,0.1451221061527427,0.594731621839229
+S1 racing: flat-top brake / hold / sharp accel,12,GMPFM,3,13,0.0270195067702482,0.20228606274180694
+S1 racing: flat-top brake / hold / sharp accel,12,GMPFM,4,17,0.02919527110225466,0.20203722056535278
+S1 racing: flat-top brake / hold / sharp accel,12,GMPFM,5,21,0.015264194874046875,0.07405468530573067
+S1 racing: flat-top brake / hold / sharp accel,12,Gaussian mixture,1,3,0.2941853541888636,0.7162412371295777
+S1 racing: flat-top brake / hold / sharp accel,12,Gaussian mixture,2,6,0.18029349837092692,0.6178743961997218
+S1 racing: flat-top brake / hold / sharp accel,12,Gaussian mixture,3,9,0.06621920499061537,0.25410712360166454
+S1 racing: flat-top brake / hold / sharp accel,12,Gaussian mixture,4,12,0.055243867167895845,0.2540366570758601
+S1 racing: flat-top brake / hold / sharp accel,12,Gaussian mixture,5,15,0.04551540968604207,0.25402336624684607
+S1 racing: flat-top brake / hold / sharp accel,12,Gaussian mixture,6,18,0.027245625467841504,0.1239049736099942
+S1 racing: flat-top brake / hold / sharp accel,12,Triangular combination,1,3,0.2901946454107387,0.792490815954877
+S1 racing: flat-top brake / hold / sharp accel,12,Triangular combination,2,6,0.19700521838670304,0.5815007336554694
+S1 racing: flat-top brake / hold / sharp accel,12,Triangular combination,3,9,0.1054458024990089,0.31766223037461716
+S1 racing: flat-top brake / hold / sharp accel,12,Triangular combination,4,12,0.09892635123194289,0.31766222973214797
+S1 racing: flat-top brake / hold / sharp accel,12,Triangular combination,5,15,0.06942113863033111,0.267173592321333
+S1 racing: flat-top brake / hold / sharp accel,12,Triangular combination,6,18,0.06905549264962528,0.2671735914033282
+S1 racing: flat-top brake / hold / sharp accel,13,B-spline,5,5,0.2717461306024539,0.6198105874207435
+S1 racing: flat-top brake / hold / sharp accel,13,B-spline,9,9,0.1674974117543065,0.4675476868143309
+S1 racing: flat-top brake / hold / sharp accel,13,B-spline,13,13,0.09834177461917397,0.3318992158781293
+S1 racing: flat-top brake / hold / sharp accel,13,B-spline,17,17,0.0686667756263379,0.28803599598224294
+S1 racing: flat-top brake / hold / sharp accel,13,B-spline,21,21,0.05694304068140051,0.25876954574417466
+S1 racing: flat-top brake / hold / sharp accel,13,B-spline,25,25,0.04470231080371184,0.21957088395444302
+S1 racing: flat-top brake / hold / sharp accel,13,GMPFM,1,5,0.2909734414077674,0.574828593433244
+S1 racing: flat-top brake / hold / sharp accel,13,GMPFM,2,9,0.1451039259869685,0.5963524733974412
+S1 racing: flat-top brake / hold / sharp accel,13,GMPFM,3,13,0.02527314943268324,0.1945129720974893
+S1 racing: flat-top brake / hold / sharp accel,13,GMPFM,4,17,0.009661281968236457,0.042944715840496805
+S1 racing: flat-top brake / hold / sharp accel,13,GMPFM,5,21,0.012006368348139094,0.042849758879683786
+S1 racing: flat-top brake / hold / sharp accel,13,Gaussian mixture,1,3,0.2927304321350654,0.7203380995183262
+S1 racing: flat-top brake / hold / sharp accel,13,Gaussian mixture,2,6,0.17978272778022242,0.6535395371208492
+S1 racing: flat-top brake / hold / sharp accel,13,Gaussian mixture,3,9,0.06418402685975459,0.23996959299246923
+S1 racing: flat-top brake / hold / sharp accel,13,Gaussian mixture,4,12,0.053106810666227376,0.18006140102490042
+S1 racing: flat-top brake / hold / sharp accel,13,Gaussian mixture,5,15,0.03582963374254846,0.12048801978213042
+S1 racing: flat-top brake / hold / sharp accel,13,Gaussian mixture,6,18,0.02283375116200099,0.08549888341863521
+S1 racing: flat-top brake / hold / sharp accel,13,Triangular combination,1,3,0.2891502187503024,0.7782573223752276
+S1 racing: flat-top brake / hold / sharp accel,13,Triangular combination,2,6,0.20404751496718426,0.7260192287768812
+S1 racing: flat-top brake / hold / sharp accel,13,Triangular combination,3,9,0.10234140001704992,0.3119049328240766
+S1 racing: flat-top brake / hold / sharp accel,13,Triangular combination,4,12,0.07677465559381738,0.25121089763260174
+S1 racing: flat-top brake / hold / sharp accel,13,Triangular combination,5,15,0.06576662514780404,0.23829587242282013
+S1 racing: flat-top brake / hold / sharp accel,13,Triangular combination,6,18,0.06905616117517124,0.27198914751149383
+S1 racing: flat-top brake / hold / sharp accel,14,B-spline,5,5,0.27358908915499813,0.701466660743256
+S1 racing: flat-top brake / hold / sharp accel,14,B-spline,9,9,0.16877020988263033,0.5629880361142999
+S1 racing: flat-top brake / hold / sharp accel,14,B-spline,13,13,0.10068234998453501,0.41557422235022945
+S1 racing: flat-top brake / hold / sharp accel,14,B-spline,17,17,0.07336192639064736,0.3637320171852003
+S1 racing: flat-top brake / hold / sharp accel,14,B-spline,21,21,0.06072759541086831,0.3298338902502487
+S1 racing: flat-top brake / hold / sharp accel,14,B-spline,25,25,0.04666467172370953,0.26171154516358386
+S1 racing: flat-top brake / hold / sharp accel,14,GMPFM,1,5,0.28725463984971955,0.81320577335237
+S1 racing: flat-top brake / hold / sharp accel,14,GMPFM,2,9,0.1472581733096616,0.6559476489992792
+S1 racing: flat-top brake / hold / sharp accel,14,GMPFM,3,13,0.02914887266257378,0.23120915977064327
+S1 racing: flat-top brake / hold / sharp accel,14,GMPFM,4,17,0.02774628588956269,0.21568564584548966
+S1 racing: flat-top brake / hold / sharp accel,14,GMPFM,5,21,0.014376458257474009,0.05485568787887041
+S1 racing: flat-top brake / hold / sharp accel,14,Gaussian mixture,1,3,0.29032174790591136,0.98
+S1 racing: flat-top brake / hold / sharp accel,14,Gaussian mixture,2,6,0.18138265270137452,0.7280980572336438
+S1 racing: flat-top brake / hold / sharp accel,14,Gaussian mixture,3,9,0.06768978678966749,0.33547672680023755
+S1 racing: flat-top brake / hold / sharp accel,14,Gaussian mixture,4,12,0.05307334552510386,0.1724052847379962
+S1 racing: flat-top brake / hold / sharp accel,14,Gaussian mixture,5,15,0.036776606947627286,0.17069180863989397
+S1 racing: flat-top brake / hold / sharp accel,14,Gaussian mixture,6,18,0.024863098031987104,0.17043698663910278
+S1 racing: flat-top brake / hold / sharp accel,14,Triangular combination,1,3,0.28906939286109473,0.7939527310043393
+S1 racing: flat-top brake / hold / sharp accel,14,Triangular combination,2,6,0.20971726157810958,0.602429177133133
+S1 racing: flat-top brake / hold / sharp accel,14,Triangular combination,3,9,0.10409724082822691,0.27014091854708444
+S1 racing: flat-top brake / hold / sharp accel,14,Triangular combination,4,12,0.07874549901845734,0.27014091876075597
+S1 racing: flat-top brake / hold / sharp accel,14,Triangular combination,5,15,0.06743636071726213,0.21572659258502536
+S1 racing: flat-top brake / hold / sharp accel,14,Triangular combination,6,18,0.06728869563264163,0.21572659254356497
+S2 sudden obstacle: brake spike / hold / evasive,0,B-spline,5,5,0.1958851719258652,0.7246839969727824
+S2 sudden obstacle: brake spike / hold / evasive,0,B-spline,9,9,0.13395116741996207,0.5068614698060137
+S2 sudden obstacle: brake spike / hold / evasive,0,B-spline,13,13,0.11587656914397254,0.4792831497025475
+S2 sudden obstacle: brake spike / hold / evasive,0,B-spline,17,17,0.0924983951303296,0.423473343980479
+S2 sudden obstacle: brake spike / hold / evasive,0,B-spline,21,21,0.044973281509156686,0.34034181571998656
+S2 sudden obstacle: brake spike / hold / evasive,0,B-spline,25,25,0.039079578595426726,0.2712024502895629
+S2 sudden obstacle: brake spike / hold / evasive,0,GMPFM,1,5,0.1928482231959739,0.7382122654032147
+S2 sudden obstacle: brake spike / hold / evasive,0,GMPFM,2,9,0.12727959236347824,0.559290346071722
+S2 sudden obstacle: brake spike / hold / evasive,0,GMPFM,3,13,0.022490128692675415,0.19573456214293083
+S2 sudden obstacle: brake spike / hold / evasive,0,GMPFM,4,17,0.013056703352034491,0.08680058717317884
+S2 sudden obstacle: brake spike / hold / evasive,0,GMPFM,5,21,0.013354039910353901,0.08649814219923435
+S2 sudden obstacle: brake spike / hold / evasive,0,Gaussian mixture,1,3,0.2023910197847103,0.7505221917786731
+S2 sudden obstacle: brake spike / hold / evasive,0,Gaussian mixture,2,6,0.15030154461650605,0.6249888885924958
+S2 sudden obstacle: brake spike / hold / evasive,0,Gaussian mixture,3,9,0.03833459869963003,0.22583510312333743
+S2 sudden obstacle: brake spike / hold / evasive,0,Gaussian mixture,4,12,0.027358159542053756,0.0890242488570534
+S2 sudden obstacle: brake spike / hold / evasive,0,Gaussian mixture,5,15,0.01850759668723595,0.08895977376879993
+S2 sudden obstacle: brake spike / hold / evasive,0,Gaussian mixture,6,18,0.01629625865014298,0.08896508008090587
+S2 sudden obstacle: brake spike / hold / evasive,0,Triangular combination,1,3,0.20376911387699534,0.8003961350838513
+S2 sudden obstacle: brake spike / hold / evasive,0,Triangular combination,2,6,0.1516437355817072,0.6528926361348915
+S2 sudden obstacle: brake spike / hold / evasive,0,Triangular combination,3,9,0.04444001130407106,0.1924157938301393
+S2 sudden obstacle: brake spike / hold / evasive,0,Triangular combination,4,12,0.035069133003181645,0.1378021702402007
+S2 sudden obstacle: brake spike / hold / evasive,0,Triangular combination,5,15,0.03220134695915884,0.1053785404619722
+S2 sudden obstacle: brake spike / hold / evasive,0,Triangular combination,6,18,0.03784609616903065,0.16668803311645247
+S2 sudden obstacle: brake spike / hold / evasive,1,B-spline,5,5,0.19663640766695703,0.6543269549325524
+S2 sudden obstacle: brake spike / hold / evasive,1,B-spline,9,9,0.13745798576473708,0.4620524899639015
+S2 sudden obstacle: brake spike / hold / evasive,1,B-spline,13,13,0.1194758712267532,0.3887840366905344
+S2 sudden obstacle: brake spike / hold / evasive,1,B-spline,17,17,0.0964595299385444,0.3207818545216967
+S2 sudden obstacle: brake spike / hold / evasive,1,B-spline,21,21,0.045346805528091866,0.2627573774451698
+S2 sudden obstacle: brake spike / hold / evasive,1,B-spline,25,25,0.04029044792016717,0.23755068768979581
+S2 sudden obstacle: brake spike / hold / evasive,1,GMPFM,1,5,0.19297500355154265,0.720748955875445
+S2 sudden obstacle: brake spike / hold / evasive,1,GMPFM,2,9,0.12733423581493614,0.5533123640282798
+S2 sudden obstacle: brake spike / hold / evasive,1,GMPFM,3,13,0.02299043477801188,0.16529446915462942
+S2 sudden obstacle: brake spike / hold / evasive,1,GMPFM,4,17,0.011180150416275497,0.08015785910616768
+S2 sudden obstacle: brake spike / hold / evasive,1,GMPFM,5,21,0.013466829038896946,0.07964437977412653
+S2 sudden obstacle: brake spike / hold / evasive,1,Gaussian mixture,1,3,0.20385502503275058,0.6962785606991383
+S2 sudden obstacle: brake spike / hold / evasive,1,Gaussian mixture,2,6,0.15030547758757498,0.600014834790993
+S2 sudden obstacle: brake spike / hold / evasive,1,Gaussian mixture,3,9,0.03907061530588655,0.181846417795838
+S2 sudden obstacle: brake spike / hold / evasive,1,Gaussian mixture,4,12,0.027563526129809113,0.07475844290376021
+S2 sudden obstacle: brake spike / hold / evasive,1,Gaussian mixture,5,15,0.02587056373561842,0.07478608891427585
+S2 sudden obstacle: brake spike / hold / evasive,1,Gaussian mixture,6,18,0.019552526950115882,0.07595969496577337
+S2 sudden obstacle: brake spike / hold / evasive,1,Triangular combination,1,3,0.2044951179142171,0.774593312139228
+S2 sudden obstacle: brake spike / hold / evasive,1,Triangular combination,2,6,0.17568582104102085,0.8000000057011286
+S2 sudden obstacle: brake spike / hold / evasive,1,Triangular combination,3,9,0.04471698013188486,0.14741594150561999
+S2 sudden obstacle: brake spike / hold / evasive,1,Triangular combination,4,12,0.03467698577557243,0.10495598265993637
+S2 sudden obstacle: brake spike / hold / evasive,1,Triangular combination,5,15,0.03065699302214284,0.0835169940977066
+S2 sudden obstacle: brake spike / hold / evasive,1,Triangular combination,6,18,0.02355099954890439,0.08351699418925035
+S2 sudden obstacle: brake spike / hold / evasive,2,B-spline,5,5,0.19904803262345083,0.782349370994373
+S2 sudden obstacle: brake spike / hold / evasive,2,B-spline,9,9,0.1437583707699805,0.6185431935674381
+S2 sudden obstacle: brake spike / hold / evasive,2,B-spline,13,13,0.1271652896530492,0.5426317034910955
+S2 sudden obstacle: brake spike / hold / evasive,2,B-spline,17,17,0.10081959288529077,0.5077108418233061
+S2 sudden obstacle: brake spike / hold / evasive,2,B-spline,21,21,0.054746978086348784,0.4320040107558154
+S2 sudden obstacle: brake spike / hold / evasive,2,B-spline,25,25,0.04441709774136417,0.34732327121762996
+S2 sudden obstacle: brake spike / hold / evasive,2,GMPFM,1,5,0.19446134454543265,0.7564673242143504
+S2 sudden obstacle: brake spike / hold / evasive,2,GMPFM,2,9,0.12932963316064688,0.5225518593631402
+S2 sudden obstacle: brake spike / hold / evasive,2,GMPFM,3,13,0.031095804791808984,0.278769151159734
+S2 sudden obstacle: brake spike / hold / evasive,2,GMPFM,4,17,0.031021192766006782,0.2733444808394888
+S2 sudden obstacle: brake spike / hold / evasive,2,GMPFM,5,21,0.016512349942131053,0.12269192478989166
+S2 sudden obstacle: brake spike / hold / evasive,2,Gaussian mixture,1,3,0.20582896779782994,0.8017315445257016
+S2 sudden obstacle: brake spike / hold / evasive,2,Gaussian mixture,2,6,0.15322460275324962,0.5641207908667477
+S2 sudden obstacle: brake spike / hold / evasive,2,Gaussian mixture,3,9,0.049727006275144175,0.389498513529534
+S2 sudden obstacle: brake spike / hold / evasive,2,Gaussian mixture,4,12,0.027117952412478274,0.08467416072899081
+S2 sudden obstacle: brake spike / hold / evasive,2,Gaussian mixture,5,15,0.018483520824195247,0.07963328908005574
+S2 sudden obstacle: brake spike / hold / evasive,2,Gaussian mixture,6,18,0.018212142462645218,0.08001586538363503
+S2 sudden obstacle: brake spike / hold / evasive,2,Triangular combination,1,3,0.20521676075481118,0.8229835405722279
+S2 sudden obstacle: brake spike / hold / evasive,2,Triangular combination,2,6,0.18571986180955294,0.98
+S2 sudden obstacle: brake spike / hold / evasive,2,Triangular combination,3,9,0.05673108485301711,0.3822338529738033
+S2 sudden obstacle: brake spike / hold / evasive,2,Triangular combination,4,12,0.055485903180956475,0.3822338530638034
+S2 sudden obstacle: brake spike / hold / evasive,2,Triangular combination,5,15,0.03794651533735213,0.21149136043090078
+S2 sudden obstacle: brake spike / hold / evasive,2,Triangular combination,6,18,0.03446726620746914,0.21149136119085765
+S2 sudden obstacle: brake spike / hold / evasive,3,B-spline,5,5,0.19506298770237646,0.7554905390714861
+S2 sudden obstacle: brake spike / hold / evasive,3,B-spline,9,9,0.135639810603427,0.5619354436310671
+S2 sudden obstacle: brake spike / hold / evasive,3,B-spline,13,13,0.11764588621862773,0.5259927531816704
+S2 sudden obstacle: brake spike / hold / evasive,3,B-spline,17,17,0.09239634519680599,0.4522421568897199
+S2 sudden obstacle: brake spike / hold / evasive,3,B-spline,21,21,0.0486057183193096,0.38569388747659317
+S2 sudden obstacle: brake spike / hold / evasive,3,B-spline,25,25,0.04131033072606965,0.31060701327675344
+S2 sudden obstacle: brake spike / hold / evasive,3,GMPFM,1,5,0.19373045757213364,0.7541227221587951
+S2 sudden obstacle: brake spike / hold / evasive,3,GMPFM,2,9,0.12713000654727363,0.526710965853827
+S2 sudden obstacle: brake spike / hold / evasive,3,GMPFM,3,13,0.02588725589048423,0.23283484509684937
+S2 sudden obstacle: brake spike / hold / evasive,3,GMPFM,4,17,0.019879021908449018,0.17894121505266403
+S2 sudden obstacle: brake spike / hold / evasive,3,GMPFM,5,21,0.015748738367595543,0.1376964402639208
+S2 sudden obstacle: brake spike / hold / evasive,3,Gaussian mixture,1,3,0.20403802632473642,0.7855323764101014
+S2 sudden obstacle: brake spike / hold / evasive,3,Gaussian mixture,2,6,0.162437804279132,0.7784740741187338
+S2 sudden obstacle: brake spike / hold / evasive,3,Gaussian mixture,3,9,0.04271332243598243,0.32179744685644773
+S2 sudden obstacle: brake spike / hold / evasive,3,Gaussian mixture,4,12,0.038234839363121935,0.32608265210157783
+S2 sudden obstacle: brake spike / hold / evasive,3,Gaussian mixture,5,15,0.036790635762328536,0.32606339350421487
+S2 sudden obstacle: brake spike / hold / evasive,3,Gaussian mixture,6,18,0.021882423832293593,0.19717688389027532
+S2 sudden obstacle: brake spike / hold / evasive,3,Triangular combination,1,3,0.20488159417466364,0.821159105862641
+S2 sudden obstacle: brake spike / hold / evasive,3,Triangular combination,2,6,0.16625638975044002,0.8424799290533656
+S2 sudden obstacle: brake spike / hold / evasive,3,Triangular combination,3,9,0.04603196646355817,0.2490946675486413
+S2 sudden obstacle: brake spike / hold / evasive,3,Triangular combination,4,12,0.03685619752480073,0.20263785899864817
+S2 sudden obstacle: brake spike / hold / evasive,3,Triangular combination,5,15,0.03759477393525631,0.23260587294368895
+S2 sudden obstacle: brake spike / hold / evasive,3,Triangular combination,6,18,0.03192891275585812,0.22747954955849936
+S2 sudden obstacle: brake spike / hold / evasive,4,B-spline,5,5,0.19717684537962984,0.685660620627897
+S2 sudden obstacle: brake spike / hold / evasive,4,B-spline,9,9,0.1363142602445448,0.4436149492479441
+S2 sudden obstacle: brake spike / hold / evasive,4,B-spline,13,13,0.11824857481474958,0.3882185005207842
+S2 sudden obstacle: brake spike / hold / evasive,4,B-spline,17,17,0.0949902979482465,0.3376877345871514
+S2 sudden obstacle: brake spike / hold / evasive,4,B-spline,21,21,0.04693498635480789,0.29150479280157426
+S2 sudden obstacle: brake spike / hold / evasive,4,B-spline,25,25,0.03847024199814594,0.26111707289907937
+S2 sudden obstacle: brake spike / hold / evasive,4,GMPFM,1,5,0.19541031923301783,0.6996244965153744
+S2 sudden obstacle: brake spike / hold / evasive,4,GMPFM,2,9,0.12912887032864348,0.49186671321907877
+S2 sudden obstacle: brake spike / hold / evasive,4,GMPFM,3,13,0.02551759251494498,0.1887170411873157
+S2 sudden obstacle: brake spike / hold / evasive,4,GMPFM,4,17,0.01833207999997736,0.11806877617423539
+S2 sudden obstacle: brake spike / hold / evasive,4,GMPFM,5,21,0.01834488211984709,0.10473807782654576
+S2 sudden obstacle: brake spike / hold / evasive,4,Gaussian mixture,1,3,0.20457207756739723,0.710964450889688
+S2 sudden obstacle: brake spike / hold / evasive,4,Gaussian mixture,2,6,0.15229781130624281,0.5601793708875984
+S2 sudden obstacle: brake spike / hold / evasive,4,Gaussian mixture,3,9,0.04019981286926897,0.21373042221951088
+S2 sudden obstacle: brake spike / hold / evasive,4,Gaussian mixture,4,12,0.028926760930281206,0.08279013275174751
+S2 sudden obstacle: brake spike / hold / evasive,4,Gaussian mixture,5,15,0.028604970613167986,0.08282424060089477
+S2 sudden obstacle: brake spike / hold / evasive,4,Gaussian mixture,6,18,0.02006283038281264,0.0845984153511875
+S2 sudden obstacle: brake spike / hold / evasive,4,Triangular combination,1,3,0.20553178300070718,0.7776645445312138
+S2 sudden obstacle: brake spike / hold / evasive,4,Triangular combination,2,6,0.15392530393741743,0.5937460439943857
+S2 sudden obstacle: brake spike / hold / evasive,4,Triangular combination,3,9,0.048342688888811575,0.1953811068702055
+S2 sudden obstacle: brake spike / hold / evasive,4,Triangular combination,4,12,0.04735886423112607,0.19597816405182933
+S2 sudden obstacle: brake spike / hold / evasive,4,Triangular combination,5,15,0.03101454970784705,0.1109806030573171
+S2 sudden obstacle: brake spike / hold / evasive,4,Triangular combination,6,18,0.028831105711157785,0.08333059907821844
+S2 sudden obstacle: brake spike / hold / evasive,5,B-spline,5,5,0.19771343730991725,0.6566122387163005
+S2 sudden obstacle: brake spike / hold / evasive,5,B-spline,9,9,0.13619046307753446,0.497988069027535
+S2 sudden obstacle: brake spike / hold / evasive,5,B-spline,13,13,0.11816631584776335,0.45200672969053224
+S2 sudden obstacle: brake spike / hold / evasive,5,B-spline,17,17,0.09305194623544562,0.4096725158817486
+S2 sudden obstacle: brake spike / hold / evasive,5,B-spline,21,21,0.04502960110015821,0.30268110145126215
+S2 sudden obstacle: brake spike / hold / evasive,5,B-spline,25,25,0.03844126327219333,0.25897986666103057
+S2 sudden obstacle: brake spike / hold / evasive,5,GMPFM,1,5,0.19510202528857956,0.697577170573763
+S2 sudden obstacle: brake spike / hold / evasive,5,GMPFM,2,9,0.12783025200087245,0.5021343447277746
+S2 sudden obstacle: brake spike / hold / evasive,5,GMPFM,3,13,0.024332634569311975,0.17551699293343526
+S2 sudden obstacle: brake spike / hold / evasive,5,GMPFM,4,17,0.024866713364089806,0.1722289556972434
+S2 sudden obstacle: brake spike / hold / evasive,5,GMPFM,5,21,0.013319356329730187,0.076600486414656
+S2 sudden obstacle: brake spike / hold / evasive,5,Gaussian mixture,1,3,0.20457939193018193,0.6994293645706983
+S2 sudden obstacle: brake spike / hold / evasive,5,Gaussian mixture,2,6,0.16215344975451385,0.6698594140622354
+S2 sudden obstacle: brake spike / hold / evasive,5,Gaussian mixture,3,9,0.03943663443512626,0.20912580154447835
+S2 sudden obstacle: brake spike / hold / evasive,5,Gaussian mixture,4,12,0.026308677991947048,0.09614473575732141
+S2 sudden obstacle: brake spike / hold / evasive,5,Gaussian mixture,5,15,0.02632709135754033,0.09612430820419193
+S2 sudden obstacle: brake spike / hold / evasive,5,Gaussian mixture,6,18,0.013207492637476215,0.10135596869339525
+S2 sudden obstacle: brake spike / hold / evasive,5,Triangular combination,1,3,0.20613285558940006,0.7600116317904327
+S2 sudden obstacle: brake spike / hold / evasive,5,Triangular combination,2,6,0.16820185959598402,0.734591084136257
+S2 sudden obstacle: brake spike / hold / evasive,5,Triangular combination,3,9,0.046347925393959766,0.18030284883601233
+S2 sudden obstacle: brake spike / hold / evasive,5,Triangular combination,4,12,0.04105364141785325,0.17630652181734818
+S2 sudden obstacle: brake spike / hold / evasive,5,Triangular combination,5,15,0.029442843699756284,0.08959299870335066
+S2 sudden obstacle: brake spike / hold / evasive,5,Triangular combination,6,18,0.028814607513980087,0.1286430722892784
+S2 sudden obstacle: brake spike / hold / evasive,6,B-spline,5,5,0.19572606843608692,0.7214546680845764
+S2 sudden obstacle: brake spike / hold / evasive,6,B-spline,9,9,0.13408925632090327,0.5049062194046743
+S2 sudden obstacle: brake spike / hold / evasive,6,B-spline,13,13,0.11449025853457147,0.457424835540177
+S2 sudden obstacle: brake spike / hold / evasive,6,B-spline,17,17,0.09022493394199738,0.3979508163922637
+S2 sudden obstacle: brake spike / hold / evasive,6,B-spline,21,21,0.04547880309340792,0.29344598453591353
+S2 sudden obstacle: brake spike / hold / evasive,6,B-spline,25,25,0.03775794269275025,0.25887190296207196
+S2 sudden obstacle: brake spike / hold / evasive,6,GMPFM,1,5,0.19318152651092524,0.7422979565183847
+S2 sudden obstacle: brake spike / hold / evasive,6,GMPFM,2,9,0.1267181190958406,0.5408540662052493
+S2 sudden obstacle: brake spike / hold / evasive,6,GMPFM,3,13,0.02332245067718177,0.2032259724922616
+S2 sudden obstacle: brake spike / hold / evasive,6,GMPFM,4,17,0.0098862865296566,0.08625026103286138
+S2 sudden obstacle: brake spike / hold / evasive,6,GMPFM,5,21,0.01182493548227953,0.11430179139712578
+S2 sudden obstacle: brake spike / hold / evasive,6,Gaussian mixture,1,3,0.20269474258830644,0.7624212049447086
+S2 sudden obstacle: brake spike / hold / evasive,6,Gaussian mixture,2,6,0.14959131532975747,0.6017644233302741
+S2 sudden obstacle: brake spike / hold / evasive,6,Gaussian mixture,3,9,0.039199360091310635,0.24381228167881674
+S2 sudden obstacle: brake spike / hold / evasive,6,Gaussian mixture,4,12,0.026795464994344098,0.0942077663988865
+S2 sudden obstacle: brake spike / hold / evasive,6,Gaussian mixture,5,15,0.017898291570541888,0.09540257170291322
+S2 sudden obstacle: brake spike / hold / evasive,6,Gaussian mixture,6,18,0.01813698754594005,0.09565678127423194
+S2 sudden obstacle: brake spike / hold / evasive,6,Triangular combination,1,3,0.2040108856687276,0.8086154088748341
+S2 sudden obstacle: brake spike / hold / evasive,6,Triangular combination,2,6,0.15153220084435365,0.6364469631157507
+S2 sudden obstacle: brake spike / hold / evasive,6,Triangular combination,3,9,0.04638077366337512,0.236537971273576
+S2 sudden obstacle: brake spike / hold / evasive,6,Triangular combination,4,12,0.0382493322929718,0.15155108771813675
+S2 sudden obstacle: brake spike / hold / evasive,6,Triangular combination,5,15,0.030796264658226113,0.08912986896394193
+S2 sudden obstacle: brake spike / hold / evasive,6,Triangular combination,6,18,0.028443411743128064,0.08916583962910374
+S2 sudden obstacle: brake spike / hold / evasive,7,B-spline,5,5,0.20099161439649543,0.6706774153933774
+S2 sudden obstacle: brake spike / hold / evasive,7,B-spline,9,9,0.14335207782510553,0.4403100732451535
+S2 sudden obstacle: brake spike / hold / evasive,7,B-spline,13,13,0.1225839126442787,0.42485176260818647
+S2 sudden obstacle: brake spike / hold / evasive,7,B-spline,17,17,0.10327330848482018,0.35145631355537477
+S2 sudden obstacle: brake spike / hold / evasive,7,B-spline,21,21,0.04902396634383525,0.296893673688123
+S2 sudden obstacle: brake spike / hold / evasive,7,B-spline,25,25,0.04058295912037025,0.2628146652499346
+S2 sudden obstacle: brake spike / hold / evasive,7,GMPFM,1,5,0.21007453936792617,0.7672002846994997
+S2 sudden obstacle: brake spike / hold / evasive,7,GMPFM,2,9,0.14258341336408237,0.7497156155704847
+S2 sudden obstacle: brake spike / hold / evasive,7,GMPFM,3,13,0.023958210263358655,0.18337309221249343
+S2 sudden obstacle: brake spike / hold / evasive,7,GMPFM,4,17,0.009390179107944258,0.05520225595690609
+S2 sudden obstacle: brake spike / hold / evasive,7,GMPFM,5,21,0.011239551758846769,0.05492609828079287
+S2 sudden obstacle: brake spike / hold / evasive,7,Gaussian mixture,1,3,0.20767362297472933,0.751198359123965
+S2 sudden obstacle: brake spike / hold / evasive,7,Gaussian mixture,2,6,0.16027706694168714,0.7052243043370205
+S2 sudden obstacle: brake spike / hold / evasive,7,Gaussian mixture,3,9,0.04021851626764629,0.18302282823761729
+S2 sudden obstacle: brake spike / hold / evasive,7,Gaussian mixture,4,12,0.02624789298284957,0.05631173245499399
+S2 sudden obstacle: brake spike / hold / evasive,7,Gaussian mixture,5,15,0.0169992297998094,0.05712500603346138
+S2 sudden obstacle: brake spike / hold / evasive,7,Gaussian mixture,6,18,0.012496582272920439,0.05298330588180156
+S2 sudden obstacle: brake spike / hold / evasive,7,Triangular combination,1,3,0.20773895259805492,0.7922103127372312
+S2 sudden obstacle: brake spike / hold / evasive,7,Triangular combination,2,6,0.1592849639904317,0.652305299173283
+S2 sudden obstacle: brake spike / hold / evasive,7,Triangular combination,3,9,0.04601955079545022,0.20003957535249184
+S2 sudden obstacle: brake spike / hold / evasive,7,Triangular combination,4,12,0.041020679489858616,0.17232302357134122
+S2 sudden obstacle: brake spike / hold / evasive,7,Triangular combination,5,15,0.038551597697775976,0.14868623584747043
+S2 sudden obstacle: brake spike / hold / evasive,7,Triangular combination,6,18,0.030781151469138696,0.11523217017446474
+S2 sudden obstacle: brake spike / hold / evasive,8,B-spline,5,5,0.2015390891843446,0.7840651469343921
+S2 sudden obstacle: brake spike / hold / evasive,8,B-spline,9,9,0.13964065409214824,0.5794717475302793
+S2 sudden obstacle: brake spike / hold / evasive,8,B-spline,13,13,0.12022314885094805,0.47421474940231634
+S2 sudden obstacle: brake spike / hold / evasive,8,B-spline,17,17,0.10049444530680621,0.42942394236415005
+S2 sudden obstacle: brake spike / hold / evasive,8,B-spline,21,21,0.04666285154588654,0.2798400275606834
+S2 sudden obstacle: brake spike / hold / evasive,8,B-spline,25,25,0.03850218632142746,0.2514083085540405
+S2 sudden obstacle: brake spike / hold / evasive,8,GMPFM,1,5,0.19278090577987603,0.7387370896725127
+S2 sudden obstacle: brake spike / hold / evasive,8,GMPFM,2,9,0.13254164535657076,0.46869625723868596
+S2 sudden obstacle: brake spike / hold / evasive,8,GMPFM,3,13,0.022859951020991,0.18129497584298038
+S2 sudden obstacle: brake spike / hold / evasive,8,GMPFM,4,17,0.011918636155357496,0.07477029795367729
+S2 sudden obstacle: brake spike / hold / evasive,8,GMPFM,5,21,0.024037468985935184,0.17304016189263438
+S2 sudden obstacle: brake spike / hold / evasive,8,Gaussian mixture,1,3,0.2077681053102955,0.8111700164700688
+S2 sudden obstacle: brake spike / hold / evasive,8,Gaussian mixture,2,6,0.15648117953901905,0.5230227359716024
+S2 sudden obstacle: brake spike / hold / evasive,8,Gaussian mixture,3,9,0.03865213495179902,0.21051727714359392
+S2 sudden obstacle: brake spike / hold / evasive,8,Gaussian mixture,4,12,0.027426019059583504,0.09419985909514528
+S2 sudden obstacle: brake spike / hold / evasive,8,Gaussian mixture,5,15,0.02605332062894819,0.09421020988209206
+S2 sudden obstacle: brake spike / hold / evasive,8,Gaussian mixture,6,18,0.018931505755089808,0.09535269191909623
+S2 sudden obstacle: brake spike / hold / evasive,8,Triangular combination,1,3,0.2086715372645962,0.8272328464873614
+S2 sudden obstacle: brake spike / hold / evasive,8,Triangular combination,2,6,0.1857727217411151,0.98
+S2 sudden obstacle: brake spike / hold / evasive,8,Triangular combination,3,9,0.04502310899474997,0.20497793589174795
+S2 sudden obstacle: brake spike / hold / evasive,8,Triangular combination,4,12,0.036226214280204456,0.12112624125279703
+S2 sudden obstacle: brake spike / hold / evasive,8,Triangular combination,5,15,0.03823929874246732,0.13970922517366155
+S2 sudden obstacle: brake spike / hold / evasive,8,Triangular combination,6,18,0.030900538070339326,0.11265068063827621
+S2 sudden obstacle: brake spike / hold / evasive,9,B-spline,5,5,0.1943569523285097,0.7021541141565593
+S2 sudden obstacle: brake spike / hold / evasive,9,B-spline,9,9,0.13440187389472857,0.5058049381213274
+S2 sudden obstacle: brake spike / hold / evasive,9,B-spline,13,13,0.11584079404159775,0.4231543196277001
+S2 sudden obstacle: brake spike / hold / evasive,9,B-spline,17,17,0.10540771909986899,0.34225443426316127
+S2 sudden obstacle: brake spike / hold / evasive,9,B-spline,21,21,0.04505240906940174,0.279495633464248
+S2 sudden obstacle: brake spike / hold / evasive,9,B-spline,25,25,0.041813482650080086,0.218056098328689
+S2 sudden obstacle: brake spike / hold / evasive,9,GMPFM,1,5,0.1927470892320095,0.7241604613963004
+S2 sudden obstacle: brake spike / hold / evasive,9,GMPFM,2,9,0.1268567465150364,0.5410914129438014
+S2 sudden obstacle: brake spike / hold / evasive,9,GMPFM,3,13,0.025494016939731225,0.14452918970323103
+S2 sudden obstacle: brake spike / hold / evasive,9,GMPFM,4,17,0.014563170127175342,0.04804066355072112
+S2 sudden obstacle: brake spike / hold / evasive,9,GMPFM,5,21,0.01751201902623859,0.07941603006518672
+S2 sudden obstacle: brake spike / hold / evasive,9,Gaussian mixture,1,3,0.2027364312104982,0.7163912468623868
+S2 sudden obstacle: brake spike / hold / evasive,9,Gaussian mixture,2,6,0.14998281222945067,0.6049111427177818
+S2 sudden obstacle: brake spike / hold / evasive,9,Gaussian mixture,3,9,0.04193405202394509,0.1497998443826113
+S2 sudden obstacle: brake spike / hold / evasive,9,Gaussian mixture,4,12,0.030469121189944604,0.07366956558890847
+S2 sudden obstacle: brake spike / hold / evasive,9,Gaussian mixture,5,15,0.022270395899983905,0.0789483091481662
+S2 sudden obstacle: brake spike / hold / evasive,9,Gaussian mixture,6,18,0.01881738509958402,0.07868944930152655
+S2 sudden obstacle: brake spike / hold / evasive,9,Triangular combination,1,3,0.20386510389905296,0.7865857948030243
+S2 sudden obstacle: brake spike / hold / evasive,9,Triangular combination,2,6,0.15160382013116086,0.6413893286727836
+S2 sudden obstacle: brake spike / hold / evasive,9,Triangular combination,3,9,0.04837280201144155,0.1596951774774377
+S2 sudden obstacle: brake spike / hold / evasive,9,Triangular combination,4,12,0.04438454591482701,0.1596951774774377
+S2 sudden obstacle: brake spike / hold / evasive,9,Triangular combination,5,15,0.0324051857954488,0.10229457577162956
+S2 sudden obstacle: brake spike / hold / evasive,9,Triangular combination,6,18,0.024328637542647046,0.08365061342657332
+S2 sudden obstacle: brake spike / hold / evasive,10,B-spline,5,5,0.20093331266758033,0.6136156066412282
+S2 sudden obstacle: brake spike / hold / evasive,10,B-spline,9,9,0.13688081722809445,0.45714683170166037
+S2 sudden obstacle: brake spike / hold / evasive,10,B-spline,13,13,0.11715325846157047,0.4095227839117003
+S2 sudden obstacle: brake spike / hold / evasive,10,B-spline,17,17,0.09269173792123818,0.33411708898891
+S2 sudden obstacle: brake spike / hold / evasive,10,B-spline,21,21,0.048060871382907565,0.2484797299267817
+S2 sudden obstacle: brake spike / hold / evasive,10,B-spline,25,25,0.03833690055174658,0.2384637592070813
+S2 sudden obstacle: brake spike / hold / evasive,10,GMPFM,1,5,0.19585453850586593,0.6931252398604477
+S2 sudden obstacle: brake spike / hold / evasive,10,GMPFM,2,9,0.12681245147772754,0.5270153872039199
+S2 sudden obstacle: brake spike / hold / evasive,10,GMPFM,3,13,0.0240481241816424,0.16061575088110758
+S2 sudden obstacle: brake spike / hold / evasive,10,GMPFM,4,17,0.017268008947352968,0.11462323300449673
+S2 sudden obstacle: brake spike / hold / evasive,10,GMPFM,5,21,0.014467845767719957,0.0975730997191756
+S2 sudden obstacle: brake spike / hold / evasive,10,Gaussian mixture,1,3,0.20873125030384,0.6489321581892742
+S2 sudden obstacle: brake spike / hold / evasive,10,Gaussian mixture,2,6,0.15034003431062587,0.5897115848829966
+S2 sudden obstacle: brake spike / hold / evasive,10,Gaussian mixture,3,9,0.03950105978610362,0.19118543556099632
+S2 sudden obstacle: brake spike / hold / evasive,10,Gaussian mixture,4,12,0.026634290231642883,0.1084978775971358
+S2 sudden obstacle: brake spike / hold / evasive,10,Gaussian mixture,5,15,0.021808455816818513,0.11280876114849847
+S2 sudden obstacle: brake spike / hold / evasive,10,Gaussian mixture,6,18,0.01890442988352557,0.07906192342292595
+S2 sudden obstacle: brake spike / hold / evasive,10,Triangular combination,1,3,0.21892278068548585,0.6865002331656065
+S2 sudden obstacle: brake spike / hold / evasive,10,Triangular combination,2,6,0.152435401643105,0.6178918153956748
+S2 sudden obstacle: brake spike / hold / evasive,10,Triangular combination,3,9,0.046116465010534076,0.15642198326690493
+S2 sudden obstacle: brake spike / hold / evasive,10,Triangular combination,4,12,0.04290186165280919,0.15642703258625046
+S2 sudden obstacle: brake spike / hold / evasive,10,Triangular combination,5,15,0.036194097380770784,0.10353429363474635
+S2 sudden obstacle: brake spike / hold / evasive,10,Triangular combination,6,18,0.029649235619043354,0.08737649341015441
+S2 sudden obstacle: brake spike / hold / evasive,11,B-spline,5,5,0.19631995767955293,0.7536391502066941
+S2 sudden obstacle: brake spike / hold / evasive,11,B-spline,9,9,0.14079461890919073,0.4928464124209021
+S2 sudden obstacle: brake spike / hold / evasive,11,B-spline,13,13,0.11891566913295057,0.4625171856155882
+S2 sudden obstacle: brake spike / hold / evasive,11,B-spline,17,17,0.09182759388147375,0.36194394964374466
+S2 sudden obstacle: brake spike / hold / evasive,11,B-spline,21,21,0.04463316219950588,0.29544901745487073
+S2 sudden obstacle: brake spike / hold / evasive,11,B-spline,25,25,0.037663159257318155,0.25773248627565215
+S2 sudden obstacle: brake spike / hold / evasive,11,GMPFM,1,5,0.19422719251124362,0.7498487236462984
+S2 sudden obstacle: brake spike / hold / evasive,11,GMPFM,2,9,0.13109691308413682,0.5884650614709789
+S2 sudden obstacle: brake spike / hold / evasive,11,GMPFM,3,13,0.022877369848429335,0.205842603639398
+S2 sudden obstacle: brake spike / hold / evasive,11,GMPFM,4,17,0.0243279300876499,0.20465299790034996
+S2 sudden obstacle: brake spike / hold / evasive,11,GMPFM,5,21,0.012248561315360547,0.09683846978278854
+S2 sudden obstacle: brake spike / hold / evasive,11,Gaussian mixture,1,3,0.20269703068154968,0.7624955761770624
+S2 sudden obstacle: brake spike / hold / evasive,11,Gaussian mixture,2,6,0.1502820850389002,0.6122027490348325
+S2 sudden obstacle: brake spike / hold / evasive,11,Gaussian mixture,3,9,0.03855622977304816,0.24350324955571923
+S2 sudden obstacle: brake spike / hold / evasive,11,Gaussian mixture,4,12,0.027862024549119024,0.11269712190170245
+S2 sudden obstacle: brake spike / hold / evasive,11,Gaussian mixture,5,15,0.030183517541183872,0.22931830168092437
+S2 sudden obstacle: brake spike / hold / evasive,11,Gaussian mixture,6,18,0.016925220866430685,0.11423887918031139
+S2 sudden obstacle: brake spike / hold / evasive,11,Triangular combination,1,3,0.20398279966336283,0.8058054696903492
+S2 sudden obstacle: brake spike / hold / evasive,11,Triangular combination,2,6,0.1755803267847863,0.8000000057011286
+S2 sudden obstacle: brake spike / hold / evasive,11,Triangular combination,3,9,0.04473047591658252,0.23135949490220242
+S2 sudden obstacle: brake spike / hold / evasive,11,Triangular combination,4,12,0.033415949502236225,0.1397209178039781
+S2 sudden obstacle: brake spike / hold / evasive,11,Triangular combination,5,15,0.03578989307264702,0.18165496323066532
+S2 sudden obstacle: brake spike / hold / evasive,11,Triangular combination,6,18,0.03550870086277126,0.18165496324999575
+S2 sudden obstacle: brake spike / hold / evasive,12,B-spline,5,5,0.20556301379741665,0.5971897398771827
+S2 sudden obstacle: brake spike / hold / evasive,12,B-spline,9,9,0.13742382408336754,0.4216706913759807
+S2 sudden obstacle: brake spike / hold / evasive,12,B-spline,13,13,0.11789229700558007,0.3810448827943066
+S2 sudden obstacle: brake spike / hold / evasive,12,B-spline,17,17,0.09304850519034498,0.31420762672824043
+S2 sudden obstacle: brake spike / hold / evasive,12,B-spline,21,21,0.04727824293499226,0.24465408334794736
+S2 sudden obstacle: brake spike / hold / evasive,12,B-spline,25,25,0.04149795372844041,0.2206536544137092
+S2 sudden obstacle: brake spike / hold / evasive,12,GMPFM,1,5,0.19670764621888662,0.6900671839482961
+S2 sudden obstacle: brake spike / hold / evasive,12,GMPFM,2,9,0.12912017179672744,0.49969284267223274
+S2 sudden obstacle: brake spike / hold / evasive,12,GMPFM,3,13,0.028583242585324728,0.10842889504628939
+S2 sudden obstacle: brake spike / hold / evasive,12,GMPFM,4,17,0.023900257499583508,0.08086902817687414
+S2 sudden obstacle: brake spike / hold / evasive,12,GMPFM,5,21,0.01685817461353172,0.0643715989310838
+S2 sudden obstacle: brake spike / hold / evasive,12,Gaussian mixture,1,3,0.20694440404205106,0.6807642662277404
+S2 sudden obstacle: brake spike / hold / evasive,12,Gaussian mixture,2,6,0.1540730571187544,0.5403575760078105
+S2 sudden obstacle: brake spike / hold / evasive,12,Gaussian mixture,3,9,0.04441420644906684,0.1368077691305023
+S2 sudden obstacle: brake spike / hold / evasive,12,Gaussian mixture,4,12,0.03048782468456332,0.08391843998395654
+S2 sudden obstacle: brake spike / hold / evasive,12,Gaussian mixture,5,15,0.02320984022282493,0.08627048066900433
+S2 sudden obstacle: brake spike / hold / evasive,12,Gaussian mixture,6,18,0.023170455719700094,0.08643730993348897
+S2 sudden obstacle: brake spike / hold / evasive,12,Triangular combination,1,3,0.20719569013497777,0.7589615221121199
+S2 sudden obstacle: brake spike / hold / evasive,12,Triangular combination,2,6,0.162337347105798,0.48955139972218237
+S2 sudden obstacle: brake spike / hold / evasive,12,Triangular combination,3,9,0.048113531809425486,0.13843622352989027
+S2 sudden obstacle: brake spike / hold / evasive,12,Triangular combination,4,12,0.04231280458411314,0.10576497951703012
+S2 sudden obstacle: brake spike / hold / evasive,12,Triangular combination,5,15,0.033809021526982015,0.095983394342702
+S2 sudden obstacle: brake spike / hold / evasive,12,Triangular combination,6,18,0.03410563394449023,0.09598339451369617
+S2 sudden obstacle: brake spike / hold / evasive,13,B-spline,5,5,0.19489766581250248,0.751660642200661
+S2 sudden obstacle: brake spike / hold / evasive,13,B-spline,9,9,0.13496463751489168,0.5288155850786993
+S2 sudden obstacle: brake spike / hold / evasive,13,B-spline,13,13,0.11573051031134247,0.4424408277612609
+S2 sudden obstacle: brake spike / hold / evasive,13,B-spline,17,17,0.09500649620913489,0.3624330871027803
+S2 sudden obstacle: brake spike / hold / evasive,13,B-spline,21,21,0.04434949378041944,0.2995155123021528
+S2 sudden obstacle: brake spike / hold / evasive,13,B-spline,25,25,0.03712045605000523,0.2527054910127192
+S2 sudden obstacle: brake spike / hold / evasive,13,GMPFM,1,5,0.20290439199270954,0.7915066701783655
+S2 sudden obstacle: brake spike / hold / evasive,13,GMPFM,2,9,0.1668683308330241,0.866771578717233
+S2 sudden obstacle: brake spike / hold / evasive,13,GMPFM,3,13,0.02274997287333752,0.194314139188972
+S2 sudden obstacle: brake spike / hold / evasive,13,GMPFM,4,17,0.02206302453945147,0.12504458818244202
+S2 sudden obstacle: brake spike / hold / evasive,13,GMPFM,5,21,0.02341515578809647,0.19182679731966557
+S2 sudden obstacle: brake spike / hold / evasive,13,Gaussian mixture,1,3,0.20317904360494632,0.7691867505800527
+S2 sudden obstacle: brake spike / hold / evasive,13,Gaussian mixture,2,6,0.15009323929512605,0.5865024861046005
+S2 sudden obstacle: brake spike / hold / evasive,13,Gaussian mixture,3,9,0.039409835238586474,0.23367532688287962
+S2 sudden obstacle: brake spike / hold / evasive,13,Gaussian mixture,4,12,0.027667800008623518,0.0983691060879569
+S2 sudden obstacle: brake spike / hold / evasive,13,Gaussian mixture,5,15,0.019995459664738008,0.1001918292653321
+S2 sudden obstacle: brake spike / hold / evasive,13,Gaussian mixture,6,18,0.01759154128783051,0.10015942667094913
+S2 sudden obstacle: brake spike / hold / evasive,13,Triangular combination,1,3,0.2038698754852134,0.8025823771455857
+S2 sudden obstacle: brake spike / hold / evasive,13,Triangular combination,2,6,0.16537955708278537,0.8326689259898947
+S2 sudden obstacle: brake spike / hold / evasive,13,Triangular combination,3,9,0.04513572357836907,0.200934326270081
+S2 sudden obstacle: brake spike / hold / evasive,13,Triangular combination,4,12,0.035348354549967195,0.1434407457004312
+S2 sudden obstacle: brake spike / hold / evasive,13,Triangular combination,5,15,0.028826985112088244,0.08130182846725874
+S2 sudden obstacle: brake spike / hold / evasive,13,Triangular combination,6,18,0.03583997402904903,0.17653911159329727
+S2 sudden obstacle: brake spike / hold / evasive,14,B-spline,5,5,0.19827389013199812,0.7433418927480648
+S2 sudden obstacle: brake spike / hold / evasive,14,B-spline,9,9,0.13956846422704405,0.5590423685383764
+S2 sudden obstacle: brake spike / hold / evasive,14,B-spline,13,13,0.11996264689008336,0.5013256292776811
+S2 sudden obstacle: brake spike / hold / evasive,14,B-spline,17,17,0.09438173891182405,0.41164868269582
+S2 sudden obstacle: brake spike / hold / evasive,14,B-spline,21,21,0.047234611207503746,0.3377633470278919
+S2 sudden obstacle: brake spike / hold / evasive,14,B-spline,25,25,0.03838400702892811,0.26701563765769676
+S2 sudden obstacle: brake spike / hold / evasive,14,GMPFM,1,5,0.19393628656864212,0.7542903034664008
+S2 sudden obstacle: brake spike / hold / evasive,14,GMPFM,2,9,0.1337585506026964,0.6286461341720897
+S2 sudden obstacle: brake spike / hold / evasive,14,GMPFM,3,13,0.022689994484341613,0.18611224041666197
+S2 sudden obstacle: brake spike / hold / evasive,14,GMPFM,4,17,0.026866757497340472,0.18850032003805361
+S2 sudden obstacle: brake spike / hold / evasive,14,GMPFM,5,21,0.021981744543937295,0.169089722431627
+S2 sudden obstacle: brake spike / hold / evasive,14,Gaussian mixture,1,3,0.20373043577621838,0.7490058043157738
+S2 sudden obstacle: brake spike / hold / evasive,14,Gaussian mixture,2,6,0.1556775247758505,0.6869214130522847
+S2 sudden obstacle: brake spike / hold / evasive,14,Gaussian mixture,3,9,0.039103242080376334,0.22688130306281185
+S2 sudden obstacle: brake spike / hold / evasive,14,Gaussian mixture,4,12,0.03419837708038984,0.22931739050320743
+S2 sudden obstacle: brake spike / hold / evasive,14,Gaussian mixture,5,15,0.01866350016249778,0.10632491766488794
+S2 sudden obstacle: brake spike / hold / evasive,14,Gaussian mixture,6,18,0.020911019861742555,0.11064776767236807
+S2 sudden obstacle: brake spike / hold / evasive,14,Triangular combination,1,3,0.20461824390309374,0.8043526141389358
+S2 sudden obstacle: brake spike / hold / evasive,14,Triangular combination,2,6,0.1588534545702249,0.6850004376252345
+S2 sudden obstacle: brake spike / hold / evasive,14,Triangular combination,3,9,0.044624016651452936,0.18070529798849466
+S2 sudden obstacle: brake spike / hold / evasive,14,Triangular combination,4,12,0.033644941069501444,0.09337221183018074
+S2 sudden obstacle: brake spike / hold / evasive,14,Triangular combination,5,15,0.031224084848108288,0.0933722115931026
+S2 sudden obstacle: brake spike / hold / evasive,14,Triangular combination,6,18,0.03162940973646044,0.0842258752285433
+S3 drone swarm: skewed speed groups,0,B-spline,5,5,0.2658753611714583,0.540102495111492
+S3 drone swarm: skewed speed groups,0,B-spline,9,9,0.2074577652979196,0.42278287176449914
+S3 drone swarm: skewed speed groups,0,B-spline,13,13,0.107848027698185,0.2711788855020455
+S3 drone swarm: skewed speed groups,0,B-spline,17,17,0.06371410173917257,0.2080337254737416
+S3 drone swarm: skewed speed groups,0,B-spline,21,21,0.042731886634668474,0.1621543369077754
+S3 drone swarm: skewed speed groups,0,B-spline,25,25,0.026711418068519677,0.11562662215016703
+S3 drone swarm: skewed speed groups,0,GMPFM,1,5,0.2872724382662437,0.4680754515159616
+S3 drone swarm: skewed speed groups,0,GMPFM,2,9,0.1223767243480306,0.30343412849785256
+S3 drone swarm: skewed speed groups,0,GMPFM,3,13,0.05188853354155771,0.14200414868914407
+S3 drone swarm: skewed speed groups,0,GMPFM,4,17,0.027290129016037345,0.0669267372781113
+S3 drone swarm: skewed speed groups,0,GMPFM,5,21,0.013484521417099432,0.0481129231750963
+S3 drone swarm: skewed speed groups,0,Gaussian mixture,1,3,0.29274289046807445,0.4856384730016883
+S3 drone swarm: skewed speed groups,0,Gaussian mixture,2,6,0.2029758519824096,0.4791765267393745
+S3 drone swarm: skewed speed groups,0,Gaussian mixture,3,9,0.06504716880901551,0.18789787446450212
+S3 drone swarm: skewed speed groups,0,Gaussian mixture,4,12,0.04306553152805401,0.10487950198330609
+S3 drone swarm: skewed speed groups,0,Gaussian mixture,5,15,0.024529506357652487,0.07496703105180957
+S3 drone swarm: skewed speed groups,0,Gaussian mixture,6,18,0.018524366855252994,0.06328774481931787
+S3 drone swarm: skewed speed groups,0,Triangular combination,1,3,0.28706200705296075,0.48796163675087295
+S3 drone swarm: skewed speed groups,0,Triangular combination,2,6,0.21130426373985914,0.4529620501342411
+S3 drone swarm: skewed speed groups,0,Triangular combination,3,9,0.07727343308710743,0.24076894865383447
+S3 drone swarm: skewed speed groups,0,Triangular combination,4,12,0.0582743882669953,0.1410454200516219
+S3 drone swarm: skewed speed groups,0,Triangular combination,5,15,0.047930822166925,0.14462557786802666
+S3 drone swarm: skewed speed groups,0,Triangular combination,6,18,0.04219247164992664,0.11861400953557077
+S3 drone swarm: skewed speed groups,1,B-spline,5,5,0.26526627116006873,0.5687866590255959
+S3 drone swarm: skewed speed groups,1,B-spline,9,9,0.21095461333655724,0.5187151060436991
+S3 drone swarm: skewed speed groups,1,B-spline,13,13,0.10759405927080674,0.281184081857094
+S3 drone swarm: skewed speed groups,1,B-spline,17,17,0.06395888161180546,0.20306556902808426
+S3 drone swarm: skewed speed groups,1,B-spline,21,21,0.04232324426803163,0.14937023615600017
+S3 drone swarm: skewed speed groups,1,B-spline,25,25,0.02749052613477076,0.09942270123121569
+S3 drone swarm: skewed speed groups,1,GMPFM,1,5,0.2700657802102203,0.5099846572784185
+S3 drone swarm: skewed speed groups,1,GMPFM,2,9,0.12124584748320667,0.3047689597975891
+S3 drone swarm: skewed speed groups,1,GMPFM,3,13,0.05167541105256481,0.12679726472583186
+S3 drone swarm: skewed speed groups,1,GMPFM,4,17,0.017788445642295318,0.057392040552883494
+S3 drone swarm: skewed speed groups,1,GMPFM,5,21,0.01857623667875823,0.06960447783419355
+S3 drone swarm: skewed speed groups,1,Gaussian mixture,1,3,0.292818754807365,0.5289412964437481
+S3 drone swarm: skewed speed groups,1,Gaussian mixture,2,6,0.20502071674609015,0.5495100423077708
+S3 drone swarm: skewed speed groups,1,Gaussian mixture,3,9,0.06780755670780579,0.19719496010895576
+S3 drone swarm: skewed speed groups,1,Gaussian mixture,4,12,0.04593012792863429,0.10398839503049928
+S3 drone swarm: skewed speed groups,1,Gaussian mixture,5,15,0.04161159827112523,0.10398879968244712
+S3 drone swarm: skewed speed groups,1,Gaussian mixture,6,18,0.02223298215682234,0.0879816227278013
+S3 drone swarm: skewed speed groups,1,Triangular combination,1,3,0.28755739900294586,0.5166088469829899
+S3 drone swarm: skewed speed groups,1,Triangular combination,2,6,0.21483583772583206,0.5668087250061569
+S3 drone swarm: skewed speed groups,1,Triangular combination,3,9,0.07882403889090217,0.2464636025948711
+S3 drone swarm: skewed speed groups,1,Triangular combination,4,12,0.06922916227506892,0.24646360256157085
+S3 drone swarm: skewed speed groups,1,Triangular combination,5,15,0.05546696643786343,0.2541349901058311
+S3 drone swarm: skewed speed groups,1,Triangular combination,6,18,0.054233062640424205,0.17790113621216463
+S3 drone swarm: skewed speed groups,2,B-spline,5,5,0.26608064529237,0.5613747978898753
+S3 drone swarm: skewed speed groups,2,B-spline,9,9,0.21258159785806857,0.5293063601677522
+S3 drone swarm: skewed speed groups,2,B-spline,13,13,0.11021049491168956,0.3291587475776745
+S3 drone swarm: skewed speed groups,2,B-spline,17,17,0.06520087805931828,0.23946501391828623
+S3 drone swarm: skewed speed groups,2,B-spline,21,21,0.044265189143294734,0.16739621256211468
+S3 drone swarm: skewed speed groups,2,B-spline,25,25,0.025294063500364703,0.10331661915147539
+S3 drone swarm: skewed speed groups,2,GMPFM,1,5,0.2938329255488027,0.5486562885467982
+S3 drone swarm: skewed speed groups,2,GMPFM,2,9,0.12121990280359461,0.32882103689410147
+S3 drone swarm: skewed speed groups,2,GMPFM,3,13,0.051829342523639944,0.1323393449811977
+S3 drone swarm: skewed speed groups,2,GMPFM,4,17,0.04505860917742407,0.12311113213162271
+S3 drone swarm: skewed speed groups,2,GMPFM,5,21,0.015453197513401223,0.06035384229227925
+S3 drone swarm: skewed speed groups,2,Gaussian mixture,1,3,0.29479689440218354,0.5291481880688054
+S3 drone swarm: skewed speed groups,2,Gaussian mixture,2,6,0.20676602390458293,0.5631849216492468
+S3 drone swarm: skewed speed groups,2,Gaussian mixture,3,9,0.0669611697861767,0.2210221877090559
+S3 drone swarm: skewed speed groups,2,Gaussian mixture,4,12,0.05664086897308474,0.22091896656794674
+S3 drone swarm: skewed speed groups,2,Gaussian mixture,5,15,0.02596370100006149,0.07295426303034583
+S3 drone swarm: skewed speed groups,2,Gaussian mixture,6,18,0.022582801187355943,0.07483086114367826
+S3 drone swarm: skewed speed groups,2,Triangular combination,1,3,0.29009187006969284,0.5438510567073815
+S3 drone swarm: skewed speed groups,2,Triangular combination,2,6,0.21986357339864873,0.6011001904102897
+S3 drone swarm: skewed speed groups,2,Triangular combination,3,9,0.07842273263099037,0.27025557313518445
+S3 drone swarm: skewed speed groups,2,Triangular combination,4,12,0.07339160089403683,0.2702555732381595
+S3 drone swarm: skewed speed groups,2,Triangular combination,5,15,0.05084109963336995,0.15901849838945503
+S3 drone swarm: skewed speed groups,2,Triangular combination,6,18,0.060123393126557234,0.22053933390153813
+S3 drone swarm: skewed speed groups,3,B-spline,5,5,0.26517262521518936,0.5554735988813237
+S3 drone swarm: skewed speed groups,3,B-spline,9,9,0.20699283111638708,0.444514320152925
+S3 drone swarm: skewed speed groups,3,B-spline,13,13,0.10744311284109649,0.2830474268228036
+S3 drone swarm: skewed speed groups,3,B-spline,17,17,0.06349326946995491,0.21737026871631338
+S3 drone swarm: skewed speed groups,3,B-spline,21,21,0.04348944180705818,0.165281143423622
+S3 drone swarm: skewed speed groups,3,B-spline,25,25,0.026838765264356156,0.12166503534930673
+S3 drone swarm: skewed speed groups,3,GMPFM,1,5,0.26841542136940794,0.4871485417990534
+S3 drone swarm: skewed speed groups,3,GMPFM,2,9,0.12069788268883413,0.3076310316502303
+S3 drone swarm: skewed speed groups,3,GMPFM,3,13,0.050712829263607734,0.12794497534644478
+S3 drone swarm: skewed speed groups,3,GMPFM,4,17,0.03883264285354311,0.10368676369790653
+S3 drone swarm: skewed speed groups,3,GMPFM,5,21,0.01377924783770296,0.0636361132426233
+S3 drone swarm: skewed speed groups,3,Gaussian mixture,1,3,0.29295380742627325,0.5160041271055862
+S3 drone swarm: skewed speed groups,3,Gaussian mixture,2,6,0.20270295939424904,0.49145873865074924
+S3 drone swarm: skewed speed groups,3,Gaussian mixture,3,9,0.06533332560195021,0.19365796430340831
+S3 drone swarm: skewed speed groups,3,Gaussian mixture,4,12,0.04410165657198847,0.10181764503379698
+S3 drone swarm: skewed speed groups,3,Gaussian mixture,5,15,0.02583993347689246,0.0712440339738718
+S3 drone swarm: skewed speed groups,3,Gaussian mixture,6,18,0.023717080857677944,0.05579968274968944
+S3 drone swarm: skewed speed groups,3,Triangular combination,1,3,0.2868428829366572,0.49999341575413003
+S3 drone swarm: skewed speed groups,3,Triangular combination,2,6,0.2098138220912992,0.4640381168385944
+S3 drone swarm: skewed speed groups,3,Triangular combination,3,9,0.07651741575874298,0.22945037471286078
+S3 drone swarm: skewed speed groups,3,Triangular combination,4,12,0.06734599214941417,0.22945037479325336
+S3 drone swarm: skewed speed groups,3,Triangular combination,5,15,0.06371532562092345,0.22109568875695262
+S3 drone swarm: skewed speed groups,3,Triangular combination,6,18,0.05439303792571726,0.21804676326124206
+S3 drone swarm: skewed speed groups,4,B-spline,5,5,0.271191238347365,0.48240947859761724
+S3 drone swarm: skewed speed groups,4,B-spline,9,9,0.21640744495911582,0.4446740476318558
+S3 drone swarm: skewed speed groups,4,B-spline,13,13,0.1088217454212391,0.2623835150966224
+S3 drone swarm: skewed speed groups,4,B-spline,17,17,0.06402100516683165,0.20365885946926549
+S3 drone swarm: skewed speed groups,4,B-spline,21,21,0.04384438058678024,0.1447065117522464
+S3 drone swarm: skewed speed groups,4,B-spline,25,25,0.028048090619675323,0.09787749211316565
+S3 drone swarm: skewed speed groups,4,GMPFM,1,5,0.29876445667084334,0.8
+S3 drone swarm: skewed speed groups,4,GMPFM,2,9,0.12768895188284815,0.3940482937685933
+S3 drone swarm: skewed speed groups,4,GMPFM,3,13,0.05490843965810462,0.1713971167211356
+S3 drone swarm: skewed speed groups,4,GMPFM,4,17,0.02834935886021459,0.09822542216470764
+S3 drone swarm: skewed speed groups,4,GMPFM,5,21,0.015213190346265651,0.04242668771143865
+S3 drone swarm: skewed speed groups,4,Gaussian mixture,1,3,0.2964460738249127,0.5241248776239218
+S3 drone swarm: skewed speed groups,4,Gaussian mixture,2,6,0.21362577729581467,0.5246159335594922
+S3 drone swarm: skewed speed groups,4,Gaussian mixture,3,9,0.06558428418666759,0.19284719649502535
+S3 drone swarm: skewed speed groups,4,Gaussian mixture,4,12,0.044938386064285026,0.10072832919978114
+S3 drone swarm: skewed speed groups,4,Gaussian mixture,5,15,0.026417707633295064,0.06817502235917157
+S3 drone swarm: skewed speed groups,4,Gaussian mixture,6,18,0.021501769757049923,0.05796176330173142
+S3 drone swarm: skewed speed groups,4,Triangular combination,1,3,0.2904025887945007,0.5114933825615848
+S3 drone swarm: skewed speed groups,4,Triangular combination,2,6,0.2229103514174418,0.5396755008891764
+S3 drone swarm: skewed speed groups,4,Triangular combination,3,9,0.07969410025506164,0.22160650790999703
+S3 drone swarm: skewed speed groups,4,Triangular combination,4,12,0.0664181739187533,0.19375888623923931
+S3 drone swarm: skewed speed groups,4,Triangular combination,5,15,0.0599119016674692,0.17432720842230598
+S3 drone swarm: skewed speed groups,4,Triangular combination,6,18,0.06161455744207565,0.1818030757743666
+S3 drone swarm: skewed speed groups,5,B-spline,5,5,0.267877584180858,0.5275950498388016
+S3 drone swarm: skewed speed groups,5,B-spline,9,9,0.2081926006958948,0.4466558778533325
+S3 drone swarm: skewed speed groups,5,B-spline,13,13,0.10865275983469029,0.2841481968253209
+S3 drone swarm: skewed speed groups,5,B-spline,17,17,0.06446822460050251,0.21009665557680612
+S3 drone swarm: skewed speed groups,5,B-spline,21,21,0.04469252187200479,0.15891842709157614
+S3 drone swarm: skewed speed groups,5,B-spline,25,25,0.027325197790971888,0.10331400119177708
+S3 drone swarm: skewed speed groups,5,GMPFM,1,5,0.2895039507237897,0.4555021030898763
+S3 drone swarm: skewed speed groups,5,GMPFM,2,9,0.12091448457792167,0.3194366068862232
+S3 drone swarm: skewed speed groups,5,GMPFM,3,13,0.04951969441044385,0.10578342585206855
+S3 drone swarm: skewed speed groups,5,GMPFM,4,17,0.03844759110245471,0.10483195248612548
+S3 drone swarm: skewed speed groups,5,GMPFM,5,21,0.011893184074353639,0.03174806517614631
+S3 drone swarm: skewed speed groups,5,Gaussian mixture,1,3,0.2945148092456199,0.47491877671003474
+S3 drone swarm: skewed speed groups,5,Gaussian mixture,2,6,0.20286747090730667,0.5063350208168513
+S3 drone swarm: skewed speed groups,5,Gaussian mixture,3,9,0.06604504628752926,0.15559014865140353
+S3 drone swarm: skewed speed groups,5,Gaussian mixture,4,12,0.04401762236514279,0.11893242680577118
+S3 drone swarm: skewed speed groups,5,Gaussian mixture,5,15,0.0259151346586825,0.07441169169837814
+S3 drone swarm: skewed speed groups,5,Gaussian mixture,6,18,0.02375388836815425,0.07378235158053126
+S3 drone swarm: skewed speed groups,5,Triangular combination,1,3,0.2880746108472063,0.4688125383480126
+S3 drone swarm: skewed speed groups,5,Triangular combination,2,6,0.2106850868569471,0.4779453786292778
+S3 drone swarm: skewed speed groups,5,Triangular combination,3,9,0.07768905290575194,0.2045811531270495
+S3 drone swarm: skewed speed groups,5,Triangular combination,4,12,0.060490394911512355,0.22323929422873479
+S3 drone swarm: skewed speed groups,5,Triangular combination,5,15,0.047419882003939144,0.22323930428326
+S3 drone swarm: skewed speed groups,5,Triangular combination,6,18,0.046333256968355455,0.22323930411339787
+S3 drone swarm: skewed speed groups,6,B-spline,5,5,0.26510298047530706,0.532170297109241
+S3 drone swarm: skewed speed groups,6,B-spline,9,9,0.20679784771246654,0.4109926133431837
+S3 drone swarm: skewed speed groups,6,B-spline,13,13,0.10747553487984599,0.28634911904917887
+S3 drone swarm: skewed speed groups,6,B-spline,17,17,0.06376231399462617,0.21814557269129803
+S3 drone swarm: skewed speed groups,6,B-spline,21,21,0.04254119227989949,0.15759747767238239
+S3 drone swarm: skewed speed groups,6,B-spline,25,25,0.026243410978322425,0.10036459867234152
+S3 drone swarm: skewed speed groups,6,GMPFM,1,5,0.2681962988959672,0.4673775441740467
+S3 drone swarm: skewed speed groups,6,GMPFM,2,9,0.12065216072150958,0.3286675382652845
+S3 drone swarm: skewed speed groups,6,GMPFM,3,13,0.04963390842067881,0.10859377836483808
+S3 drone swarm: skewed speed groups,6,GMPFM,4,17,0.027774200218295412,0.07611576753018229
+S3 drone swarm: skewed speed groups,6,GMPFM,5,21,0.037804761429566146,0.4061299298609785
+S3 drone swarm: skewed speed groups,6,Gaussian mixture,1,3,0.2919994415595438,0.48185769654299404
+S3 drone swarm: skewed speed groups,6,Gaussian mixture,2,6,0.20279030726834796,0.45724272152808787
+S3 drone swarm: skewed speed groups,6,Gaussian mixture,3,9,0.06625968376094733,0.1505689841418349
+S3 drone swarm: skewed speed groups,6,Gaussian mixture,4,12,0.04263707000913594,0.12412345913702705
+S3 drone swarm: skewed speed groups,6,Gaussian mixture,5,15,0.024252172709230652,0.06972204185567771
+S3 drone swarm: skewed speed groups,6,Gaussian mixture,6,18,0.017776991439011573,0.04613394691217576
+S3 drone swarm: skewed speed groups,6,Triangular combination,1,3,0.28696520804550757,0.48369458771106627
+S3 drone swarm: skewed speed groups,6,Triangular combination,2,6,0.21016961465680015,0.43745924901600575
+S3 drone swarm: skewed speed groups,6,Triangular combination,3,9,0.0767308191938346,0.20448548187640814
+S3 drone swarm: skewed speed groups,6,Triangular combination,4,12,0.061005298897055624,0.16507320157473682
+S3 drone swarm: skewed speed groups,6,Triangular combination,5,15,0.05056083276763979,0.1558425425976424
+S3 drone swarm: skewed speed groups,6,Triangular combination,6,18,0.05076136795944115,0.15580937523519145
+S3 drone swarm: skewed speed groups,7,B-spline,5,5,0.26629097372653593,0.5361743657398037
+S3 drone swarm: skewed speed groups,7,B-spline,9,9,0.20830585101505364,0.4671074596149407
+S3 drone swarm: skewed speed groups,7,B-spline,13,13,0.10913708622920357,0.3256075321288757
+S3 drone swarm: skewed speed groups,7,B-spline,17,17,0.06491025175751346,0.23722445243958123
+S3 drone swarm: skewed speed groups,7,B-spline,21,21,0.044620080283984426,0.15912186933586425
+S3 drone swarm: skewed speed groups,7,B-spline,25,25,0.026279172046906784,0.09790432719133968
+S3 drone swarm: skewed speed groups,7,GMPFM,1,5,0.26926334761011245,0.45368398359605816
+S3 drone swarm: skewed speed groups,7,GMPFM,2,9,0.12349829487359515,0.3602529134514018
+S3 drone swarm: skewed speed groups,7,GMPFM,3,13,0.0488697800025726,0.1209205277566987
+S3 drone swarm: skewed speed groups,7,GMPFM,4,17,0.02732473526163061,0.10091617306347478
+S3 drone swarm: skewed speed groups,7,GMPFM,5,21,0.011951134956280161,0.029758161305720135
+S3 drone swarm: skewed speed groups,7,Gaussian mixture,1,3,0.29246245964732076,0.4708411333739707
+S3 drone swarm: skewed speed groups,7,Gaussian mixture,2,6,0.20463216993131086,0.5218703842208553
+S3 drone swarm: skewed speed groups,7,Gaussian mixture,3,9,0.06607673946138885,0.2213576403598675
+S3 drone swarm: skewed speed groups,7,Gaussian mixture,4,12,0.04492280623009394,0.10997529378139781
+S3 drone swarm: skewed speed groups,7,Gaussian mixture,5,15,0.027750555051517644,0.10098578873569303
+S3 drone swarm: skewed speed groups,7,Gaussian mixture,6,18,0.02832718368042808,0.10098622540826863
+S3 drone swarm: skewed speed groups,7,Triangular combination,1,3,0.28742473757467774,0.4916685611238078
+S3 drone swarm: skewed speed groups,7,Triangular combination,2,6,0.21651238684567795,0.5526161816792942
+S3 drone swarm: skewed speed groups,7,Triangular combination,3,9,0.0781161762528776,0.26360276344115396
+S3 drone swarm: skewed speed groups,7,Triangular combination,4,12,0.057813997593066054,0.15429559336129584
+S3 drone swarm: skewed speed groups,7,Triangular combination,5,15,0.04464204083048514,0.14179875807224696
+S3 drone swarm: skewed speed groups,7,Triangular combination,6,18,0.05489070873501624,0.15114432705281622
+S3 drone swarm: skewed speed groups,8,B-spline,5,5,0.2646158761758102,0.5539363362640868
+S3 drone swarm: skewed speed groups,8,B-spline,9,9,0.22160161851966745,0.6023674430542753
+S3 drone swarm: skewed speed groups,8,B-spline,13,13,0.12372627163796898,0.4509141571207053
+S3 drone swarm: skewed speed groups,8,B-spline,17,17,0.08191272891209983,0.3742605379300463
+S3 drone swarm: skewed speed groups,8,B-spline,21,21,0.06215591426161182,0.3087005408412957
+S3 drone swarm: skewed speed groups,8,B-spline,25,25,0.04562325092352195,0.24509609338284022
+S3 drone swarm: skewed speed groups,8,GMPFM,1,5,0.2698525480477562,0.5056578555827946
+S3 drone swarm: skewed speed groups,8,GMPFM,2,9,0.12442959720358804,0.37121419684030815
+S3 drone swarm: skewed speed groups,8,GMPFM,3,13,0.06865756917757612,0.27843023300421355
+S3 drone swarm: skewed speed groups,8,GMPFM,4,17,0.03814918895512866,0.16423580877554322
+S3 drone swarm: skewed speed groups,8,GMPFM,5,21,0.014771126094664343,0.039748584045705915
+S3 drone swarm: skewed speed groups,8,Gaussian mixture,1,3,0.29395230871995115,0.531278058442384
+S3 drone swarm: skewed speed groups,8,Gaussian mixture,2,6,0.21287246967646595,0.5905951902592537
+S3 drone swarm: skewed speed groups,8,Gaussian mixture,3,9,0.07762272046262808,0.312053952401648
+S3 drone swarm: skewed speed groups,8,Gaussian mixture,4,12,0.07000149939806266,0.3120062204817623
+S3 drone swarm: skewed speed groups,8,Gaussian mixture,5,15,0.035922404243843215,0.13471904273851676
+S3 drone swarm: skewed speed groups,8,Gaussian mixture,6,18,0.03269322062635026,0.15090513105983705
+S3 drone swarm: skewed speed groups,8,Triangular combination,1,3,0.2899922078872253,0.5397496071349486
+S3 drone swarm: skewed speed groups,8,Triangular combination,2,6,0.22778307326197586,0.6482495375996321
+S3 drone swarm: skewed speed groups,8,Triangular combination,3,9,0.0847924669874438,0.32571501182038853
+S3 drone swarm: skewed speed groups,8,Triangular combination,4,12,0.0778601783824387,0.28758964282740906
+S3 drone swarm: skewed speed groups,8,Triangular combination,5,15,0.07871287385249773,0.3257150119518373
+S3 drone swarm: skewed speed groups,8,Triangular combination,6,18,0.07041126971249483,0.28758960434061864
+S3 drone swarm: skewed speed groups,9,B-spline,5,5,0.2730233067782903,0.5364469400957161
+S3 drone swarm: skewed speed groups,9,B-spline,9,9,0.21264989432820747,0.42241771308040527
+S3 drone swarm: skewed speed groups,9,B-spline,13,13,0.11020330494094092,0.3230485024172121
+S3 drone swarm: skewed speed groups,9,B-spline,17,17,0.06399487581052599,0.2235986887650627
+S3 drone swarm: skewed speed groups,9,B-spline,21,21,0.04306030407344513,0.15499830595720235
+S3 drone swarm: skewed speed groups,9,B-spline,25,25,0.02694057113474648,0.09510768721155752
+S3 drone swarm: skewed speed groups,9,GMPFM,1,5,0.26861698582478,0.4572397091860745
+S3 drone swarm: skewed speed groups,9,GMPFM,2,9,0.12099050982206089,0.32868273641709367
+S3 drone swarm: skewed speed groups,9,GMPFM,3,13,0.04983701340159471,0.11659832582754759
+S3 drone swarm: skewed speed groups,9,GMPFM,4,17,0.020282978732492418,0.06524045148406998
+S3 drone swarm: skewed speed groups,9,GMPFM,5,21,0.015569179455609039,0.06045184015304972
+S3 drone swarm: skewed speed groups,9,Gaussian mixture,1,3,0.2984344283793384,0.5658777479161412
+S3 drone swarm: skewed speed groups,9,Gaussian mixture,2,6,0.20587591152561527,0.4230527313780651
+S3 drone swarm: skewed speed groups,9,Gaussian mixture,3,9,0.06628130564878504,0.17876501206144568
+S3 drone swarm: skewed speed groups,9,Gaussian mixture,4,12,0.046288418173547105,0.1236601007111281
+S3 drone swarm: skewed speed groups,9,Gaussian mixture,5,15,0.026777682442525815,0.08020170813364591
+S3 drone swarm: skewed speed groups,9,Gaussian mixture,6,18,0.023382539781613716,0.06495424290370283
+S3 drone swarm: skewed speed groups,9,Triangular combination,1,3,0.29119121176583407,0.5330362694834571
+S3 drone swarm: skewed speed groups,9,Triangular combination,2,6,0.21283045322413338,0.40313537151362605
+S3 drone swarm: skewed speed groups,9,Triangular combination,3,9,0.07858922786930862,0.2082835311248351
+S3 drone swarm: skewed speed groups,9,Triangular combination,4,12,0.061477694517548,0.1707078698548209
+S3 drone swarm: skewed speed groups,9,Triangular combination,5,15,0.05517417333693414,0.23431574867442817
+S3 drone swarm: skewed speed groups,9,Triangular combination,6,18,0.047373468376723196,0.19115949392621223
+S3 drone swarm: skewed speed groups,10,B-spline,5,5,0.26427684105542,0.5415020639370633
+S3 drone swarm: skewed speed groups,10,B-spline,9,9,0.20717972339241897,0.4410335156543563
+S3 drone swarm: skewed speed groups,10,B-spline,13,13,0.10766762228570799,0.2817088748413882
+S3 drone swarm: skewed speed groups,10,B-spline,17,17,0.06400367840183838,0.21088794616780976
+S3 drone swarm: skewed speed groups,10,B-spline,21,21,0.04366857730341894,0.16002904711976637
+S3 drone swarm: skewed speed groups,10,B-spline,25,25,0.026191717007035018,0.10692023921698574
+S3 drone swarm: skewed speed groups,10,GMPFM,1,5,0.2685324177920185,0.4595435601257859
+S3 drone swarm: skewed speed groups,10,GMPFM,2,9,0.12086470293833093,0.33332916728273365
+S3 drone swarm: skewed speed groups,10,GMPFM,3,13,0.05015681437221947,0.12674741788899632
+S3 drone swarm: skewed speed groups,10,GMPFM,4,17,0.022416079405715217,0.07112519008614215
+S3 drone swarm: skewed speed groups,10,GMPFM,5,21,0.014522058574353717,0.049877031667095506
+S3 drone swarm: skewed speed groups,10,Gaussian mixture,1,3,0.2910198672965549,0.47230040336032164
+S3 drone swarm: skewed speed groups,10,Gaussian mixture,2,6,0.20282088245977611,0.4969144927942228
+S3 drone swarm: skewed speed groups,10,Gaussian mixture,3,9,0.06642292868869512,0.16555956895587576
+S3 drone swarm: skewed speed groups,10,Gaussian mixture,4,12,0.04456100075317181,0.128972524263062
+S3 drone swarm: skewed speed groups,10,Gaussian mixture,5,15,0.02680713315409774,0.06547840201945421
+S3 drone swarm: skewed speed groups,10,Gaussian mixture,6,18,0.020844128552184444,0.06612214584283571
+S3 drone swarm: skewed speed groups,10,Triangular combination,1,3,0.28662118611501725,0.49523752373343316
+S3 drone swarm: skewed speed groups,10,Triangular combination,2,6,0.21102949307013172,0.4803241171852818
+S3 drone swarm: skewed speed groups,10,Triangular combination,3,9,0.08065976756400703,0.2090570274747902
+S3 drone swarm: skewed speed groups,10,Triangular combination,4,12,0.06092149980425915,0.1727846649766559
+S3 drone swarm: skewed speed groups,10,Triangular combination,5,15,0.05832024745576014,0.1727846651885065
+S3 drone swarm: skewed speed groups,10,Triangular combination,6,18,0.04927043184445745,0.15420202380101414
+S3 drone swarm: skewed speed groups,11,B-spline,5,5,0.26402921953795694,0.5497058964928616
+S3 drone swarm: skewed speed groups,11,B-spline,9,9,0.21248929477996478,0.4665226416463948
+S3 drone swarm: skewed speed groups,11,B-spline,13,13,0.11035634992317772,0.3047661282217724
+S3 drone swarm: skewed speed groups,11,B-spline,17,17,0.06435321132121036,0.21212792574295414
+S3 drone swarm: skewed speed groups,11,B-spline,21,21,0.04415158171792754,0.148016125722648
+S3 drone swarm: skewed speed groups,11,B-spline,25,25,0.027240375052081583,0.10026094679897368
+S3 drone swarm: skewed speed groups,11,GMPFM,1,5,0.2704657742406499,0.49228962519991637
+S3 drone swarm: skewed speed groups,11,GMPFM,2,9,0.12337451594981648,0.29151394029816324
+S3 drone swarm: skewed speed groups,11,GMPFM,3,13,0.04996419680456591,0.13391549687554027
+S3 drone swarm: skewed speed groups,11,GMPFM,4,17,0.028102580100140308,0.09137229643046918
+S3 drone swarm: skewed speed groups,11,GMPFM,5,21,0.014164395498878117,0.04497314728742152
+S3 drone swarm: skewed speed groups,11,Gaussian mixture,1,3,0.29217099787155,0.5045248512055291
+S3 drone swarm: skewed speed groups,11,Gaussian mixture,2,6,0.20531525411521448,0.5317112632586866
+S3 drone swarm: skewed speed groups,11,Gaussian mixture,3,9,0.06631948632996316,0.1971205030361014
+S3 drone swarm: skewed speed groups,11,Gaussian mixture,4,12,0.044782538189434784,0.13968582657758866
+S3 drone swarm: skewed speed groups,11,Gaussian mixture,5,15,0.04326733270785835,0.1396820001585254
+S3 drone swarm: skewed speed groups,11,Gaussian mixture,6,18,0.025288023776255008,0.07677697873806925
+S3 drone swarm: skewed speed groups,11,Triangular combination,1,3,0.2869205894238462,0.5123563838087999
+S3 drone swarm: skewed speed groups,11,Triangular combination,2,6,0.2192451784446879,0.5767091194845466
+S3 drone swarm: skewed speed groups,11,Triangular combination,3,9,0.0778109739389486,0.23674445878145634
+S3 drone swarm: skewed speed groups,11,Triangular combination,4,12,0.07087767186041458,0.23674445869643257
+S3 drone swarm: skewed speed groups,11,Triangular combination,5,15,0.07637681373350598,0.3922826040783804
+S3 drone swarm: skewed speed groups,11,Triangular combination,6,18,0.05215521740879627,0.16534821825942714
+S3 drone swarm: skewed speed groups,12,B-spline,5,5,0.26588967275858605,0.5453416977480792
+S3 drone swarm: skewed speed groups,12,B-spline,9,9,0.2080367990307627,0.4606850958605522
+S3 drone swarm: skewed speed groups,12,B-spline,13,13,0.10797998447290078,0.2916518068366687
+S3 drone swarm: skewed speed groups,12,B-spline,17,17,0.06433785406372819,0.2022477632678743
+S3 drone swarm: skewed speed groups,12,B-spline,21,21,0.04351467162572805,0.14406014143157297
+S3 drone swarm: skewed speed groups,12,B-spline,25,25,0.032379384110473856,0.11971685539526188
+S3 drone swarm: skewed speed groups,12,GMPFM,1,5,0.2929940348942634,0.500121384980576
+S3 drone swarm: skewed speed groups,12,GMPFM,2,9,0.1241057336372331,0.36189639860684314
+S3 drone swarm: skewed speed groups,12,GMPFM,3,13,0.05046086470006031,0.15041540346784565
+S3 drone swarm: skewed speed groups,12,GMPFM,4,17,0.02930876942600155,0.09560050263489195
+S3 drone swarm: skewed speed groups,12,GMPFM,5,21,0.015659765446162342,0.050041629860854364
+S3 drone swarm: skewed speed groups,12,Gaussian mixture,1,3,0.29364711741312294,0.47442042076650287
+S3 drone swarm: skewed speed groups,12,Gaussian mixture,2,6,0.2066666956061148,0.5274028901648354
+S3 drone swarm: skewed speed groups,12,Gaussian mixture,3,9,0.06603949283415186,0.20031980432388918
+S3 drone swarm: skewed speed groups,12,Gaussian mixture,4,12,0.04383100894044471,0.15609868238122127
+S3 drone swarm: skewed speed groups,12,Gaussian mixture,5,15,0.02606669441389126,0.06737523788446916
+S3 drone swarm: skewed speed groups,12,Gaussian mixture,6,18,0.024804547892013893,0.06344117129981021
+S3 drone swarm: skewed speed groups,12,Triangular combination,1,3,0.3372895590424644,0.8
+S3 drone swarm: skewed speed groups,12,Triangular combination,2,6,0.2182839518300994,0.5497988935721443
+S3 drone swarm: skewed speed groups,12,Triangular combination,3,9,0.07752841496854865,0.20831076693535722
+S3 drone swarm: skewed speed groups,12,Triangular combination,4,12,0.05824504755375142,0.198945474499286
+S3 drone swarm: skewed speed groups,12,Triangular combination,5,15,0.059378710072714086,0.27278475413040804
+S3 drone swarm: skewed speed groups,12,Triangular combination,6,18,0.04633463932098963,0.16935870139573606
+S3 drone swarm: skewed speed groups,13,B-spline,5,5,0.26731803748352423,0.5035501363623069
+S3 drone swarm: skewed speed groups,13,B-spline,9,9,0.2097146253435163,0.42876438626921326
+S3 drone swarm: skewed speed groups,13,B-spline,13,13,0.10901631098230209,0.3163272447967816
+S3 drone swarm: skewed speed groups,13,B-spline,17,17,0.06516263081375204,0.23628086265106502
+S3 drone swarm: skewed speed groups,13,B-spline,21,21,0.04394306816990922,0.1719979364558491
+S3 drone swarm: skewed speed groups,13,B-spline,25,25,0.025975896078186924,0.11046065071970818
+S3 drone swarm: skewed speed groups,13,GMPFM,1,5,0.2695735692675358,0.45799010218525615
+S3 drone swarm: skewed speed groups,13,GMPFM,2,9,0.12064551977934937,0.3065037173223344
+S3 drone swarm: skewed speed groups,13,GMPFM,3,13,0.05055323636272702,0.13812299940418712
+S3 drone swarm: skewed speed groups,13,GMPFM,4,17,0.02837452083879637,0.07490657822710456
+S3 drone swarm: skewed speed groups,13,GMPFM,5,21,0.01599411385122129,0.04769762926771981
+S3 drone swarm: skewed speed groups,13,Gaussian mixture,1,3,0.2928360401672699,0.45786407653363576
+S3 drone swarm: skewed speed groups,13,Gaussian mixture,2,6,0.2052864953834535,0.4413585372116439
+S3 drone swarm: skewed speed groups,13,Gaussian mixture,3,9,0.0675193284627041,0.16631689230951266
+S3 drone swarm: skewed speed groups,13,Gaussian mixture,4,12,0.042927383897597995,0.10668435582817337
+S3 drone swarm: skewed speed groups,13,Gaussian mixture,5,15,0.02482554205174539,0.06287806642922789
+S3 drone swarm: skewed speed groups,13,Gaussian mixture,6,18,0.025298843638059842,0.06288023542030297
+S3 drone swarm: skewed speed groups,13,Triangular combination,1,3,0.288860026475435,0.475234891012329
+S3 drone swarm: skewed speed groups,13,Triangular combination,2,6,0.21443926302365,0.40291439676900653
+S3 drone swarm: skewed speed groups,13,Triangular combination,3,9,0.07826612665968385,0.21130489759229978
+S3 drone swarm: skewed speed groups,13,Triangular combination,4,12,0.06036939515494679,0.1765777047839401
+S3 drone swarm: skewed speed groups,13,Triangular combination,5,15,0.0564021079987326,0.1765777047839401
+S3 drone swarm: skewed speed groups,13,Triangular combination,6,18,0.05361864001814421,0.1825177575185657
+S3 drone swarm: skewed speed groups,14,B-spline,5,5,0.26809346030548653,0.5132257533147841
+S3 drone swarm: skewed speed groups,14,B-spline,9,9,0.21061607274681066,0.38110914879482183
+S3 drone swarm: skewed speed groups,14,B-spline,13,13,0.10858090117545771,0.2904454025302623
+S3 drone swarm: skewed speed groups,14,B-spline,17,17,0.0641100752673683,0.22240099356363674
+S3 drone swarm: skewed speed groups,14,B-spline,21,21,0.04387521854518485,0.1583483192493278
+S3 drone swarm: skewed speed groups,14,B-spline,25,25,0.027052213363087406,0.10899283804977711
+S3 drone swarm: skewed speed groups,14,GMPFM,1,5,0.2691874985005118,0.4540499919445211
+S3 drone swarm: skewed speed groups,14,GMPFM,2,9,0.12388244039322678,0.2862950446615495
+S3 drone swarm: skewed speed groups,14,GMPFM,3,13,0.04921162031856645,0.13002887626212695
+S3 drone swarm: skewed speed groups,14,GMPFM,4,17,0.027491813100541888,0.0814230118440068
+S3 drone swarm: skewed speed groups,14,GMPFM,5,21,0.011429978790723928,0.03904718197281265
+S3 drone swarm: skewed speed groups,14,Gaussian mixture,1,3,0.2947384404522011,0.4603352568831039
+S3 drone swarm: skewed speed groups,14,Gaussian mixture,2,6,0.20686749032910756,0.4391828666476875
+S3 drone swarm: skewed speed groups,14,Gaussian mixture,3,9,0.06525843096121167,0.20989281424684103
+S3 drone swarm: skewed speed groups,14,Gaussian mixture,4,12,0.0442480539336344,0.1147216152843146
+S3 drone swarm: skewed speed groups,14,Gaussian mixture,5,15,0.025775379359023565,0.07846278067603951
+S3 drone swarm: skewed speed groups,14,Gaussian mixture,6,18,0.019838937448843037,0.07940457845711024
+S3 drone swarm: skewed speed groups,14,Triangular combination,1,3,0.2885720785662777,0.4723289532918876
+S3 drone swarm: skewed speed groups,14,Triangular combination,2,6,0.21379867351122817,0.43782836166034916
+S3 drone swarm: skewed speed groups,14,Triangular combination,3,9,0.07803652371876037,0.24047887312535976
+S3 drone swarm: skewed speed groups,14,Triangular combination,4,12,0.06688424418839363,0.2404788728987346
+S3 drone swarm: skewed speed groups,14,Triangular combination,5,15,0.05653656138788467,0.21933362205345852
+S3 drone swarm: skewed speed groups,14,Triangular combination,6,18,0.046398392225074546,0.18564213675236074

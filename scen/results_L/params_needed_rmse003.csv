@@ -1,0 +1,13 @@
+scenario,family,median,reached
+L1 undesirable lane change: two separate dangers,B-spline,,0.0
+L1 undesirable lane change: two separate dangers,GMPFM,13.0,0.9333333333333333
+L1 undesirable lane change: two separate dangers,Gaussian mixture,12.0,0.9333333333333333
+L1 undesirable lane change: two separate dangers,Triangular combination,,0.0
+L2 neutral lane change: flat plateau + narrow shoulder,B-spline,,0.0
+L2 neutral lane change: flat plateau + narrow shoulder,GMPFM,13.0,1.0
+L2 neutral lane change: flat plateau + narrow shoulder,Gaussian mixture,15.0,0.9333333333333333
+L2 neutral lane change: flat plateau + narrow shoulder,Triangular combination,,0.0
+L3 desirable lane change: sharp optimum + broad benefit,B-spline,,0.0
+L3 desirable lane change: sharp optimum + broad benefit,GMPFM,13.0,0.9333333333333333
+L3 desirable lane change: sharp optimum + broad benefit,Gaussian mixture,12.0,0.8666666666666667
+L3 desirable lane change: sharp optimum + broad benefit,Triangular combination,15.0,0.4

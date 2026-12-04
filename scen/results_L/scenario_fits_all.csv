@@ -1,0 +1,1036 @@
+scenario,seed,family,K,params,rmse,maxerr
+L1 undesirable lane change: two separate dangers,0,B-spline,5,5,0.23310174285538957,0.6540328865275296
+L1 undesirable lane change: two separate dangers,0,B-spline,9,9,0.1389063980701984,0.45426664771972725
+L1 undesirable lane change: two separate dangers,0,B-spline,13,13,0.08893385820134361,0.37980261469117815
+L1 undesirable lane change: two separate dangers,0,B-spline,17,17,0.06812059381787962,0.3315292993029121
+L1 undesirable lane change: two separate dangers,0,B-spline,21,21,0.04189791398191184,0.25403321029385695
+L1 undesirable lane change: two separate dangers,0,B-spline,25,25,0.03745749576499422,0.277777761862519
+L1 undesirable lane change: two separate dangers,0,GMPFM,1,5,0.24699985771221186,0.8042938885849388
+L1 undesirable lane change: two separate dangers,0,GMPFM,2,9,0.10174023666512243,0.4809268061523034
+L1 undesirable lane change: two separate dangers,0,GMPFM,3,13,0.021398875847555066,0.15711487673005442
+L1 undesirable lane change: two separate dangers,0,GMPFM,4,17,0.017432820148137743,0.1287554773110764
+L1 undesirable lane change: two separate dangers,0,GMPFM,5,21,0.01996167904703004,0.1733573181830933
+L1 undesirable lane change: two separate dangers,0,Gaussian mixture,1,3,0.25384776579215995,0.7425547026127699
+L1 undesirable lane change: two separate dangers,0,Gaussian mixture,2,6,0.1343849332967568,0.6842799307124845
+L1 undesirable lane change: two separate dangers,0,Gaussian mixture,3,9,0.04477448868015858,0.22366423804810398
+L1 undesirable lane change: two separate dangers,0,Gaussian mixture,4,12,0.02961219232096483,0.22777176912232222
+L1 undesirable lane change: two separate dangers,0,Gaussian mixture,5,15,0.026063799603951048,0.22777194220929708
+L1 undesirable lane change: two separate dangers,0,Gaussian mixture,6,18,0.014280116233992984,0.05750513295672499
+L1 undesirable lane change: two separate dangers,0,Triangular combination,1,3,0.26133665793071503,0.9500000000711664
+L1 undesirable lane change: two separate dangers,0,Triangular combination,2,6,0.13231921761692483,0.6197834843741453
+L1 undesirable lane change: two separate dangers,0,Triangular combination,3,9,0.05182483426191735,0.19101397631759542
+L1 undesirable lane change: two separate dangers,0,Triangular combination,4,12,0.04274270637082038,0.19101397662705555
+L1 undesirable lane change: two separate dangers,0,Triangular combination,5,15,0.04045036184438852,0.19101397651637142
+L1 undesirable lane change: two separate dangers,0,Triangular combination,6,18,0.03759490974845756,0.20956855322636914
+L1 undesirable lane change: two separate dangers,1,B-spline,5,5,0.23238308347260286,0.645112125606255
+L1 undesirable lane change: two separate dangers,1,B-spline,9,9,0.13936306986123234,0.43405970740869043
+L1 undesirable lane change: two separate dangers,1,B-spline,13,13,0.08914248017142196,0.3794363448747177
+L1 undesirable lane change: two separate dangers,1,B-spline,17,17,0.06786895178583315,0.24791489206927575
+L1 undesirable lane change: two separate dangers,1,B-spline,21,21,0.0398759609200279,0.21052209764558483
+L1 undesirable lane change: two separate dangers,1,B-spline,25,25,0.03824394030009379,0.21291949588475179
+L1 undesirable lane change: two separate dangers,1,GMPFM,1,5,0.2484736653295741,0.737881151618063
+L1 undesirable lane change: two separate dangers,1,GMPFM,2,9,0.10147460264018011,0.4759328507382396
+L1 undesirable lane change: two separate dangers,1,GMPFM,3,13,0.0177937588423536,0.10246399669986483
+L1 undesirable lane change: two separate dangers,1,GMPFM,4,17,0.01639391085642404,0.09580396898678045
+L1 undesirable lane change: two separate dangers,1,GMPFM,5,21,0.016828401143078126,0.09905968514733965
+L1 undesirable lane change: two separate dangers,1,Gaussian mixture,1,3,0.2540584195185893,0.7421311714500923
+L1 undesirable lane change: two separate dangers,1,Gaussian mixture,2,6,0.13638572452010023,0.7182228653321794
+L1 undesirable lane change: two separate dangers,1,Gaussian mixture,3,9,0.04223985983742285,0.15829733210248287
+L1 undesirable lane change: two separate dangers,1,Gaussian mixture,4,12,0.026995396482459997,0.16198961471660334
+L1 undesirable lane change: two separate dangers,1,Gaussian mixture,5,15,0.025312261491578912,0.16195195245580218
+L1 undesirable lane change: two separate dangers,1,Gaussian mixture,6,18,0.01733484696118443,0.07694037200569726
+L1 undesirable lane change: two separate dangers,1,Triangular combination,1,3,0.25041986823930945,0.7745486366805384
+L1 undesirable lane change: two separate dangers,1,Triangular combination,2,6,0.1323093212642102,0.6209210619844409
+L1 undesirable lane change: two separate dangers,1,Triangular combination,3,9,0.049404290325241344,0.12312291388001842
+L1 undesirable lane change: two separate dangers,1,Triangular combination,4,12,0.046085298387583525,0.12312291388001842
+L1 undesirable lane change: two separate dangers,1,Triangular combination,5,15,0.04304111336987439,0.13996084652260865
+L1 undesirable lane change: two separate dangers,1,Triangular combination,6,18,0.0370195084043924,0.13551478932030192
+L1 undesirable lane change: two separate dangers,2,B-spline,5,5,0.2334455070816032,0.724701774170587
+L1 undesirable lane change: two separate dangers,2,B-spline,9,9,0.14131544245297234,0.46927072980164475
+L1 undesirable lane change: two separate dangers,2,B-spline,13,13,0.08883004004153447,0.3824616507240827
+L1 undesirable lane change: two separate dangers,2,B-spline,17,17,0.06869526320098075,0.23965985214149188
+L1 undesirable lane change: two separate dangers,2,B-spline,21,21,0.041709399292594436,0.18733577860230666
+L1 undesirable lane change: two separate dangers,2,B-spline,25,25,0.037379995208001095,0.17126335888363853
+L1 undesirable lane change: two separate dangers,2,GMPFM,1,5,0.24754834996008399,0.8220182952765023
+L1 undesirable lane change: two separate dangers,2,GMPFM,2,9,0.10226419263656966,0.491014344292
+L1 undesirable lane change: two separate dangers,2,GMPFM,3,13,0.019246451605453883,0.08147663665309224
+L1 undesirable lane change: two separate dangers,2,GMPFM,4,17,0.016732969014827098,0.05937616460954598
+L1 undesirable lane change: two separate dangers,2,GMPFM,5,21,0.01703457118168461,0.0674337919925384
+L1 undesirable lane change: two separate dangers,2,Gaussian mixture,1,3,0.26499981307127024,0.9499707982736545
+L1 undesirable lane change: two separate dangers,2,Gaussian mixture,2,6,0.13859940670268944,0.7434686198964497
+L1 undesirable lane change: two separate dangers,2,Gaussian mixture,3,9,0.04441839837368445,0.1097671097372454
+L1 undesirable lane change: two separate dangers,2,Gaussian mixture,4,12,0.030958121188765522,0.12336907803674185
+L1 undesirable lane change: two separate dangers,2,Gaussian mixture,5,15,0.028564955467727887,0.17582423542169334
+L1 undesirable lane change: two separate dangers,2,Gaussian mixture,6,18,0.025296511616384302,0.1050677628209058
+L1 undesirable lane change: two separate dangers,2,Triangular combination,1,3,0.2507517237441569,0.7802906241743255
+L1 undesirable lane change: two separate dangers,2,Triangular combination,2,6,0.13339432882005647,0.6397092445320245
+L1 undesirable lane change: two separate dangers,2,Triangular combination,3,9,0.0494707011286501,0.12000594992825597
+L1 undesirable lane change: two separate dangers,2,Triangular combination,4,12,0.03950381878394464,0.10840578935343692
+L1 undesirable lane change: two separate dangers,2,Triangular combination,5,15,0.040489841361802295,0.11300915922615286
+L1 undesirable lane change: two separate dangers,2,Triangular combination,6,18,0.03761395463939165,0.20386702009026533
+L1 undesirable lane change: two separate dangers,3,B-spline,5,5,0.23099406967611205,0.6726546754060372
+L1 undesirable lane change: two separate dangers,3,B-spline,9,9,0.13796594529783585,0.44009273413366523
+L1 undesirable lane change: two separate dangers,3,B-spline,13,13,0.08830412694504401,0.3486565647083585
+L1 undesirable lane change: two separate dangers,3,B-spline,17,17,0.06665638958604157,0.2704273911269388
+L1 undesirable lane change: two separate dangers,3,B-spline,21,21,0.0401653208049759,0.1961672665941251
+L1 undesirable lane change: two separate dangers,3,B-spline,25,25,0.033599077984251505,0.21724012048634234
+L1 undesirable lane change: two separate dangers,3,GMPFM,1,5,0.24711589510505,0.7948527486337501
+L1 undesirable lane change: two separate dangers,3,GMPFM,2,9,0.10177668687193875,0.4724859125206584
+L1 undesirable lane change: two separate dangers,3,GMPFM,3,13,0.018063223313572054,0.08183635834843139
+L1 undesirable lane change: two separate dangers,3,GMPFM,4,17,0.01863325989804003,0.08066375750976784
+L1 undesirable lane change: two separate dangers,3,GMPFM,5,21,0.02273992361567015,0.11334639565184845
+L1 undesirable lane change: two separate dangers,3,Gaussian mixture,1,3,0.254280109083869,0.768016251525058
+L1 undesirable lane change: two separate dangers,3,Gaussian mixture,2,6,0.13361065195217017,0.5886536777601691
+L1 undesirable lane change: two separate dangers,3,Gaussian mixture,3,9,0.04224969199122419,0.13260729531609294
+L1 undesirable lane change: two separate dangers,3,Gaussian mixture,4,12,0.02704721421028034,0.1341520517189021
+L1 undesirable lane change: two separate dangers,3,Gaussian mixture,5,15,0.02892478336972556,0.18576337666656206
+L1 undesirable lane change: two separate dangers,3,Gaussian mixture,6,18,0.024803039668031535,0.18576331452093908
+L1 undesirable lane change: two separate dangers,3,Triangular combination,1,3,0.2507178128221398,0.7849337839896549
+L1 undesirable lane change: two separate dangers,3,Triangular combination,2,6,0.1539536125958997,0.800003200579374
+L1 undesirable lane change: two separate dangers,3,Triangular combination,3,9,0.0490467728741267,0.14595544854656695
+L1 undesirable lane change: two separate dangers,3,Triangular combination,4,12,0.04475900657414808,0.14453299290112487
+L1 undesirable lane change: two separate dangers,3,Triangular combination,5,15,0.044810299531531,0.14595501059716698
+L1 undesirable lane change: two separate dangers,3,Triangular combination,6,18,0.030806228166965315,0.12669144772033283
+L1 undesirable lane change: two separate dangers,4,B-spline,5,5,0.23183408985976725,0.6662753986962795
+L1 undesirable lane change: two separate dangers,4,B-spline,9,9,0.13984811981049614,0.4523206960432177
+L1 undesirable lane change: two separate dangers,4,B-spline,13,13,0.0901598881947928,0.37637392003210857
+L1 undesirable lane change: two separate dangers,4,B-spline,17,17,0.06781202902448519,0.2756329484372818
+L1 undesirable lane change: two separate dangers,4,B-spline,21,21,0.04205352501715591,0.2159905651509284
+L1 undesirable lane change: two separate dangers,4,B-spline,25,25,0.035441408346453145,0.22897944819055227
+L1 undesirable lane change: two separate dangers,4,GMPFM,1,5,0.24753573674987822,0.747448707685381
+L1 undesirable lane change: two separate dangers,4,GMPFM,2,9,0.10268428936291303,0.4987746830707859
+L1 undesirable lane change: two separate dangers,4,GMPFM,3,13,0.02318130913481639,0.1409100153624152
+L1 undesirable lane change: two separate dangers,4,GMPFM,4,17,0.020520451871784782,0.07838500846526708
+L1 undesirable lane change: two separate dangers,4,GMPFM,5,21,0.01915218364965378,0.12168766442562462
+L1 undesirable lane change: two separate dangers,4,Gaussian mixture,1,3,0.25457531836741604,0.718954201290269
+L1 undesirable lane change: two separate dangers,4,Gaussian mixture,2,6,0.13709191897590664,0.7178006735671296
+L1 undesirable lane change: two separate dangers,4,Gaussian mixture,3,9,0.04578857701511171,0.16968847379831686
+L1 undesirable lane change: two separate dangers,4,Gaussian mixture,4,12,0.029145911081501344,0.17296098688279038
+L1 undesirable lane change: two separate dangers,4,Gaussian mixture,5,15,0.023077301279608803,0.1729609145492096
+L1 undesirable lane change: two separate dangers,4,Gaussian mixture,6,18,0.026840449473220413,0.2132550335708534
+L1 undesirable lane change: two separate dangers,4,Triangular combination,1,3,0.26140423973284194,0.9500000000711664
+L1 undesirable lane change: two separate dangers,4,Triangular combination,2,6,0.1332805462251865,0.6104635265294008
+L1 undesirable lane change: two separate dangers,4,Triangular combination,3,9,0.05481345650951839,0.19136388103585122
+L1 undesirable lane change: two separate dangers,4,Triangular combination,4,12,0.048958026506698046,0.19136388120828451
+L1 undesirable lane change: two separate dangers,4,Triangular combination,5,15,0.048201888457314476,0.19443801030157581
+L1 undesirable lane change: two separate dangers,4,Triangular combination,6,18,0.03397594052605041,0.15457025832294158
+L1 undesirable lane change: two separate dangers,5,B-spline,5,5,0.23591494316095357,0.6040567296083214
+L1 undesirable lane change: two separate dangers,5,B-spline,9,9,0.14041853894482226,0.4397735013413885
+L1 undesirable lane change: two separate dangers,5,B-spline,13,13,0.09144170187616213,0.3366630854762638
+L1 undesirable lane change: two separate dangers,5,B-spline,17,17,0.068687267196547,0.270668557961544
+L1 undesirable lane change: two separate dangers,5,B-spline,21,21,0.04024647809507935,0.19545899075509898
+L1 undesirable lane change: two separate dangers,5,B-spline,25,25,0.03735824505508751,0.17098810999160285
+L1 undesirable lane change: two separate dangers,5,GMPFM,1,5,0.2523243159783848,0.6722004199705389
+L1 undesirable lane change: two separate dangers,5,GMPFM,2,9,0.10225731394877752,0.4579857239251448
+L1 undesirable lane change: two separate dangers,5,GMPFM,3,13,0.01771657752990185,0.07142865157052825
+L1 undesirable lane change: two separate dangers,5,GMPFM,4,17,0.017017616102525574,0.06611472082368419
+L1 undesirable lane change: two separate dangers,5,GMPFM,5,21,0.017775304194175636,0.08414631941803008
+L1 undesirable lane change: two separate dangers,5,Gaussian mixture,1,3,0.25589175625664573,0.6971464672779202
+L1 undesirable lane change: two separate dangers,5,Gaussian mixture,2,6,0.13644897870520448,0.5361565490043934
+L1 undesirable lane change: two separate dangers,5,Gaussian mixture,3,9,0.04453063795860883,0.11682146445682962
+L1 undesirable lane change: two separate dangers,5,Gaussian mixture,4,12,0.02845351635756088,0.11889993890880657
+L1 undesirable lane change: two separate dangers,5,Gaussian mixture,5,15,0.020569750737261062,0.0716588378340065
+L1 undesirable lane change: two separate dangers,5,Gaussian mixture,6,18,0.03997953690138787,0.282785264512388
+L1 undesirable lane change: two separate dangers,5,Triangular combination,1,3,0.25098297368346184,0.7528764077706891
+L1 undesirable lane change: two separate dangers,5,Triangular combination,2,6,0.13282581059338644,0.5591089040241132
+L1 undesirable lane change: two separate dangers,5,Triangular combination,3,9,0.0511977868152582,0.11579716494972053
+L1 undesirable lane change: two separate dangers,5,Triangular combination,4,12,0.04210436051469032,0.111630813522333
+L1 undesirable lane change: two separate dangers,5,Triangular combination,5,15,0.035517462781793865,0.1099737842934031
+L1 undesirable lane change: two separate dangers,5,Triangular combination,6,18,0.038043509893149315,0.11463516244221249
+L1 undesirable lane change: two separate dangers,6,B-spline,5,5,0.23174935334882715,0.6829246358109703
+L1 undesirable lane change: two separate dangers,6,B-spline,9,9,0.1388248121142256,0.4775557388734043
+L1 undesirable lane change: two separate dangers,6,B-spline,13,13,0.0884726544579265,0.3567095653136935
+L1 undesirable lane change: two separate dangers,6,B-spline,17,17,0.06926468441026128,0.305374160145219
+L1 undesirable lane change: two separate dangers,6,B-spline,21,21,0.040170517512728,0.2130174355367389
+L1 undesirable lane change: two separate dangers,6,B-spline,25,25,0.032755189560201604,0.23324316828290503
+L1 undesirable lane change: two separate dangers,6,GMPFM,1,5,0.2475271838141489,0.8211697385450221
+L1 undesirable lane change: two separate dangers,6,GMPFM,2,9,0.10189812946292895,0.4902696576097877
+L1 undesirable lane change: two separate dangers,6,GMPFM,3,13,0.01778155696445766,0.11063060501921029
+L1 undesirable lane change: two separate dangers,6,GMPFM,4,17,0.016010285356583977,0.08031117889244732
+L1 undesirable lane change: two separate dangers,6,GMPFM,5,21,0.023811545113419437,0.20094426361490636
+L1 undesirable lane change: two separate dangers,6,Gaussian mixture,1,3,0.2544981658427138,0.7714630668420909
+L1 undesirable lane change: two separate dangers,6,Gaussian mixture,2,6,0.13564021999085135,0.7093944474473225
+L1 undesirable lane change: two separate dangers,6,Gaussian mixture,3,9,0.04205950440153752,0.1798737298377283
+L1 undesirable lane change: two separate dangers,6,Gaussian mixture,4,12,0.02654365413697047,0.1895781365315119
+L1 undesirable lane change: two separate dangers,6,Gaussian mixture,5,15,0.023494453771253167,0.18957837510233666
+L1 undesirable lane change: two separate dangers,6,Gaussian mixture,6,18,0.03550170611343523,0.3519398485965294
+L1 undesirable lane change: two separate dangers,6,Triangular combination,1,3,0.25090252894582055,0.7848700195627754
+L1 undesirable lane change: two separate dangers,6,Triangular combination,2,6,0.13194151626964923,0.6156431446321204
+L1 undesirable lane change: two separate dangers,6,Triangular combination,3,9,0.048742783156980135,0.15696915931583344
+L1 undesirable lane change: two separate dangers,6,Triangular combination,4,12,0.045654942007925886,0.1569691593477165
+L1 undesirable lane change: two separate dangers,6,Triangular combination,5,15,0.0342386391908788,0.14498997156907667
+L1 undesirable lane change: two separate dangers,6,Triangular combination,6,18,0.03910044275280616,0.1449899715743136
+L1 undesirable lane change: two separate dangers,7,B-spline,5,5,0.23730872335675662,0.6284566755927294
+L1 undesirable lane change: two separate dangers,7,B-spline,9,9,0.14188655348138116,0.3854249512940344
+L1 undesirable lane change: two separate dangers,7,B-spline,13,13,0.09096061374309056,0.3314401823075077
+L1 undesirable lane change: two separate dangers,7,B-spline,17,17,0.06986813523811408,0.23003988325795155
+L1 undesirable lane change: two separate dangers,7,B-spline,21,21,0.040974334572684984,0.188890312974475
+L1 undesirable lane change: two separate dangers,7,B-spline,25,25,0.03419140146359788,0.182985675490546
+L1 undesirable lane change: two separate dangers,7,GMPFM,1,5,0.247366899692198,0.7438951341174906
+L1 undesirable lane change: two separate dangers,7,GMPFM,2,9,0.10234070463045292,0.4769832021749093
+L1 undesirable lane change: two separate dangers,7,GMPFM,3,13,0.017503201985348008,0.0945962917098474
+L1 undesirable lane change: two separate dangers,7,GMPFM,4,17,0.015948218329201704,0.09017960372298794
+L1 undesirable lane change: two separate dangers,7,GMPFM,5,21,0.016251255683446725,0.06924120692308
+L1 undesirable lane change: two separate dangers,7,Gaussian mixture,1,3,0.2538529325990544,0.7361716147869088
+L1 undesirable lane change: two separate dangers,7,Gaussian mixture,2,6,0.13374292869382415,0.6226249886971331
+L1 undesirable lane change: two separate dangers,7,Gaussian mixture,3,9,0.04226865917550343,0.13667491428197442
+L1 undesirable lane change: two separate dangers,7,Gaussian mixture,4,12,0.026010493381045413,0.1401551406329351
+L1 undesirable lane change: two separate dangers,7,Gaussian mixture,5,15,0.026237519266468987,0.14114327057409937
+L1 undesirable lane change: two separate dangers,7,Gaussian mixture,6,18,0.022418334650745372,0.1262383895649828
+L1 undesirable lane change: two separate dangers,7,Triangular combination,1,3,0.2503358196939855,0.7626419624740295
+L1 undesirable lane change: two separate dangers,7,Triangular combination,2,6,0.13202960716451115,0.59335379416117
+L1 undesirable lane change: two separate dangers,7,Triangular combination,3,9,0.04882188963914157,0.12614149489656012
+L1 undesirable lane change: two separate dangers,7,Triangular combination,4,12,0.039163599067456964,0.11211415583828466
+L1 undesirable lane change: two separate dangers,7,Triangular combination,5,15,0.041924766869368725,0.11524563311610436
+L1 undesirable lane change: two separate dangers,7,Triangular combination,6,18,0.030994769030466537,0.11617428018018594
+L1 undesirable lane change: two separate dangers,8,B-spline,5,5,0.24385584357729337,0.7627162389549001
+L1 undesirable lane change: two separate dangers,8,B-spline,9,9,0.14820506169818945,0.5621165753195858
+L1 undesirable lane change: two separate dangers,8,B-spline,13,13,0.09246988932362989,0.38420695404476635
+L1 undesirable lane change: two separate dangers,8,B-spline,17,17,0.0748340302359036,0.3419071970899701
+L1 undesirable lane change: two separate dangers,8,B-spline,21,21,0.044210462984166865,0.21829032256947367
+L1 undesirable lane change: two separate dangers,8,B-spline,25,25,0.03772487020708312,0.24935937439539058
+L1 undesirable lane change: two separate dangers,8,GMPFM,1,5,0.25419538515019335,0.8650887054132634
+L1 undesirable lane change: two separate dangers,8,GMPFM,2,9,0.10966186276107492,0.5416278619982583
+L1 undesirable lane change: two separate dangers,8,GMPFM,3,13,0.020539343185168844,0.10393109953173962
+L1 undesirable lane change: two separate dangers,8,GMPFM,4,17,0.017602185674873802,0.0827430607540347
+L1 undesirable lane change: two separate dangers,8,GMPFM,5,21,0.02641495778065973,0.09894627010147672
+L1 undesirable lane change: two separate dangers,8,Gaussian mixture,1,3,0.2645918919402669,0.9499484101325298
+L1 undesirable lane change: two separate dangers,8,Gaussian mixture,2,6,0.13852992323224111,0.7338669667790003
+L1 undesirable lane change: two separate dangers,8,Gaussian mixture,3,9,0.04660905338908845,0.15526471693033905
+L1 undesirable lane change: two separate dangers,8,Gaussian mixture,4,12,0.03068235202999815,0.15968583928699576
+L1 undesirable lane change: two separate dangers,8,Gaussian mixture,5,15,0.02569472743288252,0.15968529085876748
+L1 undesirable lane change: two separate dangers,8,Gaussian mixture,6,18,0.02099301124816345,0.12274401700592596
+L1 undesirable lane change: two separate dangers,8,Triangular combination,1,3,0.26340581272426744,0.9500000000711664
+L1 undesirable lane change: two separate dangers,8,Triangular combination,2,6,0.1368256825389264,0.6394391185523146
+L1 undesirable lane change: two separate dangers,8,Triangular combination,3,9,0.053727658551647524,0.17956331798123581
+L1 undesirable lane change: two separate dangers,8,Triangular combination,4,12,0.04914119887435542,0.17956331800560899
+L1 undesirable lane change: two separate dangers,8,Triangular combination,5,15,0.0480624670883876,0.1795633178502466
+L1 undesirable lane change: two separate dangers,8,Triangular combination,6,18,0.04072630340227015,0.13741193556573206
+L1 undesirable lane change: two separate dangers,9,B-spline,5,5,0.2339373599003368,0.7436472510337866
+L1 undesirable lane change: two separate dangers,9,B-spline,9,9,0.14326871376784783,0.5406404762357077
+L1 undesirable lane change: two separate dangers,9,B-spline,13,13,0.08948357204983859,0.3523385978025063
+L1 undesirable lane change: two separate dangers,9,B-spline,17,17,0.07052311682633132,0.24671465646598556
+L1 undesirable lane change: two separate dangers,9,B-spline,21,21,0.04027320959823713,0.19525336007904992
+L1 undesirable lane change: two separate dangers,9,B-spline,25,25,0.03446871615767886,0.1988069858513415
+L1 undesirable lane change: two separate dangers,9,GMPFM,1,5,0.2481508140804781,0.8381141944433039
+L1 undesirable lane change: two separate dangers,9,GMPFM,2,9,0.10200455070600632,0.46508738313464515
+L1 undesirable lane change: two separate dangers,9,GMPFM,3,13,0.017177784705558682,0.09195518235343814
+L1 undesirable lane change: two separate dangers,9,GMPFM,4,17,0.0171142272997719,0.08906835658704826
+L1 undesirable lane change: two separate dangers,9,GMPFM,5,21,0.016014177985329375,0.0495977846891347
+L1 undesirable lane change: two separate dangers,9,Gaussian mixture,1,3,0.26210152674545895,0.9466414238960198
+L1 undesirable lane change: two separate dangers,9,Gaussian mixture,2,6,0.13392185399866682,0.5889389412020365
+L1 undesirable lane change: two separate dangers,9,Gaussian mixture,3,9,0.04286132194998601,0.15217196901073127
+L1 undesirable lane change: two separate dangers,9,Gaussian mixture,4,12,0.026728291738901202,0.15156115561408445
+L1 undesirable lane change: two separate dangers,9,Gaussian mixture,5,15,0.023787827046800523,0.15156115469206988
+L1 undesirable lane change: two separate dangers,9,Gaussian mixture,6,18,0.021636889807417688,0.15122191085293524
+L1 undesirable lane change: two separate dangers,9,Triangular combination,1,3,0.2503903170707086,0.7719049779260357
+L1 undesirable lane change: two separate dangers,9,Triangular combination,2,6,0.1325325187878082,0.5726090557063043
+L1 undesirable lane change: two separate dangers,9,Triangular combination,3,9,0.04936108060291915,0.12134584012683614
+L1 undesirable lane change: two separate dangers,9,Triangular combination,4,12,0.03959066513710968,0.11901154275470693
+L1 undesirable lane change: two separate dangers,9,Triangular combination,5,15,0.03590931837275604,0.11901154274538406
+L1 undesirable lane change: two separate dangers,9,Triangular combination,6,18,0.03568072366500254,0.1190115425061965
+L1 undesirable lane change: two separate dangers,10,B-spline,5,5,0.23551533718353557,0.6021908053066761
+L1 undesirable lane change: two separate dangers,10,B-spline,9,9,0.14005651612506542,0.4473759431003253
+L1 undesirable lane change: two separate dangers,10,B-spline,13,13,0.08949432813289018,0.36717495171991094
+L1 undesirable lane change: two separate dangers,10,B-spline,17,17,0.06799278830546478,0.287319299254972
+L1 undesirable lane change: two separate dangers,10,B-spline,21,21,0.04157467879589568,0.20581835701570406
+L1 undesirable lane change: two separate dangers,10,B-spline,25,25,0.03369099386962368,0.22590368280660544
+L1 undesirable lane change: two separate dangers,10,GMPFM,1,5,0.25603134734993266,0.629269738050217
+L1 undesirable lane change: two separate dangers,10,GMPFM,2,9,0.10311228743947337,0.5027865474826698
+L1 undesirable lane change: two separate dangers,10,GMPFM,3,13,0.018435244950426737,0.09897034805240179
+L1 undesirable lane change: two separate dangers,10,GMPFM,4,17,0.016798101440386973,0.07663292231719154
+L1 undesirable lane change: two separate dangers,10,GMPFM,5,21,0.015841272794970346,0.08221172538660437
+L1 undesirable lane change: two separate dangers,10,Gaussian mixture,1,3,0.25767190974034665,0.681155914847545
+L1 undesirable lane change: two separate dangers,10,Gaussian mixture,2,6,0.13361101917112805,0.6338208213300561
+L1 undesirable lane change: two separate dangers,10,Gaussian mixture,3,9,0.042382365563409366,0.16776833588760298
+L1 undesirable lane change: two separate dangers,10,Gaussian mixture,4,12,0.02706885536461991,0.17436215973337266
+L1 undesirable lane change: two separate dangers,10,Gaussian mixture,5,15,0.02415368517132697,0.17436008888248766
+L1 undesirable lane change: two separate dangers,10,Gaussian mixture,6,18,0.024890255116014205,0.17432716967511064
+L1 undesirable lane change: two separate dangers,10,Triangular combination,1,3,0.2509068004393014,0.7566940577201327
+L1 undesirable lane change: two separate dangers,10,Triangular combination,2,6,0.13303729657004265,0.5944587587145733
+L1 undesirable lane change: two separate dangers,10,Triangular combination,3,9,0.05070626875509438,0.13536213898140337
+L1 undesirable lane change: two separate dangers,10,Triangular combination,4,12,0.04518642231751776,0.13536213885392945
+L1 undesirable lane change: two separate dangers,10,Triangular combination,5,15,0.04542416307176517,0.13536213895876237
+L1 undesirable lane change: two separate dangers,10,Triangular combination,6,18,0.03492966084538367,0.12570681635555214
+L1 undesirable lane change: two separate dangers,11,B-spline,5,5,0.2324180559742739,0.7035757628426398
+L1 undesirable lane change: two separate dangers,11,B-spline,9,9,0.14436396750921987,0.5405298073337368
+L1 undesirable lane change: two separate dangers,11,B-spline,13,13,0.09037107226235692,0.38768683668555914
+L1 undesirable lane change: two separate dangers,11,B-spline,17,17,0.06985036448633182,0.297690807529435
+L1 undesirable lane change: two separate dangers,11,B-spline,21,21,0.0441626652265223,0.20579261618083833
+L1 undesirable lane change: two separate dangers,11,B-spline,25,25,0.050718831815058235,0.2726094777978349
+L1 undesirable lane change: two separate dangers,11,GMPFM,1,5,0.2598317701136971,0.941719968837811
+L1 undesirable lane change: two separate dangers,11,GMPFM,2,9,0.14440065539296465,0.7782525592206089
+L1 undesirable lane change: two separate dangers,11,GMPFM,3,13,0.042165917237873975,0.227493829413622
+L1 undesirable lane change: two separate dangers,11,GMPFM,4,17,0.036975055939213734,0.2056844612557649
+L1 undesirable lane change: two separate dangers,11,GMPFM,5,21,0.04283382941111332,0.22967947707108166
+L1 undesirable lane change: two separate dangers,11,Gaussian mixture,1,3,0.2664808097712012,0.9499905925788694
+L1 undesirable lane change: two separate dangers,11,Gaussian mixture,2,6,0.1417098741589709,0.7600788053687446
+L1 undesirable lane change: two separate dangers,11,Gaussian mixture,3,9,0.06132844242389234,0.2677020993106669
+L1 undesirable lane change: two separate dangers,11,Gaussian mixture,4,12,0.048320099443171456,0.24324589798339968
+L1 undesirable lane change: two separate dangers,11,Gaussian mixture,5,15,0.04734611828205439,0.24362392339548156
+L1 undesirable lane change: two separate dangers,11,Gaussian mixture,6,18,0.0424171583697526,0.22810406074882666
+L1 undesirable lane change: two separate dangers,11,Triangular combination,1,3,0.2727733551417947,0.9500000000711664
+L1 undesirable lane change: two separate dangers,11,Triangular combination,2,6,0.15385457766528007,0.800003200579374
+L1 undesirable lane change: two separate dangers,11,Triangular combination,3,9,0.05448765585932278,0.11986236107658454
+L1 undesirable lane change: two separate dangers,11,Triangular combination,4,12,0.043403713173475,0.11986236081737783
+L1 undesirable lane change: two separate dangers,11,Triangular combination,5,15,0.040816917877619235,0.11986236109489756
+L1 undesirable lane change: two separate dangers,11,Triangular combination,6,18,0.04409573454351583,0.11986236092163144
+L1 undesirable lane change: two separate dangers,12,B-spline,5,5,0.2383970645924597,0.6423537713472147
+L1 undesirable lane change: two separate dangers,12,B-spline,9,9,0.1403444545509767,0.48627675918196367
+L1 undesirable lane change: two separate dangers,12,B-spline,13,13,0.08947932306475141,0.37375157276056103
+L1 undesirable lane change: two separate dangers,12,B-spline,17,17,0.07096940259079089,0.3410628976877363
+L1 undesirable lane change: two separate dangers,12,B-spline,21,21,0.04442527071750933,0.2657181056566983
+L1 undesirable lane change: two separate dangers,12,B-spline,25,25,0.03882558204008015,0.2847254274783001
+L1 undesirable lane change: two separate dangers,12,GMPFM,1,5,0.24864347206364704,0.7338306440692286
+L1 undesirable lane change: two separate dangers,12,GMPFM,2,9,0.10569041738606423,0.5230729255839693
+L1 undesirable lane change: two separate dangers,12,GMPFM,3,13,0.022698771442681356,0.13911295718826056
+L1 undesirable lane change: two separate dangers,12,GMPFM,4,17,0.01922927152698827,0.14058405480876734
+L1 undesirable lane change: two separate dangers,12,GMPFM,5,21,0.02397606614522033,0.13770326252018428
+L1 undesirable lane change: two separate dangers,12,Gaussian mixture,1,3,0.25558292370608354,0.7048757790625686
+L1 undesirable lane change: two separate dangers,12,Gaussian mixture,2,6,0.13732290722255072,0.7269769694616063
+L1 undesirable lane change: two separate dangers,12,Gaussian mixture,3,9,0.045097863130038975,0.20159070232771836
+L1 undesirable lane change: two separate dangers,12,Gaussian mixture,4,12,0.030465679297824858,0.21699681060158482
+L1 undesirable lane change: two separate dangers,12,Gaussian mixture,5,15,0.023991877904642297,0.12667266565260993
+L1 undesirable lane change: two separate dangers,12,Gaussian mixture,6,18,0.019011545734681612,0.12667541973792673
+L1 undesirable lane change: two separate dangers,12,Triangular combination,1,3,0.2514315192550774,0.7545128038263891
+L1 undesirable lane change: two separate dangers,12,Triangular combination,2,6,0.13482232368363786,0.6496088537556709
+L1 undesirable lane change: two separate dangers,12,Triangular combination,3,9,0.05316681934032887,0.22384672236947833
+L1 undesirable lane change: two separate dangers,12,Triangular combination,4,12,0.04601531614959028,0.2360799740822841
+L1 undesirable lane change: two separate dangers,12,Triangular combination,5,15,0.04529865035383163,0.23607997355276789
+L1 undesirable lane change: two separate dangers,12,Triangular combination,6,18,0.03540090408088787,0.10848370981597433
+L1 undesirable lane change: two separate dangers,13,B-spline,5,5,0.2317823265420144,0.7085799802439803
+L1 undesirable lane change: two separate dangers,13,B-spline,9,9,0.13874719000134123,0.46790466225039407
+L1 undesirable lane change: two separate dangers,13,B-spline,13,13,0.08885083758221732,0.37378828429672956
+L1 undesirable lane change: two separate dangers,13,B-spline,17,17,0.06695145164244143,0.2831418649981996
+L1 undesirable lane change: two separate dangers,13,B-spline,21,21,0.04093429471991827,0.22576892079165745
+L1 undesirable lane change: two separate dangers,13,B-spline,25,25,0.03370056808168297,0.2394047830975521
+L1 undesirable lane change: two separate dangers,13,GMPFM,1,5,0.24783455824640435,0.8348326285089653
+L1 undesirable lane change: two separate dangers,13,GMPFM,2,9,0.1023576439740191,0.4996353529286099
+L1 undesirable lane change: two separate dangers,13,GMPFM,3,13,0.018633570919593067,0.13204429912028526
+L1 undesirable lane change: two separate dangers,13,GMPFM,4,17,0.017370155811436392,0.12556986418600458
+L1 undesirable lane change: two separate dangers,13,GMPFM,5,21,0.02175315290412596,0.13629130809158074
+L1 undesirable lane change: two separate dangers,13,Gaussian mixture,1,3,0.2635514065492939,0.9498568905010909
+L1 undesirable lane change: two separate dangers,13,Gaussian mixture,2,6,0.1362739481686317,0.7166122554305268
+L1 undesirable lane change: two separate dangers,13,Gaussian mixture,3,9,0.04286089170202007,0.19323837230515428
+L1 undesirable lane change: two separate dangers,13,Gaussian mixture,4,12,0.02791276357262118,0.20185904509575214
+L1 undesirable lane change: two separate dangers,13,Gaussian mixture,5,15,0.025870430090203463,0.20182730356013912
+L1 undesirable lane change: two separate dangers,13,Gaussian mixture,6,18,0.02558706917285155,0.2046944566408181
+L1 undesirable lane change: two separate dangers,13,Triangular combination,1,3,0.25063798472597565,0.7804736610713245
+L1 undesirable lane change: two separate dangers,13,Triangular combination,2,6,0.13270108218484863,0.6238358953167029
+L1 undesirable lane change: two separate dangers,13,Triangular combination,3,9,0.05003737609719218,0.1728727288440347
+L1 undesirable lane change: two separate dangers,13,Triangular combination,4,12,0.045092647489433556,0.1728727287687729
+L1 undesirable lane change: two separate dangers,13,Triangular combination,5,15,0.03832938973904514,0.17287272877107474
+L1 undesirable lane change: two separate dangers,13,Triangular combination,6,18,0.03020139040396346,0.17287272875185866
+L1 undesirable lane change: two separate dangers,14,B-spline,5,5,0.23270130621094184,0.6667173089726046
+L1 undesirable lane change: two separate dangers,14,B-spline,9,9,0.13842743298070465,0.43216826923171936
+L1 undesirable lane change: two separate dangers,14,B-spline,13,13,0.0883723337747085,0.368874407651304
+L1 undesirable lane change: two separate dangers,14,B-spline,17,17,0.06652771528114208,0.2848713485069536
+L1 undesirable lane change: two separate dangers,14,B-spline,21,21,0.04094759043083857,0.21996547549851664
+L1 undesirable lane change: two separate dangers,14,B-spline,25,25,0.03380334622394798,0.2344431609077181
+L1 undesirable lane change: two separate dangers,14,GMPFM,1,5,0.2477910141567484,0.7732078491664076
+L1 undesirable lane change: two separate dangers,14,GMPFM,2,9,0.10320294727486681,0.44504026480487274
+L1 undesirable lane change: two separate dangers,14,GMPFM,3,13,0.01710136388979022,0.09880420643946619
+L1 undesirable lane change: two separate dangers,14,GMPFM,4,17,0.015362948196003362,0.09113699594913338
+L1 undesirable lane change: two separate dangers,14,GMPFM,5,21,0.01731482352276757,0.08632710295080714
+L1 undesirable lane change: two separate dangers,14,Gaussian mixture,1,3,0.25495638683459876,0.725504545377494
+L1 undesirable lane change: two separate dangers,14,Gaussian mixture,2,6,0.13469997931519595,0.573860981509455
+L1 undesirable lane change: two separate dangers,14,Gaussian mixture,3,9,0.04210579196627959,0.17512940799437104
+L1 undesirable lane change: two separate dangers,14,Gaussian mixture,4,12,0.02601989104651468,0.178904876807235
+L1 undesirable lane change: two separate dangers,14,Gaussian mixture,5,15,0.02167170887569312,0.178905697598974
+L1 undesirable lane change: two separate dangers,14,Gaussian mixture,6,18,0.01393425683024708,0.06468644388746858
+L1 undesirable lane change: two separate dangers,14,Triangular combination,1,3,0.25133650477566033,0.7558372234665746
+L1 undesirable lane change: two separate dangers,14,Triangular combination,2,6,0.13268094509823053,0.5662440457404583
+L1 undesirable lane change: two separate dangers,14,Triangular combination,3,9,0.04948763846497503,0.15641543980416328
+L1 undesirable lane change: two separate dangers,14,Triangular combination,4,12,0.04021612934915719,0.15289015395012817
+L1 undesirable lane change: two separate dangers,14,Triangular combination,5,15,0.039314698238089876,0.1265643271100082
+L1 undesirable lane change: two separate dangers,14,Triangular combination,6,18,0.03630485366901643,0.146752284016755
+L2 neutral lane change: flat plateau + narrow shoulder,0,B-spline,5,5,0.2535660838950241,0.4166888584015321
+L2 neutral lane change: flat plateau + narrow shoulder,0,B-spline,9,9,0.20559968662260591,0.4188709322480023
+L2 neutral lane change: flat plateau + narrow shoulder,0,B-spline,13,13,0.12627406379976924,0.2978465189210542
+L2 neutral lane change: flat plateau + narrow shoulder,0,B-spline,17,17,0.07843808216323245,0.23825487685849908
+L2 neutral lane change: flat plateau + narrow shoulder,0,B-spline,21,21,0.05534257283324859,0.19795384004335997
+L2 neutral lane change: flat plateau + narrow shoulder,0,B-spline,25,25,0.03806819750628548,0.15132319379105236
+L2 neutral lane change: flat plateau + narrow shoulder,0,GMPFM,1,5,0.1570527219584406,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,0,GMPFM,2,9,0.09500706809070586,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,0,GMPFM,3,13,0.008349689324830989,0.04059769168757349
+L2 neutral lane change: flat plateau + narrow shoulder,0,GMPFM,4,17,0.01033912576572636,0.03769087128886839
+L2 neutral lane change: flat plateau + narrow shoulder,0,GMPFM,5,21,0.012520134659615944,0.06345839012602
+L2 neutral lane change: flat plateau + narrow shoulder,0,Gaussian mixture,1,3,0.17727095712933014,0.4999418922389299
+L2 neutral lane change: flat plateau + narrow shoulder,0,Gaussian mixture,2,6,0.12572915441304514,0.29989355964951503
+L2 neutral lane change: flat plateau + narrow shoulder,0,Gaussian mixture,3,9,0.08389649446095485,0.2512746352530738
+L2 neutral lane change: flat plateau + narrow shoulder,0,Gaussian mixture,4,12,0.04157892007065166,0.13923752361807828
+L2 neutral lane change: flat plateau + narrow shoulder,0,Gaussian mixture,5,15,0.022989618832918984,0.09020631760864983
+L2 neutral lane change: flat plateau + narrow shoulder,0,Gaussian mixture,6,18,0.01655920309339774,0.06649010186405213
+L2 neutral lane change: flat plateau + narrow shoulder,0,Triangular combination,1,3,0.1810655063865302,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,0,Triangular combination,2,6,0.13113431038375783,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,0,Triangular combination,3,9,0.09101664458534371,0.2908008935931728
+L2 neutral lane change: flat plateau + narrow shoulder,0,Triangular combination,4,12,0.061916985266902175,0.2088303230755142
+L2 neutral lane change: flat plateau + narrow shoulder,0,Triangular combination,5,15,0.06169062883885223,0.20883032307982385
+L2 neutral lane change: flat plateau + narrow shoulder,0,Triangular combination,6,18,0.06201473962743771,0.21744623658290707
+L2 neutral lane change: flat plateau + narrow shoulder,1,B-spline,5,5,0.2575698303618996,0.5140547834100949
+L2 neutral lane change: flat plateau + narrow shoulder,1,B-spline,9,9,0.2087154698821701,0.4868628703125975
+L2 neutral lane change: flat plateau + narrow shoulder,1,B-spline,13,13,0.12611366456912174,0.31545327634666875
+L2 neutral lane change: flat plateau + narrow shoulder,1,B-spline,17,17,0.07740950202972831,0.24596358840577487
+L2 neutral lane change: flat plateau + narrow shoulder,1,B-spline,21,21,0.05565157527475658,0.2221850757512283
+L2 neutral lane change: flat plateau + narrow shoulder,1,B-spline,25,25,0.03850564155671095,0.1761340409348457
+L2 neutral lane change: flat plateau + narrow shoulder,1,GMPFM,1,5,0.1571391591132564,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,1,GMPFM,2,9,0.09517242490172384,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,1,GMPFM,3,13,0.011517084796321736,0.04953245943363303
+L2 neutral lane change: flat plateau + narrow shoulder,1,GMPFM,4,17,0.01130850596153603,0.039028639038376736
+L2 neutral lane change: flat plateau + narrow shoulder,1,GMPFM,5,21,0.015108895206908592,0.06796817387189805
+L2 neutral lane change: flat plateau + narrow shoulder,1,Gaussian mixture,1,3,0.1774752952183578,0.49989116995929284
+L2 neutral lane change: flat plateau + narrow shoulder,1,Gaussian mixture,2,6,0.12600003484993033,0.299756672100865
+L2 neutral lane change: flat plateau + narrow shoulder,1,Gaussian mixture,3,9,0.08403332835916452,0.24899038555564146
+L2 neutral lane change: flat plateau + narrow shoulder,1,Gaussian mixture,4,12,0.042822446426250785,0.15277907326125434
+L2 neutral lane change: flat plateau + narrow shoulder,1,Gaussian mixture,5,15,0.022244517667461237,0.1038620860773299
+L2 neutral lane change: flat plateau + narrow shoulder,1,Gaussian mixture,6,18,0.014829647379589797,0.053341074745739236
+L2 neutral lane change: flat plateau + narrow shoulder,1,Triangular combination,1,3,0.18137024681715253,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,1,Triangular combination,2,6,0.1548061161644875,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,1,Triangular combination,3,9,0.09150646555936007,0.2894213645268628
+L2 neutral lane change: flat plateau + narrow shoulder,1,Triangular combination,4,12,0.06259558982890204,0.21330790495182472
+L2 neutral lane change: flat plateau + narrow shoulder,1,Triangular combination,5,15,0.09103351753313542,0.3024236737578882
+L2 neutral lane change: flat plateau + narrow shoulder,1,Triangular combination,6,18,0.06707675651691242,0.23092426195056234
+L2 neutral lane change: flat plateau + narrow shoulder,2,B-spline,5,5,0.2541478530384679,0.4746736364419994
+L2 neutral lane change: flat plateau + narrow shoulder,2,B-spline,9,9,0.20668286529952895,0.47026103947480796
+L2 neutral lane change: flat plateau + narrow shoulder,2,B-spline,13,13,0.12568787783999283,0.3175717189101561
+L2 neutral lane change: flat plateau + narrow shoulder,2,B-spline,17,17,0.0779261268876432,0.2603112539813555
+L2 neutral lane change: flat plateau + narrow shoulder,2,B-spline,21,21,0.055446023228274625,0.19560829410782105
+L2 neutral lane change: flat plateau + narrow shoulder,2,B-spline,25,25,0.03817487517702177,0.15226455074746498
+L2 neutral lane change: flat plateau + narrow shoulder,2,GMPFM,1,5,0.15705784054979566,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,2,GMPFM,2,9,0.09496224863022841,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,2,GMPFM,3,13,0.00968801388366849,0.0355095107558544
+L2 neutral lane change: flat plateau + narrow shoulder,2,GMPFM,4,17,0.01371759955827542,0.09167626711129756
+L2 neutral lane change: flat plateau + narrow shoulder,2,GMPFM,5,21,0.01521393931251006,0.07791890373421761
+L2 neutral lane change: flat plateau + narrow shoulder,2,Gaussian mixture,1,3,0.17721083672222968,0.49993217826549186
+L2 neutral lane change: flat plateau + narrow shoulder,2,Gaussian mixture,2,6,0.12562481057498456,0.29984309272386167
+L2 neutral lane change: flat plateau + narrow shoulder,2,Gaussian mixture,3,9,0.08369648219353712,0.2577433133085294
+L2 neutral lane change: flat plateau + narrow shoulder,2,Gaussian mixture,4,12,0.08463052548693935,0.2577186096019043
+L2 neutral lane change: flat plateau + narrow shoulder,2,Gaussian mixture,5,15,0.02306359112782326,0.10145681017696101
+L2 neutral lane change: flat plateau + narrow shoulder,2,Gaussian mixture,6,18,0.015723458160653632,0.07911107807876011
+L2 neutral lane change: flat plateau + narrow shoulder,2,Triangular combination,1,3,0.18073599132219265,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,2,Triangular combination,2,6,0.13067682190191543,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,2,Triangular combination,3,9,0.09028012529786948,0.27094812653396894
+L2 neutral lane change: flat plateau + narrow shoulder,2,Triangular combination,4,12,0.06449503576772275,0.22657235778899043
+L2 neutral lane change: flat plateau + narrow shoulder,2,Triangular combination,5,15,0.0635134874190641,0.24776983444961576
+L2 neutral lane change: flat plateau + narrow shoulder,2,Triangular combination,6,18,0.06505637024845255,0.22657235778028229
+L2 neutral lane change: flat plateau + narrow shoulder,3,B-spline,5,5,0.2557456937144222,0.4992052792059086
+L2 neutral lane change: flat plateau + narrow shoulder,3,B-spline,9,9,0.20650132242794295,0.45711553802583416
+L2 neutral lane change: flat plateau + narrow shoulder,3,B-spline,13,13,0.12783064168953648,0.3183176340326622
+L2 neutral lane change: flat plateau + narrow shoulder,3,B-spline,17,17,0.07731922881523985,0.2504101025446161
+L2 neutral lane change: flat plateau + narrow shoulder,3,B-spline,21,21,0.05682230699017275,0.23671081076193956
+L2 neutral lane change: flat plateau + narrow shoulder,3,B-spline,25,25,0.04074803781362503,0.20032058745054443
+L2 neutral lane change: flat plateau + narrow shoulder,3,GMPFM,1,5,0.1570074916614299,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,3,GMPFM,2,9,0.09504798994531,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,3,GMPFM,3,13,0.011043976141095785,0.03212079324774281
+L2 neutral lane change: flat plateau + narrow shoulder,3,GMPFM,4,17,0.01232247054296861,0.051637195442317374
+L2 neutral lane change: flat plateau + narrow shoulder,3,GMPFM,5,21,0.012783031192861694,0.0572288369637749
+L2 neutral lane change: flat plateau + narrow shoulder,3,Gaussian mixture,1,3,0.1729831538529344,0.4999979478784409
+L2 neutral lane change: flat plateau + narrow shoulder,3,Gaussian mixture,2,6,0.11956809695630213,0.2999930997737379
+L2 neutral lane change: flat plateau + narrow shoulder,3,Gaussian mixture,3,9,0.07344457968465705,0.18910094665508068
+L2 neutral lane change: flat plateau + narrow shoulder,3,Gaussian mixture,4,12,0.04445697891400263,0.14154117848359182
+L2 neutral lane change: flat plateau + narrow shoulder,3,Gaussian mixture,5,15,0.021791714120939696,0.08351906763982286
+L2 neutral lane change: flat plateau + narrow shoulder,3,Gaussian mixture,6,18,0.015290758864601132,0.05379890759146064
+L2 neutral lane change: flat plateau + narrow shoulder,3,Triangular combination,1,3,0.18194400368018626,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,3,Triangular combination,2,6,0.13249065162130447,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,3,Triangular combination,3,9,0.0928543804755532,0.26755922341037175
+L2 neutral lane change: flat plateau + narrow shoulder,3,Triangular combination,4,12,0.09283468532183685,0.26667974124758886
+L2 neutral lane change: flat plateau + narrow shoulder,3,Triangular combination,5,15,0.07600277594247895,0.3710336041753484
+L2 neutral lane change: flat plateau + narrow shoulder,3,Triangular combination,6,18,0.07128959363740495,0.33053188165191805
+L2 neutral lane change: flat plateau + narrow shoulder,4,B-spline,5,5,0.25389310672539456,0.41290616823783755
+L2 neutral lane change: flat plateau + narrow shoulder,4,B-spline,9,9,0.20757620343220537,0.445720239535946
+L2 neutral lane change: flat plateau + narrow shoulder,4,B-spline,13,13,0.12828201216024246,0.27312009477060306
+L2 neutral lane change: flat plateau + narrow shoulder,4,B-spline,17,17,0.08261085346460659,0.21073357602089693
+L2 neutral lane change: flat plateau + narrow shoulder,4,B-spline,21,21,0.05912939069761594,0.20330251793783555
+L2 neutral lane change: flat plateau + narrow shoulder,4,B-spline,25,25,0.041541280698747185,0.15955948946632365
+L2 neutral lane change: flat plateau + narrow shoulder,4,GMPFM,1,5,0.15700722298272016,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,4,GMPFM,2,9,0.09546400737970111,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,4,GMPFM,3,13,0.013549475341520525,0.0364467460793194
+L2 neutral lane change: flat plateau + narrow shoulder,4,GMPFM,4,17,0.016995603210830792,0.051197686434861445
+L2 neutral lane change: flat plateau + narrow shoulder,4,GMPFM,5,21,0.016418803793028826,0.03670503262221897
+L2 neutral lane change: flat plateau + narrow shoulder,4,Gaussian mixture,1,3,0.1773588158732325,0.49996661536711795
+L2 neutral lane change: flat plateau + narrow shoulder,4,Gaussian mixture,2,6,0.1260920146587713,0.29992510436774056
+L2 neutral lane change: flat plateau + narrow shoulder,4,Gaussian mixture,3,9,0.08428441396559841,0.26300454613699153
+L2 neutral lane change: flat plateau + narrow shoulder,4,Gaussian mixture,4,12,0.04309260838877505,0.15308702470990965
+L2 neutral lane change: flat plateau + narrow shoulder,4,Gaussian mixture,5,15,0.025092049338282605,0.09909112162289146
+L2 neutral lane change: flat plateau + narrow shoulder,4,Gaussian mixture,6,18,0.026138294577491145,0.09761938795838765
+L2 neutral lane change: flat plateau + narrow shoulder,4,Triangular combination,1,3,0.23346390695830274,0.4098029948572601
+L2 neutral lane change: flat plateau + narrow shoulder,4,Triangular combination,2,6,0.13138572588726194,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,4,Triangular combination,3,9,0.09131021482654524,0.28479284591404574
+L2 neutral lane change: flat plateau + narrow shoulder,4,Triangular combination,4,12,0.06934258479486616,0.26779361410198854
+L2 neutral lane change: flat plateau + narrow shoulder,4,Triangular combination,5,15,0.06473347316415724,0.2601008016695629
+L2 neutral lane change: flat plateau + narrow shoulder,4,Triangular combination,6,18,0.0645783973735705,0.23359661731464187
+L2 neutral lane change: flat plateau + narrow shoulder,5,B-spline,5,5,0.2539971539093284,0.4641578383194203
+L2 neutral lane change: flat plateau + narrow shoulder,5,B-spline,9,9,0.20926517939226733,0.48770618864925064
+L2 neutral lane change: flat plateau + narrow shoulder,5,B-spline,13,13,0.1300682666964895,0.3623198665644453
+L2 neutral lane change: flat plateau + narrow shoulder,5,B-spline,17,17,0.08247325577686339,0.294112231759137
+L2 neutral lane change: flat plateau + narrow shoulder,5,B-spline,21,21,0.05815680972917358,0.21641190207209193
+L2 neutral lane change: flat plateau + narrow shoulder,5,B-spline,25,25,0.03923595120884194,0.17368180163919314
+L2 neutral lane change: flat plateau + narrow shoulder,5,GMPFM,1,5,0.1573556374472186,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,5,GMPFM,2,9,0.11261655391380807,0.360703965291165
+L2 neutral lane change: flat plateau + narrow shoulder,5,GMPFM,3,13,0.014653269407473989,0.08751287537646163
+L2 neutral lane change: flat plateau + narrow shoulder,5,GMPFM,4,17,0.016881659593592776,0.08793629421694626
+L2 neutral lane change: flat plateau + narrow shoulder,5,GMPFM,5,21,0.02376789013259228,0.1224063514452604
+L2 neutral lane change: flat plateau + narrow shoulder,5,Gaussian mixture,1,3,0.17880641847752393,0.499698658163269
+L2 neutral lane change: flat plateau + narrow shoulder,5,Gaussian mixture,2,6,0.1521983391257946,0.4997670246070687
+L2 neutral lane change: flat plateau + narrow shoulder,5,Gaussian mixture,3,9,0.08683533281748249,0.26099969437945836
+L2 neutral lane change: flat plateau + narrow shoulder,5,Gaussian mixture,4,12,0.04560575666485765,0.19301659367652224
+L2 neutral lane change: flat plateau + narrow shoulder,5,Gaussian mixture,5,15,0.0462350331455373,0.19301750630427023
+L2 neutral lane change: flat plateau + narrow shoulder,5,Gaussian mixture,6,18,0.0166687646265465,0.07171377717887595
+L2 neutral lane change: flat plateau + narrow shoulder,5,Triangular combination,1,3,0.1817463557351937,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,5,Triangular combination,2,6,0.14963100926798467,0.4302938046671766
+L2 neutral lane change: flat plateau + narrow shoulder,5,Triangular combination,3,9,0.09250690051940588,0.2661410133811657
+L2 neutral lane change: flat plateau + narrow shoulder,5,Triangular combination,4,12,0.09262526579953674,0.2661410135297748
+L2 neutral lane change: flat plateau + narrow shoulder,5,Triangular combination,5,15,0.0666521551482725,0.24121228438114684
+L2 neutral lane change: flat plateau + narrow shoulder,5,Triangular combination,6,18,0.06692547158587939,0.2498189991651702
+L2 neutral lane change: flat plateau + narrow shoulder,6,B-spline,5,5,0.255377766630544,0.4930783843622458
+L2 neutral lane change: flat plateau + narrow shoulder,6,B-spline,9,9,0.2072698032382437,0.48767727769771785
+L2 neutral lane change: flat plateau + narrow shoulder,6,B-spline,13,13,0.12647092661456646,0.3478095260662645
+L2 neutral lane change: flat plateau + narrow shoulder,6,B-spline,17,17,0.07833375308400192,0.2813656760648836
+L2 neutral lane change: flat plateau + narrow shoulder,6,B-spline,21,21,0.0553913472271959,0.19831941195421482
+L2 neutral lane change: flat plateau + narrow shoulder,6,B-spline,25,25,0.037758798788905985,0.1600314985866924
+L2 neutral lane change: flat plateau + narrow shoulder,6,GMPFM,1,5,0.15705663864039573,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,6,GMPFM,2,9,0.0950167388408551,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,6,GMPFM,3,13,0.008927647290810109,0.038073519165990055
+L2 neutral lane change: flat plateau + narrow shoulder,6,GMPFM,4,17,0.010012798624284246,0.11535264386467421
+L2 neutral lane change: flat plateau + narrow shoulder,6,GMPFM,5,21,0.013309026140832283,0.05428462759930011
+L2 neutral lane change: flat plateau + narrow shoulder,6,Gaussian mixture,1,3,0.17777580565697002,0.49983928294359864
+L2 neutral lane change: flat plateau + narrow shoulder,6,Gaussian mixture,2,6,0.12641644287390408,0.2998267101082977
+L2 neutral lane change: flat plateau + narrow shoulder,6,Gaussian mixture,3,9,0.08476645204888021,0.24281770743552317
+L2 neutral lane change: flat plateau + narrow shoulder,6,Gaussian mixture,4,12,0.042468109260777535,0.15378782700515503
+L2 neutral lane change: flat plateau + narrow shoulder,6,Gaussian mixture,5,15,0.042757841172661425,0.15337600719813477
+L2 neutral lane change: flat plateau + narrow shoulder,6,Gaussian mixture,6,18,0.023961352119205703,0.1468490670500558
+L2 neutral lane change: flat plateau + narrow shoulder,6,Triangular combination,1,3,0.1816301466315597,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,6,Triangular combination,2,6,0.1319010102576306,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,6,Triangular combination,3,9,0.09203414177926929,0.26983493311021356
+L2 neutral lane change: flat plateau + narrow shoulder,6,Triangular combination,4,12,0.09294244642393909,0.2698349332564203
+L2 neutral lane change: flat plateau + narrow shoulder,6,Triangular combination,5,15,0.062175794702757185,0.22361918322866692
+L2 neutral lane change: flat plateau + narrow shoulder,6,Triangular combination,6,18,0.038694405755627395,0.17404526990557778
+L2 neutral lane change: flat plateau + narrow shoulder,7,B-spline,5,5,0.2542771867889382,0.4399126672333191
+L2 neutral lane change: flat plateau + narrow shoulder,7,B-spline,9,9,0.20682871768757244,0.45977738849854066
+L2 neutral lane change: flat plateau + narrow shoulder,7,B-spline,13,13,0.12664478392973635,0.341310594031514
+L2 neutral lane change: flat plateau + narrow shoulder,7,B-spline,17,17,0.07929647491972365,0.28671808594091536
+L2 neutral lane change: flat plateau + narrow shoulder,7,B-spline,21,21,0.05623492305682519,0.20649986389205482
+L2 neutral lane change: flat plateau + narrow shoulder,7,B-spline,25,25,0.038438548303703274,0.14436555749708524
+L2 neutral lane change: flat plateau + narrow shoulder,7,GMPFM,1,5,0.15699442545223086,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,7,GMPFM,2,9,0.0949707101546947,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,7,GMPFM,3,13,0.007907185980221138,0.026293459175045192
+L2 neutral lane change: flat plateau + narrow shoulder,7,GMPFM,4,17,0.010180127850308938,0.03540836692855499
+L2 neutral lane change: flat plateau + narrow shoulder,7,GMPFM,5,21,0.012336554054438374,0.03654566559415742
+L2 neutral lane change: flat plateau + narrow shoulder,7,Gaussian mixture,1,3,0.177055258421982,0.4999105944502634
+L2 neutral lane change: flat plateau + narrow shoulder,7,Gaussian mixture,2,6,0.11921624169698963,0.29999780241540924
+L2 neutral lane change: flat plateau + narrow shoulder,7,Gaussian mixture,3,9,0.0726487355589893,0.19680323505999797
+L2 neutral lane change: flat plateau + narrow shoulder,7,Gaussian mixture,4,12,0.042567080462138585,0.14783093963033744
+L2 neutral lane change: flat plateau + narrow shoulder,7,Gaussian mixture,5,15,0.022006389512236053,0.08421489969293161
+L2 neutral lane change: flat plateau + narrow shoulder,7,Gaussian mixture,6,18,0.0325213758504056,0.30147639711538976
+L2 neutral lane change: flat plateau + narrow shoulder,7,Triangular combination,1,3,0.18095738707276554,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,7,Triangular combination,2,6,0.13109504996338606,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,7,Triangular combination,3,9,0.09068768629110174,0.259583704285016
+L2 neutral lane change: flat plateau + narrow shoulder,7,Triangular combination,4,12,0.06246221534626035,0.20145403013966562
+L2 neutral lane change: flat plateau + narrow shoulder,7,Triangular combination,5,15,0.09064173809850043,0.26661059896405825
+L2 neutral lane change: flat plateau + narrow shoulder,7,Triangular combination,6,18,0.06446863339440298,0.2171479412887627
+L2 neutral lane change: flat plateau + narrow shoulder,8,B-spline,5,5,0.2554562732847732,0.49366578651476056
+L2 neutral lane change: flat plateau + narrow shoulder,8,B-spline,9,9,0.21086569551821263,0.5105249320927213
+L2 neutral lane change: flat plateau + narrow shoulder,8,B-spline,13,13,0.12897567014353287,0.2971856922748093
+L2 neutral lane change: flat plateau + narrow shoulder,8,B-spline,17,17,0.08379535723740089,0.22226456223228908
+L2 neutral lane change: flat plateau + narrow shoulder,8,B-spline,21,21,0.06394236620893541,0.21310617356216316
+L2 neutral lane change: flat plateau + narrow shoulder,8,B-spline,25,25,0.05323494215415971,0.2204314925358487
+L2 neutral lane change: flat plateau + narrow shoulder,8,GMPFM,1,5,0.15708673857749764,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,8,GMPFM,2,9,0.11346729074274697,0.3786142258217753
+L2 neutral lane change: flat plateau + narrow shoulder,8,GMPFM,3,13,0.01130532190105566,0.033134844988665285
+L2 neutral lane change: flat plateau + narrow shoulder,8,GMPFM,4,17,0.012222447007314263,0.0343159215898851
+L2 neutral lane change: flat plateau + narrow shoulder,8,GMPFM,5,21,0.014368595261578507,0.03671881874084565
+L2 neutral lane change: flat plateau + narrow shoulder,8,Gaussian mixture,1,3,0.18058144345153485,0.4999865033444187
+L2 neutral lane change: flat plateau + narrow shoulder,8,Gaussian mixture,2,6,0.1546915712119683,0.49998870086439523
+L2 neutral lane change: flat plateau + narrow shoulder,8,Gaussian mixture,3,9,0.09112529969906041,0.3435619177301161
+L2 neutral lane change: flat plateau + narrow shoulder,8,Gaussian mixture,4,12,0.06062439146144493,0.30268116678260265
+L2 neutral lane change: flat plateau + narrow shoulder,8,Gaussian mixture,5,15,0.050308838190564406,0.27986609631172876
+L2 neutral lane change: flat plateau + narrow shoulder,8,Gaussian mixture,6,18,0.05086180575603785,0.28124360385823316
+L2 neutral lane change: flat plateau + narrow shoulder,8,Triangular combination,1,3,0.1822694162620149,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,8,Triangular combination,2,6,0.15607271683057858,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,8,Triangular combination,3,9,0.11844856333327745,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,8,Triangular combination,4,12,0.09368268682118283,0.32312313600255077
+L2 neutral lane change: flat plateau + narrow shoulder,8,Triangular combination,5,15,0.06941268070014059,0.28431455536188716
+L2 neutral lane change: flat plateau + narrow shoulder,8,Triangular combination,6,18,0.07912396031600673,0.27674581276988824
+L2 neutral lane change: flat plateau + narrow shoulder,9,B-spline,5,5,0.25782144766649984,0.46989527793781816
+L2 neutral lane change: flat plateau + narrow shoulder,9,B-spline,9,9,0.20997892436664983,0.380389640921436
+L2 neutral lane change: flat plateau + narrow shoulder,9,B-spline,13,13,0.1283120972051352,0.2940321133072505
+L2 neutral lane change: flat plateau + narrow shoulder,9,B-spline,17,17,0.08056427155764413,0.2108491366528905
+L2 neutral lane change: flat plateau + narrow shoulder,9,B-spline,21,21,0.057413917023130395,0.19424317306316574
+L2 neutral lane change: flat plateau + narrow shoulder,9,B-spline,25,25,0.03894571244093013,0.15068255439254702
+L2 neutral lane change: flat plateau + narrow shoulder,9,GMPFM,1,5,0.15714402917957165,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,9,GMPFM,2,9,0.09520374584452021,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,9,GMPFM,3,13,0.012847388350276455,0.03373662927869692
+L2 neutral lane change: flat plateau + narrow shoulder,9,GMPFM,4,17,0.013295208515968517,0.03884852801080988
+L2 neutral lane change: flat plateau + narrow shoulder,9,GMPFM,5,21,0.014141653321957567,0.04029887245254404
+L2 neutral lane change: flat plateau + narrow shoulder,9,Gaussian mixture,1,3,0.17756371639162188,0.4999735089887605
+L2 neutral lane change: flat plateau + narrow shoulder,9,Gaussian mixture,2,6,0.11911403354947606,0.29999816834430815
+L2 neutral lane change: flat plateau + narrow shoulder,9,Gaussian mixture,3,9,0.08476864481924301,0.26667182322839794
+L2 neutral lane change: flat plateau + narrow shoulder,9,Gaussian mixture,4,12,0.04357368814431846,0.14867155378836883
+L2 neutral lane change: flat plateau + narrow shoulder,9,Gaussian mixture,5,15,0.022426456863433322,0.08448585351489707
+L2 neutral lane change: flat plateau + narrow shoulder,9,Gaussian mixture,6,18,0.022957094562072657,0.08448814614030958
+L2 neutral lane change: flat plateau + narrow shoulder,9,Triangular combination,1,3,0.1812972718347838,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,9,Triangular combination,2,6,0.13168144228552855,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,9,Triangular combination,3,9,0.091769215121885,0.2983686137297134
+L2 neutral lane change: flat plateau + narrow shoulder,9,Triangular combination,4,12,0.09153077022073054,0.2983686137861374
+L2 neutral lane change: flat plateau + narrow shoulder,9,Triangular combination,5,15,0.06282537467748021,0.20807501388202532
+L2 neutral lane change: flat plateau + narrow shoulder,9,Triangular combination,6,18,0.0628195704439898,0.19845756131048675
+L2 neutral lane change: flat plateau + narrow shoulder,10,B-spline,5,5,0.2579990752849589,0.4896222054310966
+L2 neutral lane change: flat plateau + narrow shoulder,10,B-spline,9,9,0.21000974423130686,0.4988537791726054
+L2 neutral lane change: flat plateau + narrow shoulder,10,B-spline,13,13,0.12901258548867023,0.3414429440498634
+L2 neutral lane change: flat plateau + narrow shoulder,10,B-spline,17,17,0.07941730030199434,0.29140155621420577
+L2 neutral lane change: flat plateau + narrow shoulder,10,B-spline,21,21,0.05950118040447439,0.2504022423146637
+L2 neutral lane change: flat plateau + narrow shoulder,10,B-spline,25,25,0.043452216357045735,0.2242922858851854
+L2 neutral lane change: flat plateau + narrow shoulder,10,GMPFM,1,5,0.15712292778984813,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,10,GMPFM,2,9,0.09497049876939669,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,10,GMPFM,3,13,0.01350134317520185,0.04837291980460488
+L2 neutral lane change: flat plateau + narrow shoulder,10,GMPFM,4,17,0.014271758965572026,0.03461982357397281
+L2 neutral lane change: flat plateau + narrow shoulder,10,GMPFM,5,21,0.01684510923880672,0.06313261390876013
+L2 neutral lane change: flat plateau + narrow shoulder,10,Gaussian mixture,1,3,0.17960341387845552,0.4996094196848027
+L2 neutral lane change: flat plateau + narrow shoulder,10,Gaussian mixture,2,6,0.12870330673078656,0.2993420315001976
+L2 neutral lane change: flat plateau + narrow shoulder,10,Gaussian mixture,3,9,0.08789085193388,0.26192708570353174
+L2 neutral lane change: flat plateau + narrow shoulder,10,Gaussian mixture,4,12,0.04573376730471762,0.19015024529711064
+L2 neutral lane change: flat plateau + narrow shoulder,10,Gaussian mixture,5,15,0.04593771057508247,0.19015450148773183
+L2 neutral lane change: flat plateau + narrow shoulder,10,Gaussian mixture,6,18,0.013795640793592858,0.04213617566798028
+L2 neutral lane change: flat plateau + narrow shoulder,10,Triangular combination,1,3,0.18252837868126726,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,10,Triangular combination,2,6,0.13304391392917758,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,10,Triangular combination,3,9,0.09405642857517767,0.2636866119344396
+L2 neutral lane change: flat plateau + narrow shoulder,10,Triangular combination,4,12,0.07376659391176073,0.2855505419562594
+L2 neutral lane change: flat plateau + narrow shoulder,10,Triangular combination,5,15,0.06753180994700823,0.2441277224186478
+L2 neutral lane change: flat plateau + narrow shoulder,10,Triangular combination,6,18,0.0682937028332716,0.2467427412187723
+L2 neutral lane change: flat plateau + narrow shoulder,11,B-spline,5,5,0.25384684762734255,0.4603528560443408
+L2 neutral lane change: flat plateau + narrow shoulder,11,B-spline,9,9,0.20755162140839786,0.4884763005630858
+L2 neutral lane change: flat plateau + narrow shoulder,11,B-spline,13,13,0.12987720895277238,0.37244269786817413
+L2 neutral lane change: flat plateau + narrow shoulder,11,B-spline,17,17,0.08115193529042575,0.3052291379433975
+L2 neutral lane change: flat plateau + narrow shoulder,11,B-spline,21,21,0.056868895331425556,0.2099086218197908
+L2 neutral lane change: flat plateau + narrow shoulder,11,B-spline,25,25,0.038282838161269005,0.14971743920351116
+L2 neutral lane change: flat plateau + narrow shoulder,11,GMPFM,1,5,0.15700577797282472,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,11,GMPFM,2,9,0.09498718040949405,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,11,GMPFM,3,13,0.011010035408885578,0.04038002136199509
+L2 neutral lane change: flat plateau + narrow shoulder,11,GMPFM,4,17,0.01130610248165186,0.03999208470698193
+L2 neutral lane change: flat plateau + narrow shoulder,11,GMPFM,5,21,0.01238357042343868,0.034881646643351166
+L2 neutral lane change: flat plateau + narrow shoulder,11,Gaussian mixture,1,3,0.17842570495616422,0.4998404124108968
+L2 neutral lane change: flat plateau + narrow shoulder,11,Gaussian mixture,2,6,0.12739532234932704,0.2998655859607311
+L2 neutral lane change: flat plateau + narrow shoulder,11,Gaussian mixture,3,9,0.0723287253103231,0.16017590255230074
+L2 neutral lane change: flat plateau + narrow shoulder,11,Gaussian mixture,4,12,0.04319160646634917,0.15689669270068085
+L2 neutral lane change: flat plateau + narrow shoulder,11,Gaussian mixture,5,15,0.022306962893517777,0.08038896521962202
+L2 neutral lane change: flat plateau + narrow shoulder,11,Gaussian mixture,6,18,0.01773652464261948,0.07319255192175367
+L2 neutral lane change: flat plateau + narrow shoulder,11,Triangular combination,1,3,0.18257511331821066,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,11,Triangular combination,2,6,0.13333703999511604,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,11,Triangular combination,3,9,0.09424685316052861,0.28947689649560315
+L2 neutral lane change: flat plateau + narrow shoulder,11,Triangular combination,4,12,0.09439230890159701,0.2894768963776433
+L2 neutral lane change: flat plateau + narrow shoulder,11,Triangular combination,5,15,0.0693398247303098,0.2652247210527418
+L2 neutral lane change: flat plateau + narrow shoulder,11,Triangular combination,6,18,0.05109912702110957,0.19175268817633295
+L2 neutral lane change: flat plateau + narrow shoulder,12,B-spline,5,5,0.2536565400465193,0.45073073937843405
+L2 neutral lane change: flat plateau + narrow shoulder,12,B-spline,9,9,0.2061253665833699,0.45370290846295225
+L2 neutral lane change: flat plateau + narrow shoulder,12,B-spline,13,13,0.12713089905166447,0.3501165498737566
+L2 neutral lane change: flat plateau + narrow shoulder,12,B-spline,17,17,0.08076776514497529,0.2911520637529097
+L2 neutral lane change: flat plateau + narrow shoulder,12,B-spline,21,21,0.057488778673773624,0.21006274061199276
+L2 neutral lane change: flat plateau + narrow shoulder,12,B-spline,25,25,0.04243353034831277,0.16905269376932913
+L2 neutral lane change: flat plateau + narrow shoulder,12,GMPFM,1,5,0.157034857144631,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,12,GMPFM,2,9,0.09517441127017467,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,12,GMPFM,3,13,0.01422602685212822,0.03804256096503317
+L2 neutral lane change: flat plateau + narrow shoulder,12,GMPFM,4,17,0.014120513242325558,0.03856887236962697
+L2 neutral lane change: flat plateau + narrow shoulder,12,GMPFM,5,21,0.017123883672281744,0.049443536611977174
+L2 neutral lane change: flat plateau + narrow shoulder,12,Gaussian mixture,1,3,0.1777430141367762,0.4998071955974103
+L2 neutral lane change: flat plateau + narrow shoulder,12,Gaussian mixture,2,6,0.12648062977422697,0.2997338402902353
+L2 neutral lane change: flat plateau + narrow shoulder,12,Gaussian mixture,3,9,0.07304421042665922,0.1713187824316918
+L2 neutral lane change: flat plateau + narrow shoulder,12,Gaussian mixture,4,12,0.046366949153994655,0.17939144749443586
+L2 neutral lane change: flat plateau + narrow shoulder,12,Gaussian mixture,5,15,0.024163326725713655,0.09663785884085127
+L2 neutral lane change: flat plateau + narrow shoulder,12,Gaussian mixture,6,18,0.017940909611451998,0.06264342872919296
+L2 neutral lane change: flat plateau + narrow shoulder,12,Triangular combination,1,3,0.18158593749088967,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,12,Triangular combination,2,6,0.13185580617126122,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,12,Triangular combination,3,9,0.0924792476579767,0.25697057860454325
+L2 neutral lane change: flat plateau + narrow shoulder,12,Triangular combination,4,12,0.0659818338095926,0.23768295102948314
+L2 neutral lane change: flat plateau + narrow shoulder,12,Triangular combination,5,15,0.06672743853177909,0.2441391438354476
+L2 neutral lane change: flat plateau + narrow shoulder,12,Triangular combination,6,18,0.047389937437352064,0.2004179686807187
+L2 neutral lane change: flat plateau + narrow shoulder,13,B-spline,5,5,0.25560406355840976,0.4698964157795145
+L2 neutral lane change: flat plateau + narrow shoulder,13,B-spline,9,9,0.20947786572369587,0.49251124104394306
+L2 neutral lane change: flat plateau + narrow shoulder,13,B-spline,13,13,0.12823021719974764,0.35681162197555905
+L2 neutral lane change: flat plateau + narrow shoulder,13,B-spline,17,17,0.07902833612533756,0.2806897134904798
+L2 neutral lane change: flat plateau + narrow shoulder,13,B-spline,21,21,0.05603987220959961,0.1961305520450351
+L2 neutral lane change: flat plateau + narrow shoulder,13,B-spline,25,25,0.03807902495740699,0.16320891167049756
+L2 neutral lane change: flat plateau + narrow shoulder,13,GMPFM,1,5,0.15704603812328563,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,13,GMPFM,2,9,0.09512903772760052,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,13,GMPFM,3,13,0.008824221335305886,0.030509467951855218
+L2 neutral lane change: flat plateau + narrow shoulder,13,GMPFM,4,17,0.012161740798953477,0.06264601039114402
+L2 neutral lane change: flat plateau + narrow shoulder,13,GMPFM,5,21,0.015912779755053008,0.05133776726099837
+L2 neutral lane change: flat plateau + narrow shoulder,13,Gaussian mixture,1,3,0.179964321173187,0.49982771589004527
+L2 neutral lane change: flat plateau + narrow shoulder,13,Gaussian mixture,2,6,0.12952980163923844,0.2999039806797345
+L2 neutral lane change: flat plateau + narrow shoulder,13,Gaussian mixture,3,9,0.08966218170577747,0.30194859374559224
+L2 neutral lane change: flat plateau + narrow shoulder,13,Gaussian mixture,4,12,0.04303574981030001,0.1549958807552627
+L2 neutral lane change: flat plateau + narrow shoulder,13,Gaussian mixture,5,15,0.026067519763093794,0.10317970541644736
+L2 neutral lane change: flat plateau + narrow shoulder,13,Gaussian mixture,6,18,0.016368594971374724,0.0749029057083106
+L2 neutral lane change: flat plateau + narrow shoulder,13,Triangular combination,1,3,0.18397425866210498,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,13,Triangular combination,2,6,0.13522447194537102,0.3104345898227146
+L2 neutral lane change: flat plateau + narrow shoulder,13,Triangular combination,3,9,0.09673340104666786,0.3104345897785749
+L2 neutral lane change: flat plateau + narrow shoulder,13,Triangular combination,4,12,0.09890804726609971,0.31043458990020606
+L2 neutral lane change: flat plateau + narrow shoulder,13,Triangular combination,5,15,0.06628792530464069,0.25277121041824535
+L2 neutral lane change: flat plateau + narrow shoulder,13,Triangular combination,6,18,0.07217022478838865,0.27740715730926646
+L2 neutral lane change: flat plateau + narrow shoulder,14,B-spline,5,5,0.25578453147624874,0.46110415792408405
+L2 neutral lane change: flat plateau + narrow shoulder,14,B-spline,9,9,0.20959198921237682,0.3940914059510027
+L2 neutral lane change: flat plateau + narrow shoulder,14,B-spline,13,13,0.12826900161291166,0.2948667039246107
+L2 neutral lane change: flat plateau + narrow shoulder,14,B-spline,17,17,0.08146611780503703,0.22655107463673815
+L2 neutral lane change: flat plateau + narrow shoulder,14,B-spline,21,21,0.05823881463262615,0.17671716394593992
+L2 neutral lane change: flat plateau + narrow shoulder,14,B-spline,25,25,0.03952887651931515,0.14484035040042037
+L2 neutral lane change: flat plateau + narrow shoulder,14,GMPFM,1,5,0.1570597518425043,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,14,GMPFM,2,9,0.09499590024673085,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,14,GMPFM,3,13,0.009616109973810192,0.03342727621661136
+L2 neutral lane change: flat plateau + narrow shoulder,14,GMPFM,4,17,0.012519563518944298,0.05259161677628478
+L2 neutral lane change: flat plateau + narrow shoulder,14,GMPFM,5,21,0.01282959718699057,0.04919848108868252
+L2 neutral lane change: flat plateau + narrow shoulder,14,Gaussian mixture,1,3,0.17706063155956633,0.4999610788528794
+L2 neutral lane change: flat plateau + narrow shoulder,14,Gaussian mixture,2,6,0.12537066723584253,0.29991623581891513
+L2 neutral lane change: flat plateau + narrow shoulder,14,Gaussian mixture,3,9,0.07696952222374576,0.215106667764291
+L2 neutral lane change: flat plateau + narrow shoulder,14,Gaussian mixture,4,12,0.04202581368272909,0.1337354267340209
+L2 neutral lane change: flat plateau + narrow shoulder,14,Gaussian mixture,5,15,0.01996296849284408,0.07519280017290142
+L2 neutral lane change: flat plateau + narrow shoulder,14,Gaussian mixture,6,18,0.020970298103435786,0.07507903029901036
+L2 neutral lane change: flat plateau + narrow shoulder,14,Triangular combination,1,3,0.18069166671836728,0.5
+L2 neutral lane change: flat plateau + narrow shoulder,14,Triangular combination,2,6,0.13059986568278276,0.3
+L2 neutral lane change: flat plateau + narrow shoulder,14,Triangular combination,3,9,0.09015672222326947,0.2740527435386343
+L2 neutral lane change: flat plateau + narrow shoulder,14,Triangular combination,4,12,0.06272191644471813,0.2555002493532811
+L2 neutral lane change: flat plateau + narrow shoulder,14,Triangular combination,5,15,0.06277297464166785,0.2550269025654681
+L2 neutral lane change: flat plateau + narrow shoulder,14,Triangular combination,6,18,0.06320172450310309,0.2550269017244544
+L3 desirable lane change: sharp optimum + broad benefit,0,B-spline,5,5,0.17696096734706349,0.7932702690983486
+L3 desirable lane change: sharp optimum + broad benefit,0,B-spline,9,9,0.1335206757472955,0.685902296612399
+L3 desirable lane change: sharp optimum + broad benefit,0,B-spline,13,13,0.09274805993463651,0.4881780704821538
+L3 desirable lane change: sharp optimum + broad benefit,0,B-spline,17,17,0.06929265185529086,0.4222893892433517
+L3 desirable lane change: sharp optimum + broad benefit,0,B-spline,21,21,0.0657733664087014,0.4031955356020178
+L3 desirable lane change: sharp optimum + broad benefit,0,B-spline,25,25,0.046659653402591386,0.33420422294731256
+L3 desirable lane change: sharp optimum + broad benefit,0,GMPFM,1,5,0.17814288851918897,0.8121838794312588
+L3 desirable lane change: sharp optimum + broad benefit,0,GMPFM,2,9,0.11256776408967543,0.37183291091254533
+L3 desirable lane change: sharp optimum + broad benefit,0,GMPFM,3,13,0.02135034419642585,0.16235562869547737
+L3 desirable lane change: sharp optimum + broad benefit,0,GMPFM,4,17,0.02139650596039604,0.0994308512756199
+L3 desirable lane change: sharp optimum + broad benefit,0,GMPFM,5,21,0.01585952722171696,0.07633374744600331
+L3 desirable lane change: sharp optimum + broad benefit,0,Gaussian mixture,1,3,0.18007302236093267,0.8192033705545994
+L3 desirable lane change: sharp optimum + broad benefit,0,Gaussian mixture,2,6,0.12080190367562894,0.3788555914484626
+L3 desirable lane change: sharp optimum + broad benefit,0,Gaussian mixture,3,9,0.034243220628294345,0.19552885958285926
+L3 desirable lane change: sharp optimum + broad benefit,0,Gaussian mixture,4,12,0.021435132166235056,0.08775350424737438
+L3 desirable lane change: sharp optimum + broad benefit,0,Gaussian mixture,5,15,0.021230565211724495,0.0889543478057796
+L3 desirable lane change: sharp optimum + broad benefit,0,Gaussian mixture,6,18,0.01584636741208885,0.08810119239412872
+L3 desirable lane change: sharp optimum + broad benefit,0,Triangular combination,1,3,0.1762945385878185,0.802544481531126
+L3 desirable lane change: sharp optimum + broad benefit,0,Triangular combination,2,6,0.11755601342959664,0.4290134207598414
+L3 desirable lane change: sharp optimum + broad benefit,0,Triangular combination,3,9,0.04250260905818455,0.1933145348854045
+L3 desirable lane change: sharp optimum + broad benefit,0,Triangular combination,4,12,0.030749325119682362,0.12887440636289688
+L3 desirable lane change: sharp optimum + broad benefit,0,Triangular combination,5,15,0.035165146576145105,0.16591099097463136
+L3 desirable lane change: sharp optimum + broad benefit,0,Triangular combination,6,18,0.029575452502283626,0.12887440718908488
+L3 desirable lane change: sharp optimum + broad benefit,1,B-spline,5,5,0.17807757721567483,0.823840275351353
+L3 desirable lane change: sharp optimum + broad benefit,1,B-spline,9,9,0.13702272046783454,0.7516226520359219
+L3 desirable lane change: sharp optimum + broad benefit,1,B-spline,13,13,0.0940947109302555,0.5740508943954092
+L3 desirable lane change: sharp optimum + broad benefit,1,B-spline,17,17,0.06992450343789977,0.49190930617819256
+L3 desirable lane change: sharp optimum + broad benefit,1,B-spline,21,21,0.06628680634993246,0.4680475265115245
+L3 desirable lane change: sharp optimum + broad benefit,1,B-spline,25,25,0.048281723167749056,0.3710652557814901
+L3 desirable lane change: sharp optimum + broad benefit,1,GMPFM,1,5,0.17905249489583192,0.8392924665177618
+L3 desirable lane change: sharp optimum + broad benefit,1,GMPFM,2,9,0.11280941402328769,0.3736768177705342
+L3 desirable lane change: sharp optimum + broad benefit,1,GMPFM,3,13,0.024084212533751488,0.15520434993936305
+L3 desirable lane change: sharp optimum + broad benefit,1,GMPFM,4,17,0.018453531324002636,0.09311464192435129
+L3 desirable lane change: sharp optimum + broad benefit,1,GMPFM,5,21,0.018961710075925096,0.1001794443053266
+L3 desirable lane change: sharp optimum + broad benefit,1,Gaussian mixture,1,3,0.1807286191183217,0.845510490869561
+L3 desirable lane change: sharp optimum + broad benefit,1,Gaussian mixture,2,6,0.12064742382502663,0.43372691027016974
+L3 desirable lane change: sharp optimum + broad benefit,1,Gaussian mixture,3,9,0.034129412586151486,0.185180198732793
+L3 desirable lane change: sharp optimum + broad benefit,1,Gaussian mixture,4,12,0.023370971682507208,0.11156638987234468
+L3 desirable lane change: sharp optimum + broad benefit,1,Gaussian mixture,5,15,0.020504612051130935,0.12022609728425282
+L3 desirable lane change: sharp optimum + broad benefit,1,Gaussian mixture,6,18,0.01654901248295854,0.11782881652802168
+L3 desirable lane change: sharp optimum + broad benefit,1,Triangular combination,1,3,0.1769228099668236,0.8237724204554752
+L3 desirable lane change: sharp optimum + broad benefit,1,Triangular combination,2,6,0.11783028963143834,0.441599324069634
+L3 desirable lane change: sharp optimum + broad benefit,1,Triangular combination,3,9,0.1160407099117349,0.4405727320560222
+L3 desirable lane change: sharp optimum + broad benefit,1,Triangular combination,4,12,0.03561772720483971,0.14771840438286354
+L3 desirable lane change: sharp optimum + broad benefit,1,Triangular combination,5,15,0.03152742690496932,0.14764076554677047
+L3 desirable lane change: sharp optimum + broad benefit,1,Triangular combination,6,18,0.0343561501330568,0.158041060400051
+L3 desirable lane change: sharp optimum + broad benefit,2,B-spline,5,5,0.1791617293501734,0.757930999732718
+L3 desirable lane change: sharp optimum + broad benefit,2,B-spline,9,9,0.13437823313330466,0.6615472176213638
+L3 desirable lane change: sharp optimum + broad benefit,2,B-spline,13,13,0.09445063219576788,0.46985339481213595
+L3 desirable lane change: sharp optimum + broad benefit,2,B-spline,17,17,0.07174192445254245,0.37634665773895937
+L3 desirable lane change: sharp optimum + broad benefit,2,B-spline,21,21,0.06857922945367109,0.36274287050807663
+L3 desirable lane change: sharp optimum + broad benefit,2,B-spline,25,25,0.04825090938010422,0.3066185386488932
+L3 desirable lane change: sharp optimum + broad benefit,2,GMPFM,1,5,0.18277882047583538,0.7860038634035307
+L3 desirable lane change: sharp optimum + broad benefit,2,GMPFM,2,9,0.11474109682172148,0.41137882854016233
+L3 desirable lane change: sharp optimum + broad benefit,2,GMPFM,3,13,0.03498517210641531,0.1321757826141
+L3 desirable lane change: sharp optimum + broad benefit,2,GMPFM,4,17,0.016603481361961703,0.10483915513557229
+L3 desirable lane change: sharp optimum + broad benefit,2,GMPFM,5,21,0.020363248971721613,0.10304559712575978
+L3 desirable lane change: sharp optimum + broad benefit,2,Gaussian mixture,1,3,0.18185937272038502,0.7902431440456122
+L3 desirable lane change: sharp optimum + broad benefit,2,Gaussian mixture,2,6,0.12219038761670527,0.37138834582093094
+L3 desirable lane change: sharp optimum + broad benefit,2,Gaussian mixture,3,9,0.036231856563210346,0.16822522975275989
+L3 desirable lane change: sharp optimum + broad benefit,2,Gaussian mixture,4,12,0.022144725107560607,0.09632622678053404
+L3 desirable lane change: sharp optimum + broad benefit,2,Gaussian mixture,5,15,0.019277446356038893,0.09434457974374377
+L3 desirable lane change: sharp optimum + broad benefit,2,Gaussian mixture,6,18,0.019513458698611767,0.09476279200962401
+L3 desirable lane change: sharp optimum + broad benefit,2,Triangular combination,1,3,0.17737505778456708,0.7848330009908706
+L3 desirable lane change: sharp optimum + broad benefit,2,Triangular combination,2,6,0.11806421985724841,0.3987449764656358
+L3 desirable lane change: sharp optimum + broad benefit,2,Triangular combination,3,9,0.045179362439099424,0.14680414126907837
+L3 desirable lane change: sharp optimum + broad benefit,2,Triangular combination,4,12,0.032236378094043866,0.12164848367865688
+L3 desirable lane change: sharp optimum + broad benefit,2,Triangular combination,5,15,0.03226645241842744,0.12164848346148083
+L3 desirable lane change: sharp optimum + broad benefit,2,Triangular combination,6,18,0.030946031473218578,0.12164848380459725
+L3 desirable lane change: sharp optimum + broad benefit,3,B-spline,5,5,0.17749318057387461,0.8017792172244038
+L3 desirable lane change: sharp optimum + broad benefit,3,B-spline,9,9,0.13490745916351757,0.7200686652345731
+L3 desirable lane change: sharp optimum + broad benefit,3,B-spline,13,13,0.09473736701683909,0.5767668764717797
+L3 desirable lane change: sharp optimum + broad benefit,3,B-spline,17,17,0.07183039913751202,0.5179923795485142
+L3 desirable lane change: sharp optimum + broad benefit,3,B-spline,21,21,0.06925756420502373,0.4970514277090779
+L3 desirable lane change: sharp optimum + broad benefit,3,B-spline,25,25,0.04964602766684425,0.42279938382662663
+L3 desirable lane change: sharp optimum + broad benefit,3,GMPFM,1,5,0.17809687990785023,0.8235379875044232
+L3 desirable lane change: sharp optimum + broad benefit,3,GMPFM,2,9,0.11306562971222395,0.3633997897080813
+L3 desirable lane change: sharp optimum + broad benefit,3,GMPFM,3,13,0.022004239866227657,0.2125218561823996
+L3 desirable lane change: sharp optimum + broad benefit,3,GMPFM,4,17,0.01876753851155631,0.17392394551115553
+L3 desirable lane change: sharp optimum + broad benefit,3,GMPFM,5,21,0.02039738255468696,0.1895165363236211
+L3 desirable lane change: sharp optimum + broad benefit,3,Gaussian mixture,1,3,0.18011762622028893,0.8293703292030745
+L3 desirable lane change: sharp optimum + broad benefit,3,Gaussian mixture,2,6,0.12117037442022568,0.44405954019604565
+L3 desirable lane change: sharp optimum + broad benefit,3,Gaussian mixture,3,9,0.036893008514783394,0.30023964469107634
+L3 desirable lane change: sharp optimum + broad benefit,3,Gaussian mixture,4,12,0.026934523638951505,0.2289688201798561
+L3 desirable lane change: sharp optimum + broad benefit,3,Gaussian mixture,5,15,0.020336761661977128,0.2282086415156488
+L3 desirable lane change: sharp optimum + broad benefit,3,Gaussian mixture,6,18,0.022289750649686982,0.22369744222502097
+L3 desirable lane change: sharp optimum + broad benefit,3,Triangular combination,1,3,0.1764644518075254,0.8109966907213396
+L3 desirable lane change: sharp optimum + broad benefit,3,Triangular combination,2,6,0.1179979826847213,0.4317373979622865
+L3 desirable lane change: sharp optimum + broad benefit,3,Triangular combination,3,9,0.050019020835595444,0.3193326671595875
+L3 desirable lane change: sharp optimum + broad benefit,3,Triangular combination,4,12,0.03945699704322019,0.22069820948368968
+L3 desirable lane change: sharp optimum + broad benefit,3,Triangular combination,5,15,0.034700226770796185,0.1872402395622435
+L3 desirable lane change: sharp optimum + broad benefit,3,Triangular combination,6,18,0.035267831342163845,0.22069820949529795
+L3 desirable lane change: sharp optimum + broad benefit,4,B-spline,5,5,0.1775080010875974,0.7825616920005924
+L3 desirable lane change: sharp optimum + broad benefit,4,B-spline,9,9,0.13382637169407186,0.6865098556229337
+L3 desirable lane change: sharp optimum + broad benefit,4,B-spline,13,13,0.09326005452962088,0.509635698087268
+L3 desirable lane change: sharp optimum + broad benefit,4,B-spline,17,17,0.06912608593731558,0.4498373501602978
+L3 desirable lane change: sharp optimum + broad benefit,4,B-spline,21,21,0.06653262838596886,0.44098852716792125
+L3 desirable lane change: sharp optimum + broad benefit,4,B-spline,25,25,0.04808204519427712,0.389452327062602
+L3 desirable lane change: sharp optimum + broad benefit,4,GMPFM,1,5,0.17851076441411515,0.8164986683069634
+L3 desirable lane change: sharp optimum + broad benefit,4,GMPFM,2,9,0.11338994450993577,0.3861798579005391
+L3 desirable lane change: sharp optimum + broad benefit,4,GMPFM,3,13,0.023734901612348817,0.16838090762656388
+L3 desirable lane change: sharp optimum + broad benefit,4,GMPFM,4,17,0.017987931690848537,0.12847792646029454
+L3 desirable lane change: sharp optimum + broad benefit,4,GMPFM,5,21,0.018739542480043506,0.15803351934214638
+L3 desirable lane change: sharp optimum + broad benefit,4,Gaussian mixture,1,3,0.18033432188741938,0.8233608835328167
+L3 desirable lane change: sharp optimum + broad benefit,4,Gaussian mixture,2,6,0.12086141172976228,0.41190769940454874
+L3 desirable lane change: sharp optimum + broad benefit,4,Gaussian mixture,3,9,0.036112991683889435,0.22110694948837784
+L3 desirable lane change: sharp optimum + broad benefit,4,Gaussian mixture,4,12,0.021896660971956947,0.15492026305487583
+L3 desirable lane change: sharp optimum + broad benefit,4,Gaussian mixture,5,15,0.021065617762150213,0.09011853132067804
+L3 desirable lane change: sharp optimum + broad benefit,4,Gaussian mixture,6,18,0.02311746001316044,0.09112789460115989
+L3 desirable lane change: sharp optimum + broad benefit,4,Triangular combination,1,3,0.17675222275215338,0.8058490755171948
+L3 desirable lane change: sharp optimum + broad benefit,4,Triangular combination,2,6,0.11857923217047754,0.412188671389666
+L3 desirable lane change: sharp optimum + broad benefit,4,Triangular combination,3,9,0.10199272719130593,0.38203028573252085
+L3 desirable lane change: sharp optimum + broad benefit,4,Triangular combination,4,12,0.0345059575152052,0.1472320871487034
+L3 desirable lane change: sharp optimum + broad benefit,4,Triangular combination,5,15,0.030793760557853073,0.14468041125009112
+L3 desirable lane change: sharp optimum + broad benefit,4,Triangular combination,6,18,0.031017521821624237,0.14664249068609614
+L3 desirable lane change: sharp optimum + broad benefit,5,B-spline,5,5,0.18027035390849958,0.8391996273999107
+L3 desirable lane change: sharp optimum + broad benefit,5,B-spline,9,9,0.1372612311993047,0.7529414229856841
+L3 desirable lane change: sharp optimum + broad benefit,5,B-spline,13,13,0.09524136013150708,0.566883082257797
+L3 desirable lane change: sharp optimum + broad benefit,5,B-spline,17,17,0.0723736312683532,0.5181500983593533
+L3 desirable lane change: sharp optimum + broad benefit,5,B-spline,21,21,0.06875578217365032,0.49465537898314615
+L3 desirable lane change: sharp optimum + broad benefit,5,B-spline,25,25,0.05157044381626486,0.4360085893419774
+L3 desirable lane change: sharp optimum + broad benefit,5,GMPFM,1,5,0.18047618803235058,0.8569845567947915
+L3 desirable lane change: sharp optimum + broad benefit,5,GMPFM,2,9,0.14969691444138447,0.8870730920395677
+L3 desirable lane change: sharp optimum + broad benefit,5,GMPFM,3,13,0.03503632510189833,0.3215708193227731
+L3 desirable lane change: sharp optimum + broad benefit,5,GMPFM,4,17,0.02780018536870174,0.2603836520911038
+L3 desirable lane change: sharp optimum + broad benefit,5,GMPFM,5,21,0.029314538562269333,0.2616548743520307
+L3 desirable lane change: sharp optimum + broad benefit,5,Gaussian mixture,1,3,0.18309458402403891,0.8699688250317071
+L3 desirable lane change: sharp optimum + broad benefit,5,Gaussian mixture,2,6,0.16812724936401796,0.9636358870474849
+L3 desirable lane change: sharp optimum + broad benefit,5,Gaussian mixture,3,9,0.0465738500469358,0.40406500936325607
+L3 desirable lane change: sharp optimum + broad benefit,5,Gaussian mixture,4,12,0.03565328729098667,0.32827547637262566
+L3 desirable lane change: sharp optimum + broad benefit,5,Gaussian mixture,5,15,0.03286180136471118,0.3263470170722095
+L3 desirable lane change: sharp optimum + broad benefit,5,Gaussian mixture,6,18,0.033893914239447646,0.3331251024221944
+L3 desirable lane change: sharp optimum + broad benefit,5,Triangular combination,1,3,0.17815646230865567,0.841500597286713
+L3 desirable lane change: sharp optimum + broad benefit,5,Triangular combination,2,6,0.12207138739797876,0.43665665052307745
+L3 desirable lane change: sharp optimum + broad benefit,5,Triangular combination,3,9,0.05797524766050128,0.4046805290880209
+L3 desirable lane change: sharp optimum + broad benefit,5,Triangular combination,4,12,0.03925559301226844,0.2690785293884713
+L3 desirable lane change: sharp optimum + broad benefit,5,Triangular combination,5,15,0.03927991824844245,0.27016759739772744
+L3 desirable lane change: sharp optimum + broad benefit,5,Triangular combination,6,18,0.04021903244330339,0.27616718842795585
+L3 desirable lane change: sharp optimum + broad benefit,6,B-spline,5,5,0.17711625859808597,0.7904462777256115
+L3 desirable lane change: sharp optimum + broad benefit,6,B-spline,9,9,0.1335815819825176,0.6853210018548668
+L3 desirable lane change: sharp optimum + broad benefit,6,B-spline,13,13,0.09212532261529673,0.5155518512561286
+L3 desirable lane change: sharp optimum + broad benefit,6,B-spline,17,17,0.06878855002791176,0.4647863948789186
+L3 desirable lane change: sharp optimum + broad benefit,6,B-spline,21,21,0.06556429839061668,0.44420732882875225
+L3 desirable lane change: sharp optimum + broad benefit,6,B-spline,25,25,0.04604768525028822,0.38670976869491025
+L3 desirable lane change: sharp optimum + broad benefit,6,GMPFM,1,5,0.17823688765778667,0.8135239189575119
+L3 desirable lane change: sharp optimum + broad benefit,6,GMPFM,2,9,0.11316203356827856,0.38960078556761135
+L3 desirable lane change: sharp optimum + broad benefit,6,GMPFM,3,13,0.02395501805007587,0.22428188108049207
+L3 desirable lane change: sharp optimum + broad benefit,6,GMPFM,4,17,0.02339022026512639,0.22941544020264726
+L3 desirable lane change: sharp optimum + broad benefit,6,GMPFM,5,21,0.020130216626527336,0.18018183603232396
+L3 desirable lane change: sharp optimum + broad benefit,6,Gaussian mixture,1,3,0.18038879916728595,0.8163516891968048
+L3 desirable lane change: sharp optimum + broad benefit,6,Gaussian mixture,2,6,0.12095472289037806,0.35999546959177764
+L3 desirable lane change: sharp optimum + broad benefit,6,Gaussian mixture,3,9,0.034720998757776934,0.28883321296258946
+L3 desirable lane change: sharp optimum + broad benefit,6,Gaussian mixture,4,12,0.0197913066149715,0.09679355303633275
+L3 desirable lane change: sharp optimum + broad benefit,6,Gaussian mixture,5,15,0.019352452643848588,0.09709861591435132
+L3 desirable lane change: sharp optimum + broad benefit,6,Gaussian mixture,6,18,0.012464144026419339,0.08086330532175323
+L3 desirable lane change: sharp optimum + broad benefit,6,Triangular combination,1,3,0.1765501950412567,0.8028806624050308
+L3 desirable lane change: sharp optimum + broad benefit,6,Triangular combination,2,6,0.11777149357023103,0.40482964206999117
+L3 desirable lane change: sharp optimum + broad benefit,6,Triangular combination,3,9,0.10066058548515608,0.35990942496351086
+L3 desirable lane change: sharp optimum + broad benefit,6,Triangular combination,4,12,0.03456062578305203,0.19687976984547295
+L3 desirable lane change: sharp optimum + broad benefit,6,Triangular combination,5,15,0.03142527521493345,0.19687976988453137
+L3 desirable lane change: sharp optimum + broad benefit,6,Triangular combination,6,18,0.026933347758687373,0.10457559721417331
+L3 desirable lane change: sharp optimum + broad benefit,7,B-spline,5,5,0.17815325424066913,0.8171495319803963
+L3 desirable lane change: sharp optimum + broad benefit,7,B-spline,9,9,0.13553455938494174,0.7335183618253936
+L3 desirable lane change: sharp optimum + broad benefit,7,B-spline,13,13,0.09457534919730687,0.5473516763881651
+L3 desirable lane change: sharp optimum + broad benefit,7,B-spline,17,17,0.06999140694736251,0.45938299440348307
+L3 desirable lane change: sharp optimum + broad benefit,7,B-spline,21,21,0.06817485840505694,0.43707569779420574
+L3 desirable lane change: sharp optimum + broad benefit,7,B-spline,25,25,0.04556341230144512,0.34929867422485894
+L3 desirable lane change: sharp optimum + broad benefit,7,GMPFM,1,5,0.17868607585828747,0.8371889407486808
+L3 desirable lane change: sharp optimum + broad benefit,7,GMPFM,2,9,0.12849729854410857,0.779887838987664
+L3 desirable lane change: sharp optimum + broad benefit,7,GMPFM,3,13,0.04038529989231132,0.26332495142167056
+L3 desirable lane change: sharp optimum + broad benefit,7,GMPFM,4,17,0.015143839423901143,0.12371301650388833
+L3 desirable lane change: sharp optimum + broad benefit,7,GMPFM,5,21,0.010049025716298522,0.04379811402921019
+L3 desirable lane change: sharp optimum + broad benefit,7,Gaussian mixture,1,3,0.18085447294773246,0.848428707729879
+L3 desirable lane change: sharp optimum + broad benefit,7,Gaussian mixture,2,6,0.12045660846374259,0.4388343575734155
+L3 desirable lane change: sharp optimum + broad benefit,7,Gaussian mixture,3,9,0.03432299722913425,0.25275623412384385
+L3 desirable lane change: sharp optimum + broad benefit,7,Gaussian mixture,4,12,0.019965660624714738,0.11515452460219033
+L3 desirable lane change: sharp optimum + broad benefit,7,Gaussian mixture,5,15,0.012459538140112168,0.11445895075488921
+L3 desirable lane change: sharp optimum + broad benefit,7,Gaussian mixture,6,18,0.013584029608474,0.11492509046041643
+L3 desirable lane change: sharp optimum + broad benefit,7,Triangular combination,1,3,0.17692896899283128,0.8275106837614646
+L3 desirable lane change: sharp optimum + broad benefit,7,Triangular combination,2,6,0.1182347278980251,0.42364810900499195
+L3 desirable lane change: sharp optimum + broad benefit,7,Triangular combination,3,9,0.043479788206391035,0.23872943689342752
+L3 desirable lane change: sharp optimum + broad benefit,7,Triangular combination,4,12,0.029351380135523134,0.14116931897550167
+L3 desirable lane change: sharp optimum + broad benefit,7,Triangular combination,5,15,0.028689896256166133,0.1411693189027875
+L3 desirable lane change: sharp optimum + broad benefit,7,Triangular combination,6,18,0.028766439958921385,0.14116931940433597
+L3 desirable lane change: sharp optimum + broad benefit,8,B-spline,5,5,0.18122110436386346,0.7834748185431006
+L3 desirable lane change: sharp optimum + broad benefit,8,B-spline,9,9,0.1364334040271289,0.7014554920457723
+L3 desirable lane change: sharp optimum + broad benefit,8,B-spline,13,13,0.09427440317642317,0.5284900620531622
+L3 desirable lane change: sharp optimum + broad benefit,8,B-spline,17,17,0.07001543629651549,0.4579723881747977
+L3 desirable lane change: sharp optimum + broad benefit,8,B-spline,21,21,0.06840424152428039,0.43951536162600824
+L3 desirable lane change: sharp optimum + broad benefit,8,B-spline,25,25,0.046789461803614554,0.364024618198197
+L3 desirable lane change: sharp optimum + broad benefit,8,GMPFM,1,5,0.18135393483489934,0.8169349449294051
+L3 desirable lane change: sharp optimum + broad benefit,8,GMPFM,2,9,0.11578778506267536,0.4223148578181961
+L3 desirable lane change: sharp optimum + broad benefit,8,GMPFM,3,13,0.02102689252119774,0.18480426460736377
+L3 desirable lane change: sharp optimum + broad benefit,8,GMPFM,4,17,0.019135051951214607,0.125787179207128
+L3 desirable lane change: sharp optimum + broad benefit,8,GMPFM,5,21,0.015572280934509956,0.08256585666179117
+L3 desirable lane change: sharp optimum + broad benefit,8,Gaussian mixture,1,3,0.18270412939466044,0.8144860833187242
+L3 desirable lane change: sharp optimum + broad benefit,8,Gaussian mixture,2,6,0.1257663492201318,0.36910739615062105
+L3 desirable lane change: sharp optimum + broad benefit,8,Gaussian mixture,3,9,0.032840407198941254,0.21285602799902392
+L3 desirable lane change: sharp optimum + broad benefit,8,Gaussian mixture,4,12,0.0207290119148531,0.09535830923336186
+L3 desirable lane change: sharp optimum + broad benefit,8,Gaussian mixture,5,15,0.014236277289765096,0.09488710822690094
+L3 desirable lane change: sharp optimum + broad benefit,8,Gaussian mixture,6,18,0.0236837666782568,0.11718795742634837
+L3 desirable lane change: sharp optimum + broad benefit,8,Triangular combination,1,3,0.17928327729632812,0.8048927891895776
+L3 desirable lane change: sharp optimum + broad benefit,8,Triangular combination,2,6,0.1236726617672809,0.37580017203394367
+L3 desirable lane change: sharp optimum + broad benefit,8,Triangular combination,3,9,0.10336403821067876,0.3737566760154223
+L3 desirable lane change: sharp optimum + broad benefit,8,Triangular combination,4,12,0.04442545121115913,0.1988839451880503
+L3 desirable lane change: sharp optimum + broad benefit,8,Triangular combination,5,15,0.02778077582423925,0.13257599020247335
+L3 desirable lane change: sharp optimum + broad benefit,8,Triangular combination,6,18,0.03613539787787,0.23382376831373633
+L3 desirable lane change: sharp optimum + broad benefit,9,B-spline,5,5,0.17798673560530584,0.7673615146480492
+L3 desirable lane change: sharp optimum + broad benefit,9,B-spline,9,9,0.13427788152414807,0.668962460510282
+L3 desirable lane change: sharp optimum + broad benefit,9,B-spline,13,13,0.09223796439483208,0.5147027974630447
+L3 desirable lane change: sharp optimum + broad benefit,9,B-spline,17,17,0.06928447759400504,0.4675375966598858
+L3 desirable lane change: sharp optimum + broad benefit,9,B-spline,21,21,0.06660841519422939,0.42619810046822737
+L3 desirable lane change: sharp optimum + broad benefit,9,B-spline,25,25,0.04685102380106443,0.32849443214960994
+L3 desirable lane change: sharp optimum + broad benefit,9,GMPFM,1,5,0.17851033484145684,0.805663567150561
+L3 desirable lane change: sharp optimum + broad benefit,9,GMPFM,2,9,0.11296607377333016,0.38609019567709535
+L3 desirable lane change: sharp optimum + broad benefit,9,GMPFM,3,13,0.02230080725885463,0.16485222099601216
+L3 desirable lane change: sharp optimum + broad benefit,9,GMPFM,4,17,0.02760361479928131,0.18529469851167268
+L3 desirable lane change: sharp optimum + broad benefit,9,GMPFM,5,21,0.01631697279593112,0.057858154332457334
+L3 desirable lane change: sharp optimum + broad benefit,9,Gaussian mixture,1,3,0.18054792158947378,0.808035050819985
+L3 desirable lane change: sharp optimum + broad benefit,9,Gaussian mixture,2,6,0.12054319032008028,0.3686496940128805
+L3 desirable lane change: sharp optimum + broad benefit,9,Gaussian mixture,3,9,0.034648802278708264,0.19767767351540777
+L3 desirable lane change: sharp optimum + broad benefit,9,Gaussian mixture,4,12,0.02261102585155206,0.10901989730218187
+L3 desirable lane change: sharp optimum + broad benefit,9,Gaussian mixture,5,15,0.02108342516114366,0.10416591372788309
+L3 desirable lane change: sharp optimum + broad benefit,9,Gaussian mixture,6,18,0.013540727848318192,0.06567506906095544
+L3 desirable lane change: sharp optimum + broad benefit,9,Triangular combination,1,3,0.17686618714525154,0.7930792838225866
+L3 desirable lane change: sharp optimum + broad benefit,9,Triangular combination,2,6,0.1179361574835846,0.397631904527478
+L3 desirable lane change: sharp optimum + broad benefit,9,Triangular combination,3,9,0.04257726149134418,0.20015942806528897
+L3 desirable lane change: sharp optimum + broad benefit,9,Triangular combination,4,12,0.030110668973868424,0.11367181958739847
+L3 desirable lane change: sharp optimum + broad benefit,9,Triangular combination,5,15,0.030127696726186124,0.11406353832458149
+L3 desirable lane change: sharp optimum + broad benefit,9,Triangular combination,6,18,0.03545544302765729,0.16416250458638348
+L3 desirable lane change: sharp optimum + broad benefit,10,B-spline,5,5,0.18072874772131042,0.8506160397664397
+L3 desirable lane change: sharp optimum + broad benefit,10,B-spline,9,9,0.14068829393612853,0.7860398240106123
+L3 desirable lane change: sharp optimum + broad benefit,10,B-spline,13,13,0.10030801629242073,0.6306961556518815
+L3 desirable lane change: sharp optimum + broad benefit,10,B-spline,17,17,0.07694467554336008,0.5644240837639096
+L3 desirable lane change: sharp optimum + broad benefit,10,B-spline,21,21,0.07448419147780139,0.5441453713659999
+L3 desirable lane change: sharp optimum + broad benefit,10,B-spline,25,25,0.05604434095842341,0.47343633673627217
+L3 desirable lane change: sharp optimum + broad benefit,10,GMPFM,1,5,0.18068967848740955,0.8540555083843212
+L3 desirable lane change: sharp optimum + broad benefit,10,GMPFM,2,9,0.15154064959591093,0.9024663744456647
+L3 desirable lane change: sharp optimum + broad benefit,10,GMPFM,3,13,0.03365103469884028,0.31372377317480704
+L3 desirable lane change: sharp optimum + broad benefit,10,GMPFM,4,17,0.03366675054575961,0.31387449812655
+L3 desirable lane change: sharp optimum + broad benefit,10,GMPFM,5,21,0.035381047974661795,0.3286277388372182
+L3 desirable lane change: sharp optimum + broad benefit,10,Gaussian mixture,1,3,0.18321069231935455,0.8681418790856306
+L3 desirable lane change: sharp optimum + broad benefit,10,Gaussian mixture,2,6,0.12585688144434382,0.3920069792119161
+L3 desirable lane change: sharp optimum + broad benefit,10,Gaussian mixture,3,9,0.05022434831376484,0.4348922984287078
+L3 desirable lane change: sharp optimum + broad benefit,10,Gaussian mixture,4,12,0.046688190101557975,0.4114101251132579
+L3 desirable lane change: sharp optimum + broad benefit,10,Gaussian mixture,5,15,0.04642202139175537,0.4119354137058351
+L3 desirable lane change: sharp optimum + broad benefit,10,Gaussian mixture,6,18,0.0384358943500845,0.36991305563511245
+L3 desirable lane change: sharp optimum + broad benefit,10,Triangular combination,1,3,0.17952329711238352,0.8504224687031039
+L3 desirable lane change: sharp optimum + broad benefit,10,Triangular combination,2,6,0.1734651447792689,0.98
+L3 desirable lane change: sharp optimum + broad benefit,10,Triangular combination,3,9,0.053956811560431354,0.39368739517882356
+L3 desirable lane change: sharp optimum + broad benefit,10,Triangular combination,4,12,0.05149507798789234,0.39368739514878137
+L3 desirable lane change: sharp optimum + broad benefit,10,Triangular combination,5,15,0.05163239974173851,0.393687395267974
+L3 desirable lane change: sharp optimum + broad benefit,10,Triangular combination,6,18,0.05156489672559838,0.3938896233348915
+L3 desirable lane change: sharp optimum + broad benefit,11,B-spline,5,5,0.18797667634103013,0.7916718019592265
+L3 desirable lane change: sharp optimum + broad benefit,11,B-spline,9,9,0.14774867666405128,0.6819746806880552
+L3 desirable lane change: sharp optimum + broad benefit,11,B-spline,13,13,0.09987849936846413,0.47767762574046824
+L3 desirable lane change: sharp optimum + broad benefit,11,B-spline,17,17,0.07079120866240846,0.40655303368084217
+L3 desirable lane change: sharp optimum + broad benefit,11,B-spline,21,21,0.06908231718035361,0.384548571215133
+L3 desirable lane change: sharp optimum + broad benefit,11,B-spline,25,25,0.046064731059470766,0.31397141352304947
+L3 desirable lane change: sharp optimum + broad benefit,11,GMPFM,1,5,0.20223214048420887,0.8141422196488265
+L3 desirable lane change: sharp optimum + broad benefit,11,GMPFM,2,9,0.12811439895035084,0.4984221102939901
+L3 desirable lane change: sharp optimum + broad benefit,11,GMPFM,3,13,0.02228569888632032,0.14810042210822238
+L3 desirable lane change: sharp optimum + broad benefit,11,GMPFM,4,17,0.017030078767044272,0.0761471704243124
+L3 desirable lane change: sharp optimum + broad benefit,11,GMPFM,5,21,0.02058723152719588,0.09309095778442389
+L3 desirable lane change: sharp optimum + broad benefit,11,Gaussian mixture,1,3,0.1896310423107814,0.8128841323525133
+L3 desirable lane change: sharp optimum + broad benefit,11,Gaussian mixture,2,6,0.14120114502624365,0.5114325769803645
+L3 desirable lane change: sharp optimum + broad benefit,11,Gaussian mixture,3,9,0.03694572503564296,0.17085893824187914
+L3 desirable lane change: sharp optimum + broad benefit,11,Gaussian mixture,4,12,0.024482828592466116,0.11303073238222605
+L3 desirable lane change: sharp optimum + broad benefit,11,Gaussian mixture,5,15,0.0420927227724925,0.22511006077024187
+L3 desirable lane change: sharp optimum + broad benefit,11,Gaussian mixture,6,18,0.03667708923679856,0.21437392123736776
+L3 desirable lane change: sharp optimum + broad benefit,11,Triangular combination,1,3,0.19763764994916022,0.7995738072372012
+L3 desirable lane change: sharp optimum + broad benefit,11,Triangular combination,2,6,0.15626919585491197,0.5758927623311063
+L3 desirable lane change: sharp optimum + broad benefit,11,Triangular combination,3,9,0.04277132863292309,0.18115011602976328
+L3 desirable lane change: sharp optimum + broad benefit,11,Triangular combination,4,12,0.03220399952814296,0.11300220864308264
+L3 desirable lane change: sharp optimum + broad benefit,11,Triangular combination,5,15,0.03215553723821889,0.1452927247590165
+L3 desirable lane change: sharp optimum + broad benefit,11,Triangular combination,6,18,0.03148720958530937,0.1129606842633496
+L3 desirable lane change: sharp optimum + broad benefit,12,B-spline,5,5,0.17822477935098976,0.7848009822743318
+L3 desirable lane change: sharp optimum + broad benefit,12,B-spline,9,9,0.13438387181647515,0.6898917110982568
+L3 desirable lane change: sharp optimum + broad benefit,12,B-spline,13,13,0.09363872015689048,0.517464106700447
+L3 desirable lane change: sharp optimum + broad benefit,12,B-spline,17,17,0.06933767786038617,0.459023014878846
+L3 desirable lane change: sharp optimum + broad benefit,12,B-spline,21,21,0.06699027156291698,0.4422407618959645
+L3 desirable lane change: sharp optimum + broad benefit,12,B-spline,25,25,0.04751308386326232,0.3727199738515121
+L3 desirable lane change: sharp optimum + broad benefit,12,GMPFM,1,5,0.17983847961144203,0.8094203145575066
+L3 desirable lane change: sharp optimum + broad benefit,12,GMPFM,2,9,0.11468583118632807,0.4157440105739384
+L3 desirable lane change: sharp optimum + broad benefit,12,GMPFM,3,13,0.022173859381150966,0.17821078440325144
+L3 desirable lane change: sharp optimum + broad benefit,12,GMPFM,4,17,0.020607987398918035,0.16648836433370406
+L3 desirable lane change: sharp optimum + broad benefit,12,GMPFM,5,21,0.01786947950001535,0.09082964082083478
+L3 desirable lane change: sharp optimum + broad benefit,12,Gaussian mixture,1,3,0.18109828952492102,0.8102345235220613
+L3 desirable lane change: sharp optimum + broad benefit,12,Gaussian mixture,2,6,0.12244470442717705,0.37025526777273987
+L3 desirable lane change: sharp optimum + broad benefit,12,Gaussian mixture,3,9,0.03394907099878763,0.229688747172348
+L3 desirable lane change: sharp optimum + broad benefit,12,Gaussian mixture,4,12,0.023591443311567643,0.1771428219188116
+L3 desirable lane change: sharp optimum + broad benefit,12,Gaussian mixture,5,15,0.021512923406847243,0.08095114245860169
+L3 desirable lane change: sharp optimum + broad benefit,12,Gaussian mixture,6,18,0.01726039805957918,0.17730191263114037
+L3 desirable lane change: sharp optimum + broad benefit,12,Triangular combination,1,3,0.17708946733627418,0.8008588492019237
+L3 desirable lane change: sharp optimum + broad benefit,12,Triangular combination,2,6,0.11943651545019453,0.3831984518324407
+L3 desirable lane change: sharp optimum + broad benefit,12,Triangular combination,3,9,0.11722858779227512,0.3857994640285882
+L3 desirable lane change: sharp optimum + broad benefit,12,Triangular combination,4,12,0.03135098683913442,0.1458718501167533
+L3 desirable lane change: sharp optimum + broad benefit,12,Triangular combination,5,15,0.030929395138997326,0.14587185009735382
+L3 desirable lane change: sharp optimum + broad benefit,12,Triangular combination,6,18,0.030974558751966107,0.14587185006487957
+L3 desirable lane change: sharp optimum + broad benefit,13,B-spline,5,5,0.17750165384593158,0.8014681814546565
+L3 desirable lane change: sharp optimum + broad benefit,13,B-spline,9,9,0.13392607910834647,0.6937941845444697
+L3 desirable lane change: sharp optimum + broad benefit,13,B-spline,13,13,0.09267542646388033,0.5289360273168571
+L3 desirable lane change: sharp optimum + broad benefit,13,B-spline,17,17,0.0704005583570864,0.4851594567949503
+L3 desirable lane change: sharp optimum + broad benefit,13,B-spline,21,21,0.0681415321130696,0.4283531944329666
+L3 desirable lane change: sharp optimum + broad benefit,13,B-spline,25,25,0.04669712817522633,0.34239622479827425
+L3 desirable lane change: sharp optimum + broad benefit,13,GMPFM,1,5,0.17805185211745608,0.8211260587203327
+L3 desirable lane change: sharp optimum + broad benefit,13,GMPFM,2,9,0.1130203231634529,0.3907060666036998
+L3 desirable lane change: sharp optimum + broad benefit,13,GMPFM,3,13,0.023622771916067358,0.18703909492184567
+L3 desirable lane change: sharp optimum + broad benefit,13,GMPFM,4,17,0.018594230984363413,0.10669053957281871
+L3 desirable lane change: sharp optimum + broad benefit,13,GMPFM,5,21,0.01778468727487077,0.0670917342078311
+L3 desirable lane change: sharp optimum + broad benefit,13,Gaussian mixture,1,3,0.18017984856737032,0.8289717419315257
+L3 desirable lane change: sharp optimum + broad benefit,13,Gaussian mixture,2,6,0.12049263218084481,0.36044670027136705
+L3 desirable lane change: sharp optimum + broad benefit,13,Gaussian mixture,3,9,0.03506273444009615,0.18364322772491293
+L3 desirable lane change: sharp optimum + broad benefit,13,Gaussian mixture,4,12,0.02405403044279597,0.10115099785211712
+L3 desirable lane change: sharp optimum + broad benefit,13,Gaussian mixture,5,15,0.01923812447021975,0.0969518275078004
+L3 desirable lane change: sharp optimum + broad benefit,13,Gaussian mixture,6,18,0.01997091248093791,0.09736719768999891
+L3 desirable lane change: sharp optimum + broad benefit,13,Triangular combination,1,3,0.17637533962090346,0.8081386696266907
+L3 desirable lane change: sharp optimum + broad benefit,13,Triangular combination,2,6,0.1178728169704176,0.40133772631596587
+L3 desirable lane change: sharp optimum + broad benefit,13,Triangular combination,3,9,0.10059772812154287,0.37289457442732543
+L3 desirable lane change: sharp optimum + broad benefit,13,Triangular combination,4,12,0.030443016075073912,0.1113637709917078
+L3 desirable lane change: sharp optimum + broad benefit,13,Triangular combination,5,15,0.029551331819368056,0.111363771379687
+L3 desirable lane change: sharp optimum + broad benefit,13,Triangular combination,6,18,0.028582882970594085,0.1064760818283586
+L3 desirable lane change: sharp optimum + broad benefit,14,B-spline,5,5,0.17788708054417315,0.7693112937167275
+L3 desirable lane change: sharp optimum + broad benefit,14,B-spline,9,9,0.13804894602929443,0.6121451663629336
+L3 desirable lane change: sharp optimum + broad benefit,14,B-spline,13,13,0.09627254702988115,0.42832054322352375
+L3 desirable lane change: sharp optimum + broad benefit,14,B-spline,17,17,0.07494179886072155,0.3570868764890709
+L3 desirable lane change: sharp optimum + broad benefit,14,B-spline,21,21,0.07243807068209214,0.3252325419610267
+L3 desirable lane change: sharp optimum + broad benefit,14,B-spline,25,25,0.05006164720364214,0.27472631706983497
+L3 desirable lane change: sharp optimum + broad benefit,14,GMPFM,1,5,0.17899600251978343,0.7990155164993822
+L3 desirable lane change: sharp optimum + broad benefit,14,GMPFM,2,9,0.11347143840414968,0.3597164971302067
+L3 desirable lane change: sharp optimum + broad benefit,14,GMPFM,3,13,0.022387679318427535,0.13651266266288586
+L3 desirable lane change: sharp optimum + broad benefit,14,GMPFM,4,17,0.018460529371923946,0.07920386138218583
+L3 desirable lane change: sharp optimum + broad benefit,14,GMPFM,5,21,0.016946090185344834,0.0681190839191177
+L3 desirable lane change: sharp optimum + broad benefit,14,Gaussian mixture,1,3,0.18100034713152044,0.8019600547245831
+L3 desirable lane change: sharp optimum + broad benefit,14,Gaussian mixture,2,6,0.12107662980437436,0.4060909146143108
+L3 desirable lane change: sharp optimum + broad benefit,14,Gaussian mixture,3,9,0.03454538593671213,0.17519782584272237
+L3 desirable lane change: sharp optimum + broad benefit,14,Gaussian mixture,4,12,0.020342240881613734,0.07276467084545057
+L3 desirable lane change: sharp optimum + broad benefit,14,Gaussian mixture,5,15,0.020095837254907527,0.07026710407716696
+L3 desirable lane change: sharp optimum + broad benefit,14,Gaussian mixture,6,18,0.019932456494561167,0.08048701838015165
+L3 desirable lane change: sharp optimum + broad benefit,14,Triangular combination,1,3,0.1772089698332661,0.78734975041156
+L3 desirable lane change: sharp optimum + broad benefit,14,Triangular combination,2,6,0.11834157382152656,0.4418256686378086
+L3 desirable lane change: sharp optimum + broad benefit,14,Triangular combination,3,9,0.045086329882396844,0.16309336630632087
+L3 desirable lane change: sharp optimum + broad benefit,14,Triangular combination,4,12,0.03158152083491331,0.11000242608550198
+L3 desirable lane change: sharp optimum + broad benefit,14,Triangular combination,5,15,0.02792490125795345,0.11000242553914835
+L3 desirable lane change: sharp optimum + broad benefit,14,Triangular combination,6,18,0.028262559935725465,0.11000242589390591

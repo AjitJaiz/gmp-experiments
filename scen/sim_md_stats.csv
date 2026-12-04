@@ -1,0 +1,19 @@
+vs,metric,mean_diff,p_raw,p_holm
+Tri-FIS,rmse_S,-0.0235,0.0,0.0
+Tri-FIS,in_PRAUC,0.0374,0.0,0.0
+Gau-FIS,rmse_S,-0.0217,0.0,0.0
+Gau-FIS,in_PRAUC,0.0353,0.0,0.0
+Bsp-FIS,rmse_S,-0.0155,0.0,0.0
+Bsp-FIS,in_PRAUC,0.0214,0.0003,0.0012
+MD-Gau,rmse_S,-0.0032,0.1238,0.1238
+MD-Gau,in_PRAUC,0.0025,0.5314,0.5314
+MD-Bsp,rmse_S,-0.0186,0.0,0.0
+MD-Bsp,in_PRAUC,0.0213,0.0013,0.004
+MD-Bsp-NL,rmse_S,-0.0143,0.0,0.0
+MD-Bsp-NL,in_PRAUC,0.0187,0.0046,0.0091
+Sparse MD-Bsp,rmse_S,-0.0944,0.0,0.0
+Sparse MD-Bsp,in_PRAUC,0.2092,0.0,0.0
+MD-GMP(K=1),rmse_S,-0.0771,0.0,0.0
+MD-GMP(K=1),in_PRAUC,0.1261,0.0,0.0
+Logistic,rmse_S,-0.0978,0.0,0.0
+Logistic,in_PRAUC,0.2083,0.0,0.0

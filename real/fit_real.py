@@ -3,7 +3,8 @@ Curve fitted on a random half of the VEHICLES, scored on the other half (weighte
 import numpy as np, pandas as pd, sys, pickle
 from scipy.interpolate import BSpline
 from scipy.optimize import lsq_linear, least_squares
-E = pd.read_csv('real/us101_events.csv'); E['strong'] = (E.dvn.abs() >= 2).astype(float)
+THR = float(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].replace('.','').isdigit() else 2.0; SUF = '' if THR == 2.0 else f'_thr{THR:g}'
+E = pd.read_csv('real/us101_events.csv'); E['strong'] = (E.dvn.abs() >= THR).astype(float)
 LO, HI, W = -8.0, 8.0, 0.5; edges = np.arange(LO, HI+1e-9, W); ctr = (edges[:-1]+edges[1:])/2; U = (ctr-LO)/(HI-LO)*10
 E = E[(E.dv > LO) & (E.dv < HI)].copy(); E['bin'] = np.clip(((E.dv-LO)//W).astype(int), 0, len(ctr)-1)
 def curve(d): g = d.groupby('bin').strong.agg(['mean', 'count']).reindex(range(len(ctr))); return g['mean'].values, g['count'].fillna(0).values
@@ -42,7 +43,7 @@ for rep in range(30):
             tr = np.sqrt(np.average((f(U[oka])-ya[oka])**2, weights=na[oka])); te = np.sqrt(np.sum(wb*(f(U[okb])-yb[okb])**2))
             rows.append(dict(rep=rep, family=fam, K=K, params=npar(K), train_rmse=tr, heldout_rmse=te))
     if rep == 0: yf, nf = curve(E); full = dict(ctr=ctr, y=yf, n=nf)
-D = pd.DataFrame(rows); D.to_csv('real/fit_real_results.csv', index=False)
-T = D.groupby(['family', 'params']).agg(heldout=('heldout_rmse', 'mean'), sd=('heldout_rmse', 'std'), train=('train_rmse', 'mean')).round(4).reset_index(); T.to_csv('real/fit_real_table.csv', index=False)
+D = pd.DataFrame(rows); D.to_csv(f'real/fit_real_results{SUF}.csv', index=False)
+T = D.groupby(['family', 'params']).agg(heldout=('heldout_rmse', 'mean'), sd=('heldout_rmse', 'std'), train=('train_rmse', 'mean')).round(4).reset_index(); T.to_csv(f'real/fit_real_table{SUF}.csv', index=False)
 pd.set_option('display.width', 200); print(T.pivot(index='params', columns='family', values='heldout').to_string())
-pickle.dump(full, open('real/full_curve.pkl', 'wb'))
+pickle.dump(full, open(f'real/full_curve{SUF}.pkl', 'wb'))

@@ -1,0 +1,22 @@
+family,params,heldout,sd,train
+B-spline,5,0.1408,0.0016,0.141
+B-spline,9,0.054,0.0012,0.0539
+B-spline,13,0.0182,0.0009,0.0172
+B-spline,17,0.0184,0.0009,0.017
+B-spline,21,0.0125,0.0012,0.0103
+GMPFM,5,0.1891,0.0019,0.1893
+GMPFM,9,0.0164,0.001,0.0155
+GMPFM,13,0.0139,0.0014,0.0124
+GMPFM,17,0.0131,0.0014,0.0107
+Gaussian mixture,3,0.1935,0.0017,0.1938
+Gaussian mixture,6,0.0354,0.001,0.0352
+Gaussian mixture,9,0.0232,0.0012,0.0224
+Gaussian mixture,12,0.0177,0.0029,0.0161
+Gaussian mixture,15,0.0144,0.0016,0.0123
+Gaussian mixture,18,0.0134,0.0017,0.0108
+Triangular combination,3,0.1644,0.0315,0.1647
+Triangular combination,6,0.03,0.0008,0.0299
+Triangular combination,9,0.0256,0.0014,0.0252
+Triangular combination,12,0.0237,0.0017,0.0231
+Triangular combination,15,0.0215,0.002,0.0205
+Triangular combination,18,0.0198,0.0018,0.0189

@@ -1,0 +1,9 @@
+model_a,model_b,mean_rmse_a,mean_rmse_b,diff,wins_a,p_raw
+GMPFM (9),Gaussian mixture (9),0.0164,0.0232,-0.0068,30/30,0.0
+GMPFM (9),Gaussian mixture (12),0.0164,0.0177,-0.0013,15/30,0.0148
+GMPFM (9),B-spline (9),0.0164,0.054,-0.0376,30/30,0.0
+GMPFM (9),Triangular combination (9),0.0164,0.0256,-0.0092,30/30,0.0
+GMPFM (13),B-spline (13),0.0139,0.0182,-0.0043,30/30,0.0
+GMPFM (13),Gaussian mixture (12),0.0139,0.0177,-0.0038,30/30,0.0
+GMPFM (17),Gaussian mixture (18),0.0131,0.0134,-0.0003,20/30,0.3816
+GMPFM (17),B-spline (17),0.0131,0.0184,-0.0053,30/30,0.0
